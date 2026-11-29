@@ -1197,7 +1197,7 @@
      }
     }
    },
-   "desactualizado": false
+   "desactualizado": true
   },
   "BUENAYRE": {
    "nombre": "Camino del Buen Ayre (CEAMSE)",
@@ -13010,5 +13010,5 @@
    "tipo": "cabina"
   }
  ],
- "generado": "2026-11-25T09:53Z"
+ "generado": "2026-11-29T10:20Z"
 }
