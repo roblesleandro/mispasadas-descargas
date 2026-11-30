@@ -6,6 +6,17 @@
   "oficial": 15,
   "osm": 2,
   "armado": 2,
+  "geoceldas6": {
+   "modalidad": {
+    "AUTOMATIC_BARRIER": 18,
+    "TRADITIONAL_BARRIER": 1
+   },
+   "funcion": {
+    "sin_funcion": 2,
+    "TRONCAL": 29
+   },
+   "compuestas": 0
+  },
   "total": 19,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -63,7 +74,8 @@
    "via_visible": "Ruta 101",
    "punto": "General Liber Seregni",
    "nombre_visible": "Ruta 101 - Peaje General Liber Seregni",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.784821,
@@ -81,7 +93,8 @@
      "n": 1,
      "rumbo": 52,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.784726,
@@ -89,7 +102,8 @@
      "n": 1,
      "rumbo": 226,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -101,7 +115,8 @@
    "punto": "Pando",
    "nombre_visible": "Ruta Interbalnearia - Peaje Pando",
    "confianza": "alta",
-   "plaza": "Pando (Interbalnearia)"
+   "plaza": "Pando (Interbalnearia)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.776489,
@@ -120,7 +135,8 @@
      "rumbo": 160,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.776489,
@@ -128,7 +144,8 @@
      "n": 1,
      "rumbo": 96,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.776291,
@@ -136,7 +153,8 @@
      "n": 1,
      "rumbo": 275,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -152,7 +170,8 @@
    "punto": "Barra de Santa Lucía",
    "nombre_visible": "Ruta 1 - Peaje Barra de Santa Lucía",
    "confianza": "alta",
-   "plaza": "Barra de Santa Lucía (Ruta 1)"
+   "plaza": "Barra de Santa Lucía (Ruta 1)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.777512,
@@ -170,7 +189,8 @@
      "n": 1,
      "rumbo": 68,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.777412,
@@ -178,7 +198,8 @@
      "n": 1,
      "rumbo": 247,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -190,7 +211,8 @@
    "punto": "Solís",
    "nombre_visible": "Ruta Interbalnearia - Peaje Solís",
    "confianza": "alta",
-   "plaza": "Solís (Interbalnearia)"
+   "plaza": "Solís (Interbalnearia)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.706404,
@@ -209,7 +231,8 @@
      "rumbo": 91,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -221,7 +244,8 @@
    "punto": "Capilla de Cella",
    "nombre_visible": "Ruta 9 - Peaje Capilla de Cella",
    "confianza": "alta",
-   "plaza": "Capilla de Cella (Ruta 9)"
+   "plaza": "Capilla de Cella (Ruta 9)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.672288,
@@ -240,7 +264,8 @@
      "rumbo": 85,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -252,7 +277,8 @@
    "punto": "Soca",
    "nombre_visible": "Ruta 8 - Peaje Soca",
    "confianza": "alta",
-   "plaza": "Soca (Ruta 8)"
+   "plaza": "Soca (Ruta 8)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.602749,
@@ -270,7 +296,8 @@
      "n": 1,
      "rumbo": 49,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.602701,
@@ -278,7 +305,8 @@
      "n": 1,
      "rumbo": 230,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -290,7 +318,8 @@
    "punto": "Garzón",
    "nombre_visible": "Ruta 9 - Peaje Garzón",
    "confianza": "alta",
-   "plaza": "Garzón (Ruta 9)"
+   "plaza": "Garzón (Ruta 9)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.443338,
@@ -308,7 +337,8 @@
      "n": 2,
      "rumbo": 98,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.443293,
@@ -316,7 +346,8 @@
      "n": 2,
      "rumbo": 280,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -328,7 +359,8 @@
    "punto": "Santa Lucía",
    "nombre_visible": "Ruta 11 - Peaje Santa Lucía",
    "confianza": "alta",
-   "plaza": "Santa Lucía (Ruta 11)"
+   "plaza": "Santa Lucía (Ruta 11)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.354985,
@@ -346,7 +378,8 @@
      "n": 1,
      "rumbo": 98,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.354931,
@@ -354,7 +387,8 @@
      "n": 1,
      "rumbo": 280,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -366,7 +400,8 @@
    "punto": "Cufré",
    "nombre_visible": "Ruta 1 - Peaje Cufré",
    "confianza": "alta",
-   "plaza": "Cufré (Ruta 1)"
+   "plaza": "Cufré (Ruta 1)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.334824,
@@ -384,7 +419,8 @@
      "n": 1,
      "rumbo": 7,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.334819,
@@ -392,7 +428,8 @@
      "n": 1,
      "rumbo": 188,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -404,7 +441,8 @@
    "punto": "Mendoza",
    "nombre_visible": "Ruta 5 - Peaje Mendoza",
    "confianza": "alta",
-   "plaza": "Mendoza (Ruta 5)"
+   "plaza": "Mendoza (Ruta 5)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.837556,
@@ -423,7 +461,8 @@
      "rumbo": 356,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -435,7 +474,8 @@
    "punto": "Cebollatí",
    "nombre_visible": "Ruta 8 - Peaje Cebollatí",
    "confianza": "alta",
-   "plaza": "Cebollatí (Ruta 8)"
+   "plaza": "Cebollatí (Ruta 8)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.21196,
@@ -454,7 +494,8 @@
      "rumbo": 302,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -466,7 +507,8 @@
    "punto": "Mercedes",
    "nombre_visible": "Ruta 2 - Peaje Mercedes",
    "confianza": "alta",
-   "plaza": "Mercedes (Ruta 2)"
+   "plaza": "Mercedes (Ruta 2)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.128973,
@@ -485,7 +527,8 @@
      "rumbo": 292,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -497,7 +540,8 @@
    "punto": "Paso del Puerto",
    "nombre_visible": "Ruta 3 - Peaje Paso del Puerto",
    "confianza": "alta",
-   "plaza": "Paso del Puerto (Ruta 3)"
+   "plaza": "Paso del Puerto (Ruta 3)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.109647,
@@ -513,7 +557,8 @@
      "n": 1,
      "rumbo": 176,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.109631,
@@ -521,7 +566,8 @@
      "n": 1,
      "rumbo": 344,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -532,7 +578,8 @@
    "via_visible": "Acceso a Puente Internacional",
    "punto": "CARU",
    "nombre_visible": "Acceso a Puente Internacional - Peaje CARU",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.839941,
@@ -551,7 +598,8 @@
      "rumbo": 10,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.839941,
@@ -560,7 +608,8 @@
      "rumbo": 344,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -576,7 +625,8 @@
    "punto": "Centenario",
    "nombre_visible": "Ruta 5 - Peaje Centenario",
    "confianza": "alta",
-   "plaza": "Centenario (Ruta 5)"
+   "plaza": "Centenario (Ruta 5)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -32.265881,
@@ -594,7 +644,8 @@
      "n": 1,
      "rumbo": 107,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.265838,
@@ -602,7 +653,8 @@
      "n": 1,
      "rumbo": 292,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -613,7 +665,8 @@
    "via_visible": "Ruta 5",
    "punto": "Nuevo Paysandú",
    "nombre_visible": "Ruta 5 - Peaje Nuevo Paysandú",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -32.145537,
@@ -632,7 +685,8 @@
      "rumbo": 29,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -644,7 +698,8 @@
    "punto": "Queguay",
    "nombre_visible": "Ruta 3 - Peaje Queguay",
    "confianza": "alta",
-   "plaza": "Queguay (Ruta 3)"
+   "plaza": "Queguay (Ruta 3)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -31.546738,
@@ -663,7 +718,8 @@
      "rumbo": 60,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -675,7 +731,8 @@
    "punto": "Manuel Díaz",
    "nombre_visible": "Ruta 5 - Peaje Manuel Díaz",
    "confianza": "alta",
-   "plaza": "Manuel Díaz (Ruta 5)"
+   "plaza": "Manuel Díaz (Ruta 5)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -30.936476,
@@ -692,7 +749,8 @@
      "rumbo": 331,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -703,10 +761,11 @@
    "via_visible": "Camino Raúl Gaudín",
    "punto": "Control de Acceso a Termas del Arapey",
    "nombre_visible": "Camino Raúl Gaudín - Peaje Control de Acceso a Termas del Arapey",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "AUTOMATIC_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-07T10:25Z",
+ "generado": "2026-11-30T23:09Z",
  "alertas": []
 }
