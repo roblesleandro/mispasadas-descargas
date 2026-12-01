@@ -6,6 +6,18 @@
   "oficial": 0,
   "osm": 4,
   "armado": 7,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 10,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "sin_funcion": 1,
+    "TRONCAL": 10,
+    "ENTRADA": 1
+   },
+   "compuestas": 0
+  },
   "total": 11,
   "confianza_baja": 0,
   "excluidas": 1,
@@ -49,7 +61,8 @@
    "pais": "HN",
    "punto": "Fundación de Parques Nacionales Honduras",
    "nombre_visible": "Peaje Fundación de Parques Nacionales Honduras",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.215124,
@@ -66,7 +79,8 @@
      "rumbo": 5,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -76,7 +90,8 @@
    "pais": "HN",
    "punto": "Marcala",
    "nombre_visible": "Peaje Marcala",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.291656,
@@ -93,7 +108,8 @@
      "n": 1,
      "rumbo": 72,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 14.291691,
@@ -101,7 +117,8 @@
      "n": 1,
      "rumbo": 253,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -112,7 +129,8 @@
    "via_visible": "Carretera CA-5",
    "punto": "Zambrano",
    "nombre_visible": "Carretera CA-5 - Peaje Zambrano",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.391822,
@@ -130,7 +148,8 @@
      "n": 1,
      "rumbo": 83,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -141,7 +160,8 @@
    "via_visible": "Carretera CA-5",
    "punto": "Palmerola",
    "nombre_visible": "Carretera CA-5 - Peaje Palmerola",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.563208,
@@ -159,7 +179,8 @@
      "rumbo": 307,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -170,7 +191,8 @@
    "via_visible": "Carretera CA-5",
    "punto": "Siguatepeque",
    "nombre_visible": "Carretera CA-5 - Peaje Siguatepeque",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 15.030637,
@@ -187,7 +209,8 @@
      "n": 1,
      "rumbo": 178,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -198,7 +221,8 @@
    "via_visible": "Carretera CA-5",
    "punto": "Yojoa",
    "nombre_visible": "Carretera CA-5 - Peaje Yojoa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 15.317763,
@@ -215,7 +239,8 @@
      "rumbo": 62,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -225,7 +250,8 @@
    "pais": "HN",
    "punto": "San Manuel",
    "nombre_visible": "Pórtico San Manuel",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 15.437223,
@@ -243,7 +269,8 @@
      "n": 1,
      "rumbo": 181,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -254,7 +281,8 @@
    "via_visible": "Carretera del Norte",
    "punto": "Búfalo",
    "nombre_visible": "Carretera del Norte - Peaje Búfalo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 15.463211,
@@ -272,7 +300,8 @@
      "n": 1,
      "rumbo": 128,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -283,7 +312,8 @@
    "via_visible": "Bulevar del Este",
    "punto": "La Lima",
    "nombre_visible": "Bulevar del Este - Peaje La Lima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 15.559777,
@@ -301,7 +331,8 @@
      "n": 1,
      "rumbo": 62,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -312,7 +343,8 @@
    "via_visible": "Bulevar del Norte",
    "punto": "La Victoria",
    "nombre_visible": "Bulevar del Norte - Peaje La Victoria",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 15.823729,
@@ -330,7 +362,8 @@
      "n": 1,
      "rumbo": 99,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -341,7 +374,8 @@
    "via_visible": "Bulevar San Pedro Sula - Puerto Cortés",
    "punto": "El Chile",
    "nombre_visible": "Bulevar San Pedro Sula - Puerto Cortés - Peaje El Chile",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -368,6 +402,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-07T23:28Z",
+ "generado": "2026-12-01T02:02Z",
  "alertas": []
 }
