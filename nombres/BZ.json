@@ -6,6 +6,17 @@
   "oficial": 0,
   "osm": 1,
   "armado": 2,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 2,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "TRONCAL": 1,
+    "sin_funcion": 2
+   },
+   "compuestas": 0
+  },
   "total": 3,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -45,7 +56,8 @@
      "rumbo": 3,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -56,7 +68,8 @@
    "via_visible": "Caracol Road",
    "punto": "San Antonio",
    "nombre_visible": "Caracol Road - Toll San Antonio",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.159415,
@@ -78,7 +91,8 @@
    "pais": "BZ",
    "punto": "Collection Booth",
    "nombre_visible": "Toll Collection Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.548975,
@@ -107,12 +121,11 @@
    "via_visible": "AR2",
    "punto": "Ladyville",
    "nombre_visible": "AR2 - Toll gantry Ladyville",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-08T00:56Z",
- "alertas": [
-  "BZ: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-01T02:39Z",
+ "alertas": []
 }
