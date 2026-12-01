@@ -6,6 +6,19 @@
   "oficial": 0,
   "osm": 8,
   "armado": 10,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 17,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "sin_funcion": 13,
+    "TRONCAL": 12,
+    "ENTRADA": 4,
+    "SALIDA": 3
+   },
+   "compuestas": 0
+  },
   "total": 18,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -67,7 +80,8 @@
    "via_visible": "Calle Playa Chamán",
    "punto": "Uvita",
    "nombre_visible": "Calle Playa Chamán - Peaje Uvita",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.15494,
@@ -95,7 +109,8 @@
    "via_visible": "Calle Playa Bahía",
    "punto": "Uvita",
    "nombre_visible": "Calle Playa Bahía - Peaje Uvita",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.29459,
@@ -118,7 +133,8 @@
    "pais": "CR",
    "punto": "Platanillo",
    "nombre_visible": "Pórtico Platanillo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 9.724462,
@@ -135,7 +151,8 @@
      "rumbo": 69,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -146,7 +163,8 @@
    "via_visible": "Calle Gavilán",
    "punto": "Control de acceso",
    "nombre_visible": "Calle Gavilán - Peaje Control de acceso",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.797116,
@@ -175,7 +193,8 @@
    "via_visible": "Ruta 224",
    "punto": "Orosi",
    "nombre_visible": "Ruta 224 - Peaje Orosi",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.885977,
@@ -194,7 +213,8 @@
      "n": 1,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.887956,
@@ -202,7 +222,8 @@
      "n": 1,
      "rumbo": 27,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -217,7 +238,8 @@
    "via_visible": "Ruta 27",
    "punto": "Coyolar",
    "nombre_visible": "Ruta 27 - Peaje Coyolar",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.888329,
@@ -234,7 +256,8 @@
      "n": 1,
      "rumbo": 257,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.888329,
@@ -242,7 +265,8 @@
      "n": 1,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -257,7 +281,8 @@
    "via_visible": "Autopista José María Castro Madriz",
    "punto": "Pozón - Caldera",
    "nombre_visible": "Autopista José María Castro Madriz - Peaje Pozón - Caldera",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.900929,
@@ -280,7 +305,8 @@
      "n": 1,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -291,7 +317,8 @@
    "via_visible": "Autopista Florencio del Castillo",
    "punto": "San Diego",
    "nombre_visible": "Autopista Florencio del Castillo - Peaje San Diego",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.936386,
@@ -307,7 +334,8 @@
      "n": 1,
      "rumbo": 74,
      "tipo": "ENTRADA",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.937212,
@@ -329,7 +357,8 @@
    "via_visible": "Autopista José María Castro Madriz",
    "punto": "Ciudad Colón",
    "nombre_visible": "Autopista José María Castro Madriz - Peaje Ciudad Colón",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.937914,
@@ -351,7 +380,8 @@
      "n": 1,
      "rumbo": 107,
      "tipo": "CENTRAL",
-     "ancho": 49.0
+     "ancho": 49.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.937914,
@@ -364,7 +394,8 @@
      "n": 1,
      "rumbo": 290,
      "tipo": "CENTRAL",
-     "ancho": 49.0
+     "ancho": 49.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -379,7 +410,8 @@
    "via_visible": "Autopista Próspero Fernández",
    "punto": "Escazú-San José",
    "nombre_visible": "Autopista Próspero Fernández - Peaje Escazú-San José",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.950814,
@@ -396,7 +428,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.950929,
@@ -404,7 +437,8 @@
      "n": 1,
      "rumbo": 285,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -415,7 +449,8 @@
    "via_visible": "Autopista José María Castro Madriz",
    "punto": "San Rafael",
    "nombre_visible": "Autopista José María Castro Madriz - Peaje San Rafael",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.960511,
@@ -432,7 +467,8 @@
      "n": 1,
      "rumbo": 8,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.956214,
@@ -440,7 +476,8 @@
      "n": 1,
      "rumbo": 189,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.960511,
@@ -448,7 +485,8 @@
      "n": 2,
      "rumbo": 222,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.960804,
@@ -456,7 +494,8 @@
      "n": 1,
      "rumbo": 16,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -471,7 +510,8 @@
    "via_visible": "Autopista José María Castro Madriz",
    "punto": "Atenas",
    "nombre_visible": "Autopista José María Castro Madriz - Peaje Atenas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.961677,
@@ -496,7 +536,8 @@
    "pais": "CR",
    "punto": "Pavas",
    "nombre_visible": "Peaje Pavas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.964268,
@@ -515,7 +556,8 @@
      "n": 1,
      "rumbo": 95,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.964978,
@@ -523,7 +565,8 @@
      "n": 1,
      "rumbo": 273,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -538,7 +581,8 @@
    "via_visible": "Ruta 27",
    "punto": "Guácima",
    "nombre_visible": "Ruta 27 - Peaje Guácima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.965901,
@@ -554,7 +598,8 @@
      "n": 1,
      "rumbo": 171,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.965901,
@@ -562,7 +607,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -577,7 +623,8 @@
    "via_visible": "Autopista José María Castro Madriz",
    "punto": "La Guácima",
    "nombre_visible": "Autopista José María Castro Madriz - Peaje La Guácima",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.975835,
@@ -605,7 +652,8 @@
    "via_visible": "Acceso 2",
    "punto": "Guácima",
    "nombre_visible": "Acceso 2 - Peaje Guácima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.030458,
@@ -628,7 +676,8 @@
    "via_visible": "Autopista Braulio Carrillo",
    "punto": "Zurquí",
    "nombre_visible": "Autopista Braulio Carrillo - Peaje Zurquí",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.740219,
@@ -656,10 +705,11 @@
    "via_visible": "Calle Las Pailas",
    "punto": "Curubandé",
    "nombre_visible": "Calle Las Pailas - Peaje Curubandé",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-07T22:26Z",
+ "generado": "2026-12-01T01:34Z",
  "alertas": []
 }
