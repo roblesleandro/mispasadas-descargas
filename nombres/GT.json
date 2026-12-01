@@ -6,6 +6,20 @@
   "oficial": 0,
   "osm": 8,
   "armado": 7,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 14,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "TRONCAL": 7,
+    "sin_funcion": 14,
+    "TRONCAL_COMPUESTA": 6,
+    "ENTRADA": 4,
+    "SALIDA": 1
+   },
+   "compuestas": 2
+  },
   "total": 15,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -47,7 +61,8 @@
      "rumbo": 127,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -58,7 +73,8 @@
    "via_visible": "Carretera Puerto de Iztapa - Monterrico",
    "punto": "Iztapa",
    "nombre_visible": "Carretera Puerto de Iztapa - Monterrico - Peaje Iztapa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 13.933491,
@@ -86,7 +102,8 @@
    "via_visible": "Autopista Puerto Quetzal",
    "punto": "Santa Rosa",
    "nombre_visible": "Autopista Puerto Quetzal - Peaje Santa Rosa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.095192,
@@ -116,7 +133,8 @@
    "via_visible": "RN-16",
    "punto": "Chiquimulilla",
    "nombre_visible": "RN-16 - Peaje Chiquimulilla",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.408713,
@@ -133,7 +151,8 @@
      "n": 1,
      "rumbo": 245,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 14.408713,
@@ -141,7 +160,8 @@
      "n": 1,
      "rumbo": 245,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -156,7 +176,8 @@
    "via_visible": "Autopista Palín - Escuintla",
    "punto": "Palín",
    "nombre_visible": "Autopista Palín - Escuintla - Peaje Palín",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.488891,
@@ -177,14 +198,16 @@
      "lon": -90.54146,
      "n": 2,
      "rumbo": 25,
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 14.487974,
      "lon": -90.542445,
      "n": 1,
      "rumbo": 49,
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 14.487976,
@@ -197,14 +220,16 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 14.488891,
      "lon": -90.541536,
      "n": 3,
      "rumbo": 217,
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -219,7 +244,8 @@
    "via_visible": "VAS",
    "punto": "Santa Inés Petapa",
    "nombre_visible": "VAS - Peaje Santa Inés Petapa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.492639,
@@ -234,7 +260,8 @@
      "n": 1,
      "rumbo": 152,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 14.492639,
@@ -266,7 +293,8 @@
    "via_visible": "Vía Alterna del Sur",
    "punto": "Zona 4 de Villa Nueva",
    "nombre_visible": "Vía Alterna del Sur - Peaje Zona 4 de Villa Nueva",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.494965,
@@ -285,7 +313,8 @@
      "n": 1,
      "rumbo": 69,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 14.495036,
@@ -293,7 +322,8 @@
      "n": 1,
      "rumbo": 248,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -304,7 +334,8 @@
    "via_visible": "VAS",
    "punto": "El Durazno",
    "nombre_visible": "VAS - Peaje El Durazno",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.496714,
@@ -324,7 +355,8 @@
      "n": 1,
      "rumbo": 93,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 14.497482,
@@ -337,7 +369,8 @@
      "n": 1,
      "rumbo": 300,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -352,7 +385,8 @@
    "via_visible": "Vía Alterna del Sur",
    "punto": "El Carmen Zona 4 de Villa Nueva",
    "nombre_visible": "Vía Alterna del Sur - Peaje El Carmen Zona 4 de Villa Nueva",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.498734,
@@ -369,7 +403,8 @@
      "n": 1,
      "rumbo": 351,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -380,7 +415,8 @@
    "via_visible": "Carretera al Pacífico",
    "punto": "Puesto de Cuarentena Las Palmas",
    "nombre_visible": "Carretera al Pacífico - Peaje Puesto de Cuarentena Las Palmas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.499141,
@@ -397,7 +433,8 @@
      "n": 1,
      "rumbo": 120,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 14.499141,
@@ -417,7 +454,8 @@
      "n": 1,
      "rumbo": 239,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -432,7 +470,8 @@
    "via_visible": "VAS",
    "punto": "Naciones Unidas",
    "nombre_visible": "VAS - Peaje Naciones Unidas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.53792,
@@ -449,7 +488,8 @@
      "n": 1,
      "rumbo": 29,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 14.537984,
@@ -457,7 +497,8 @@
      "n": 1,
      "rumbo": 204,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -468,7 +509,8 @@
    "via_visible": "VAS",
    "punto": "VAS: Zona 21",
    "nombre_visible": "VAS - Peaje VAS: Zona 21",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.545459,
@@ -497,7 +539,8 @@
    "via_visible": "3a Avenida Zona 1",
    "punto": "San Bernardino",
    "nombre_visible": "3a Avenida Zona 1 - Peaje San Bernardino",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.597881,
@@ -525,7 +568,8 @@
    "via_visible": "5a Calle",
    "punto": "Santa Catarina Pinula",
    "nombre_visible": "5a Calle - Peaje Santa Catarina Pinula",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 14.598273,
@@ -551,7 +595,8 @@
    "via_visible": "5a Avenida",
    "punto": "Mixco",
    "nombre_visible": "5a Avenida - Pórtico Mixco",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 17.117378,
@@ -568,7 +613,8 @@
      "rumbo": 340,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -579,10 +625,11 @@
    "via_visible": "RD PET-03",
    "punto": "Tikal ticket check station",
    "nombre_visible": "RD PET-03 - Peaje Tikal ticket check station",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-07T22:35Z",
+ "generado": "2026-12-01T01:40Z",
  "alertas": []
 }
