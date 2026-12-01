@@ -6,6 +6,20 @@
   "oficial": 0,
   "osm": 89,
   "armado": 28,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 112,
+    "UNKNOWN": 5
+   },
+   "funcion": {
+    "TRONCAL": 123,
+    "sin_funcion": 23,
+    "ENTRADA": 10,
+    "TRONCAL_COMPUESTA": 11,
+    "SALIDA": 4
+   },
+   "compuestas": 3
+  },
   "total": 117,
   "confianza_baja": 0,
   "excluidas": 1,
@@ -45,7 +59,8 @@
      "rumbo": 314,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -56,7 +71,8 @@
    "via_visible": "Carretera Costanera Sur",
    "punto": "Unidad de peaje Pozo Redondo",
    "nombre_visible": "Carretera Costanera Sur - Peaje Unidad de peaje Pozo Redondo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -17.832156,
@@ -73,7 +89,8 @@
      "n": 1,
      "rumbo": 118,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -17.832125,
@@ -81,7 +98,8 @@
      "n": 1,
      "rumbo": 298,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -92,7 +110,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de Peaje Tomasirí",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de Peaje Tomasirí",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -17.661523,
@@ -109,7 +128,8 @@
      "n": 1,
      "rumbo": 27,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -17.661504,
@@ -117,7 +137,8 @@
      "n": 1,
      "rumbo": 207,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -128,7 +149,8 @@
    "via_visible": "Carretera Moquegua - Ilo",
    "punto": "Unidad de peaje Ilo",
    "nombre_visible": "Carretera Moquegua - Ilo - Peaje Unidad de peaje Ilo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -17.214036,
@@ -146,7 +168,8 @@
      "rumbo": 318,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -157,7 +180,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de Peaje Montalvo",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de Peaje Montalvo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -17.067031,
@@ -174,7 +198,8 @@
      "n": 1,
      "rumbo": 156,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -17.067014,
@@ -182,7 +207,8 @@
      "n": 1,
      "rumbo": 336,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -193,7 +219,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de Peaje El Fiscal",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de Peaje El Fiscal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -17.005817,
@@ -211,7 +238,8 @@
      "rumbo": 257,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -222,7 +250,8 @@
    "via_visible": "Carretera Binacional",
    "punto": "Unidad de peaje Pampa Cuéllar",
    "nombre_visible": "Carretera Binacional - Peaje Unidad de peaje Pampa Cuéllar",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.983479,
@@ -240,7 +269,8 @@
      "rumbo": 267,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -251,7 +281,8 @@
    "via_visible": "Carretera Interoceánica Sur",
    "punto": "Unidad de peaje Matarani",
    "nombre_visible": "Carretera Interoceánica Sur - Peaje Unidad de peaje Matarani",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.802306,
@@ -269,7 +300,8 @@
      "rumbo": 229,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -280,7 +312,8 @@
    "via_visible": "Carretera Binacional",
    "punto": "Unidad de peaje Punta Perdida",
    "nombre_visible": "Carretera Binacional - Peaje Unidad de peaje Punta Perdida",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.646526,
@@ -297,7 +330,8 @@
      "n": 1,
      "rumbo": 7,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -16.64652,
@@ -305,7 +339,8 @@
      "n": 1,
      "rumbo": 186,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -316,7 +351,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de peaje Camaná",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de peaje Camaná",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.583333,
@@ -334,7 +370,8 @@
      "rumbo": 297,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -345,7 +382,8 @@
    "via_visible": "Carretera Binacional",
    "punto": "Unidad de peaje Sicuyani",
    "nombre_visible": "Carretera Binacional - Peaje Unidad de peaje Sicuyani",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.563508,
@@ -374,7 +412,8 @@
    "via_visible": "Avenida Panamericana",
    "punto": "Desaguadero",
    "nombre_visible": "Avenida Panamericana - Peaje Desaguadero",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.534698,
@@ -392,7 +431,8 @@
      "rumbo": 232,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -403,7 +443,8 @@
    "via_visible": "PE-36B",
    "punto": "Unidad de peaje Titire",
    "nombre_visible": "PE-36B - Peaje Unidad de peaje Titire",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.425977,
@@ -420,7 +461,8 @@
      "n": 1,
      "rumbo": 97,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -16.425951,
@@ -428,7 +470,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -439,7 +482,8 @@
    "via_visible": "Carretera Interoceánica Sur",
    "punto": "Unidad de peaje Variante de Uchumayo",
    "nombre_visible": "Carretera Interoceánica Sur - Peaje Unidad de peaje Variante de Uchumayo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.233934,
@@ -456,7 +500,8 @@
      "n": 1,
      "rumbo": 113,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -16.233863,
@@ -464,7 +509,8 @@
      "n": 1,
      "rumbo": 294,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -475,7 +521,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de peaje Ático",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de peaje Ático",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.078208,
@@ -493,7 +540,8 @@
      "rumbo": 114,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -504,7 +552,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Unidad de peaje Ilave",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Unidad de peaje Ilave",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -16.057239,
@@ -521,7 +570,8 @@
      "n": 2,
      "rumbo": 53,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -16.057197,
@@ -529,7 +579,8 @@
      "n": 1,
      "rumbo": 232,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -540,7 +591,8 @@
    "via_visible": "PE-34A",
    "punto": "Unidad de peaje Patahuasi",
    "nombre_visible": "PE-34A - Peaje Unidad de peaje Patahuasi",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -15.696833,
@@ -557,7 +609,8 @@
      "n": 1,
      "rumbo": 345,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -568,7 +621,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Unidad de peaje Caracoto",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Unidad de peaje Caracoto",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -15.688233,
@@ -586,7 +640,8 @@
      "rumbo": 279,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -597,7 +652,8 @@
    "via_visible": "PE-34A",
    "punto": "Unidade de peaje Santa Lucía",
    "nombre_visible": "PE-34A - Peaje Unidade de peaje Santa Lucía",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -15.66972,
@@ -614,7 +670,8 @@
      "n": 1,
      "rumbo": 110,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -15.669662,
@@ -622,7 +679,8 @@
      "n": 1,
      "rumbo": 290,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -633,7 +691,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de peaje Yauca",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de peaje Yauca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -15.645634,
@@ -652,7 +711,8 @@
      "rumbo": 352,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -663,7 +723,8 @@
    "via_visible": "Carretera al Colca",
    "punto": "San Andres",
    "nombre_visible": "Carretera al Colca - Peaje San Andres",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -15.617375,
@@ -682,7 +743,8 @@
      "rumbo": 335,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -693,7 +755,8 @@
    "via_visible": "Carretera Longitudinal del Colca",
    "punto": "Pinchollo",
    "nombre_visible": "Carretera Longitudinal del Colca - Peaje Pinchollo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -15.311584,
@@ -711,7 +774,8 @@
      "rumbo": 297,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -722,7 +786,8 @@
    "via_visible": "Carretera San Juan de Marcona",
    "punto": "Unidad de peaje San Juan de Marcona",
    "nombre_visible": "Carretera San Juan de Marcona - Peaje Unidad de peaje San Juan de Marcona",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.921216,
@@ -740,7 +805,8 @@
      "rumbo": 303,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -751,7 +817,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Ayaviri",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Ayaviri",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.80525,
@@ -768,7 +835,8 @@
      "n": 1,
      "rumbo": 126,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -779,7 +847,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de peaje Nazca",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de peaje Nazca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.638078,
@@ -797,7 +866,8 @@
      "rumbo": 198,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -808,7 +878,8 @@
    "via_visible": "Carretera Nasca - Abancay",
    "punto": "Unidad de peaje Pampa Galeras",
    "nombre_visible": "Carretera Nasca - Abancay - Peaje Unidad de peaje Pampa Galeras",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.557752,
@@ -817,7 +888,7 @@
    "tipo": "cabina",
    "via": "Carretera Nasca - Abancay",
    "ref": "PE-30A",
-   "localidad": "Pilluni",
+   "localidad": "Huaraccoyoc",
    "fuente": "armado",
    "cabinas": [
     {
@@ -827,7 +898,8 @@
      "rumbo": 288,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -836,9 +908,10 @@
    },
    "pais": "PE",
    "via_visible": "PE-30A",
-   "punto": "Pilluni",
-   "nombre_visible": "PE-30A - Peaje Pilluni",
-   "confianza": "media"
+   "punto": "Huaraccoyoc",
+   "nombre_visible": "PE-30A - Peaje Huaraccoyoc",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.553626,
@@ -857,7 +930,8 @@
      "rumbo": 17,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -868,7 +942,8 @@
    "via_visible": "PE-34B",
    "punto": "Union Soratira",
    "nombre_visible": "PE-34B - Peaje Union Soratira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.469795,
@@ -891,7 +966,8 @@
      "rumbo": 268,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -902,7 +978,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Aguas Calientes",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Aguas Calientes",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.198014,
@@ -921,7 +998,8 @@
      "rumbo": 284,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -932,7 +1010,8 @@
    "via_visible": "Carretera Ica - Carhuaz",
    "punto": "Laguna Grande Sector Muelle",
    "nombre_visible": "Carretera Ica - Carhuaz - Peaje Laguna Grande Sector Muelle",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -14.035429,
@@ -950,7 +1029,8 @@
      "rumbo": 318,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -961,7 +1041,8 @@
    "via_visible": "Carretera Interoceánica Puno - Madre de Dios",
    "punto": "Unidad de Peaje Macusani",
    "nombre_visible": "Carretera Interoceánica Puno - Madre de Dios - Peaje Unidad de Peaje Macusani",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.932178,
@@ -979,7 +1060,8 @@
      "n": 1,
      "rumbo": 275,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -990,7 +1072,8 @@
    "via_visible": "PE-1S",
    "punto": "Santa Cruz de Villacurí",
    "nombre_visible": "PE-1S - Peaje Santa Cruz de Villacurí",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.928332,
@@ -1008,7 +1091,8 @@
      "rumbo": 345,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1019,7 +1103,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Unidad de peaje Saylla",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Unidad de peaje Saylla",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.906003,
@@ -1037,7 +1122,8 @@
      "rumbo": 211,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1048,7 +1134,8 @@
    "via_visible": "Carretera Nasca - Abancay",
    "punto": "Unidad de peaje Pichirhua",
    "nombre_visible": "Carretera Nasca - Abancay - Peaje Unidad de peaje Pichirhua",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.86358,
@@ -1067,7 +1154,8 @@
      "rumbo": 48,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1078,14 +1166,15 @@
    "via_visible": "PE-28",
    "punto": "El Carmen",
    "nombre_visible": "PE-28 - Peaje El Carmen",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.841765,
    "lon": -71.281032,
-   "nombre": "Peaje cerca de Chillca (2)",
+   "nombre": "Peaje cerca de Patahuasi Hanchipacha (2)",
    "tipo": "cabina",
-   "localidad": "Chillca",
+   "localidad": "Patahuasi Hanchipacha",
    "fuente": "armado",
    "cabinas": [
     {
@@ -1102,17 +1191,18 @@
     "distancia_m": 0.0
    },
    "pais": "PE",
-   "punto": "Chillca",
-   "nombre_visible": "Peaje Chillca",
+   "punto": "Patahuasi Hanchipacha",
+   "nombre_visible": "Peaje Patahuasi Hanchipacha",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.825428,
    "lon": -71.238556,
-   "nombre": "Peaje cerca de Chillca",
+   "nombre": "Peaje cerca de Patahuasi Hanchipacha",
    "tipo": "cabina",
-   "localidad": "Chillca",
+   "localidad": "Patahuasi Hanchipacha",
    "fuente": "armado",
    "cabinas": [
     {
@@ -1129,10 +1219,11 @@
     "distancia_m": 0.0
    },
    "pais": "PE",
-   "punto": "Chillca",
-   "nombre_visible": "Peaje Chillca",
+   "punto": "Patahuasi Hanchipacha",
+   "nombre_visible": "Peaje Patahuasi Hanchipacha",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.667819,
@@ -1155,7 +1246,8 @@
    "via_visible": "PE-30C",
    "punto": "Entrada para Ausangate",
    "nombre_visible": "PE-30C - Peaje Entrada para Ausangate",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.605032,
@@ -1173,7 +1265,8 @@
      "rumbo": 152,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1184,7 +1277,8 @@
    "via_visible": "PE-28A",
    "punto": "Unidad de peaje Pacra",
    "nombre_visible": "PE-28A - Peaje Unidad de peaje Pacra",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.456325,
@@ -1202,7 +1296,8 @@
      "rumbo": 8,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1213,7 +1308,8 @@
    "via_visible": "Carretera Interoceánica Puno - Madre de Dios",
    "punto": "Unidad de peaje San Gaban",
    "nombre_visible": "Carretera Interoceánica Puno - Madre de Dios - Peaje Unidad de peaje San Gaban",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.386877,
@@ -1230,7 +1326,8 @@
      "n": 2,
      "rumbo": 152,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -13.386839,
@@ -1238,7 +1335,8 @@
      "n": 2,
      "rumbo": 331,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1249,7 +1347,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de Peaje Jahuay",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de Peaje Jahuay",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.374674,
@@ -1267,7 +1366,8 @@
      "rumbo": 151,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1278,7 +1378,8 @@
    "via_visible": "PE-28A",
    "punto": "Unidad de peaje Rumichaca",
    "nombre_visible": "PE-28A - Peaje Unidad de peaje Rumichaca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.283428,
@@ -1296,7 +1397,8 @@
      "rumbo": 37,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1307,7 +1409,8 @@
    "via_visible": "PE-30C",
    "punto": "Unidad de peaje Quincemil",
    "nombre_visible": "PE-30C - Peaje Unidad de peaje Quincemil",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.210739,
@@ -1325,7 +1428,8 @@
      "rumbo": 24,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1336,7 +1440,8 @@
    "via_visible": "PE-28A",
    "punto": "Unidad de Peaje Socos",
    "nombre_visible": "PE-28A - Peaje Unidad de Peaje Socos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -13.073787,
@@ -1354,7 +1459,8 @@
      "rumbo": 210,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1365,7 +1471,8 @@
    "via_visible": "Carretera Nuevo Imperial - Augusto B. Leguía",
    "punto": "Unidad de peaje Lunahuaná",
    "nombre_visible": "Carretera Nuevo Imperial - Augusto B. Leguía - Peaje Unidad de peaje Lunahuaná",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.881121,
@@ -1382,7 +1489,8 @@
      "n": 1,
      "rumbo": 87,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -12.881122,
@@ -1395,7 +1503,8 @@
      "n": 1,
      "rumbo": 267,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1406,7 +1515,8 @@
    "via_visible": "PE-30C",
    "punto": "Unidad de peaje Unión Progreso",
    "nombre_visible": "PE-30C - Peaje Unidad de peaje Unión Progreso",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.539953,
@@ -1426,7 +1536,8 @@
      "rumbo": 230,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1437,7 +1548,8 @@
    "via_visible": "PE-1S",
    "punto": "Las Salinas",
    "nombre_visible": "PE-1S - Peaje Las Salinas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.533238,
@@ -1454,7 +1566,8 @@
      "n": 2,
      "rumbo": 156,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1465,7 +1578,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Unidad de peaje de Chilca",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Unidad de peaje de Chilca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.366419,
@@ -1482,7 +1596,8 @@
      "n": 1,
      "rumbo": 315,
      "tipo": "CENTRAL",
-     "ancho": 42.0
+     "ancho": 42.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -12.366414,
@@ -1498,7 +1613,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Punta Negra",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Punta Negra",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.359593,
@@ -1516,7 +1632,8 @@
      "n": 1,
      "rumbo": 291,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1527,7 +1644,8 @@
    "via_visible": "PE-1S",
    "punto": "Punta Negra",
    "nombre_visible": "PE-1S - Peaje Punta Negra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.332323,
@@ -1545,7 +1663,8 @@
      "n": 3,
      "rumbo": 325,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1557,7 +1676,8 @@
    "punto": "Punta Hermosa",
    "nombre_visible": "PE-1S - Peaje Punta Hermosa",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.303551,
@@ -1575,7 +1695,8 @@
      "n": 1,
      "rumbo": 115,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1587,7 +1708,8 @@
    "punto": "Punta Hermosa",
    "nombre_visible": "PE-1S - Peaje Punta Hermosa",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.300464,
@@ -1607,7 +1729,8 @@
      "n": 1,
      "rumbo": 290,
      "tipo": "ENTRADA",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1618,7 +1741,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Arica",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Arica",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.300151,
@@ -1636,7 +1760,8 @@
      "rumbo": 40,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1647,7 +1772,8 @@
    "via_visible": "PE-30C",
    "punto": "Unidad de peaje Planchón",
    "nombre_visible": "PE-30C - Peaje Unidad de peaje Planchón",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.282407,
@@ -1665,7 +1791,8 @@
      "n": 1,
      "rumbo": 39,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -12.282407,
@@ -1673,7 +1800,8 @@
      "n": 1,
      "rumbo": 300,
      "tipo": "ENTRADA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1689,7 +1817,8 @@
    "punto": "Villa Libertad Casica",
    "nombre_visible": "PE-1S - Peaje Villa Libertad Casica",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.273231,
@@ -1707,7 +1836,8 @@
      "rumbo": 122,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -12.271455,
@@ -1716,7 +1846,8 @@
      "rumbo": 318,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1731,7 +1862,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Unidad de peaje Chacapampa",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Unidad de peaje Chacapampa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.254953,
@@ -1754,7 +1886,8 @@
      "n": 1,
      "rumbo": 208,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1766,7 +1899,8 @@
    "punto": "Villa Libertad Casica",
    "nombre_visible": "PE-1S - Peaje Villa Libertad Casica",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.226824,
@@ -1783,7 +1917,8 @@
      "n": 1,
      "rumbo": 135,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.228027,
@@ -1801,7 +1936,8 @@
      "n": 1,
      "rumbo": 134,
      "tipo": "CENTRAL",
-     "ancho": 35.0
+     "ancho": 35.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -1816,7 +1952,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Villa",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Villa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.217865,
@@ -1833,7 +1970,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": -12.21796,
@@ -1841,7 +1979,8 @@
      "n": 1,
      "rumbo": 95,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -12.217517,
@@ -1849,7 +1988,8 @@
      "n": 1,
      "rumbo": 265,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1860,7 +2000,8 @@
    "via_visible": "Carretera Panamericana Sur",
    "punto": "Quebrada Verde",
    "nombre_visible": "Carretera Panamericana Sur - Peaje Quebrada Verde",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.168079,
@@ -1878,7 +2019,8 @@
      "rumbo": 143,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1889,7 +2031,8 @@
    "via_visible": "PE-3S",
    "punto": "Unidad de peaje Huacrapuquio",
    "nombre_visible": "PE-3S - Peaje Unidad de peaje Huacrapuquio",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.129576,
@@ -1914,7 +2057,8 @@
    "via_visible": "Avenida República de Panamá",
    "punto": "Lima",
    "nombre_visible": "Avenida República de Panamá - Peaje Lima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.122078,
@@ -1941,7 +2085,8 @@
    "via_visible": "El Cascajal",
    "punto": "Garita de control",
    "nombre_visible": "El Cascajal - Peaje Garita de control",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.076947,
@@ -1972,7 +2117,8 @@
    "pais": "PE",
    "punto": "La Panicie",
    "nombre_visible": "Peaje La Panicie",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.069085,
@@ -1989,7 +2135,8 @@
      "n": 1,
      "rumbo": 213,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.069085,
@@ -1997,7 +2144,8 @@
      "n": 4,
      "rumbo": 206,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.067965,
@@ -2005,7 +2153,8 @@
      "n": 1,
      "rumbo": 17,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.067842,
@@ -2013,7 +2162,8 @@
      "n": 1,
      "rumbo": 200,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.067337,
@@ -2021,7 +2171,8 @@
      "n": 1,
      "rumbo": 67,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": -12.066983,
@@ -2029,14 +2180,16 @@
      "n": 1,
      "rumbo": 312,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -12.066957,
      "lon": -76.971607,
      "n": 1,
      "rumbo": 193,
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.066661,
@@ -2044,7 +2197,8 @@
      "n": 3,
      "rumbo": 14,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.065864,
@@ -2052,7 +2206,8 @@
      "n": 1,
      "rumbo": 9,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -2067,7 +2222,8 @@
    "via_visible": "Vía de Evitamiento",
    "punto": "Entrada de Monterrico para buses",
    "nombre_visible": "Vía de Evitamiento - Peaje Entrada de Monterrico para buses",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": -12.05778,
@@ -2095,7 +2251,8 @@
    "via_visible": "PE-20",
    "punto": "Callao",
    "nombre_visible": "PE-20 - Peaje Callao",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.057491,
@@ -2114,7 +2271,8 @@
      "n": 1,
      "rumbo": 196,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": -12.056688,
@@ -2122,7 +2280,8 @@
      "n": 1,
      "rumbo": 295,
      "tipo": "ENTRADA",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2137,7 +2296,8 @@
    "via_visible": "PE-1N",
    "punto": "Santa María de Huachipa",
    "nombre_visible": "PE-1N - Peaje Santa María de Huachipa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": -12.043344,
@@ -2154,7 +2314,8 @@
      "n": 1,
      "rumbo": 277,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2165,7 +2326,8 @@
    "via_visible": "Vía Expresa Línea Amarilla",
    "punto": "Huánuco",
    "nombre_visible": "Vía Expresa Línea Amarilla - Peaje Huánuco",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": -12.038022,
@@ -2194,7 +2356,8 @@
      "n": 1,
      "rumbo": 139,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -12.037257,
@@ -2202,7 +2365,8 @@
      "n": 1,
      "rumbo": 144,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -2217,7 +2381,8 @@
    "via_visible": "Vía Expresa Línea Amarilla",
    "punto": "Estadio",
    "nombre_visible": "Vía Expresa Línea Amarilla - Peaje Estadio",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": -12.031933,
@@ -2254,7 +2419,8 @@
    "via_visible": "PE-22",
    "punto": "Santa María de Huachipa",
    "nombre_visible": "PE-22 - Peaje Santa María de Huachipa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.022319,
@@ -2272,7 +2438,8 @@
      "n": 2,
      "rumbo": 70,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -12.02079,
@@ -2294,7 +2461,8 @@
    "via_visible": "PE-20B",
    "punto": "Callao",
    "nombre_visible": "PE-20B - Peaje Callao",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -12.01826,
@@ -2319,7 +2487,8 @@
    "via_visible": "Avenida Alejandro Bertello Bollati",
    "punto": "Callao",
    "nombre_visible": "Avenida Alejandro Bertello Bollati - Peaje Callao",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.911234,
@@ -2336,7 +2505,8 @@
      "n": 1,
      "rumbo": 72,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -11.911174,
@@ -2344,7 +2514,8 @@
      "n": 1,
      "rumbo": 250,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2355,7 +2526,8 @@
    "via_visible": "Carretera Central",
    "punto": "Unidad de peaje Corcona",
    "nombre_visible": "Carretera Central - Peaje Unidad de peaje Corcona",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.747527,
@@ -2372,7 +2544,8 @@
      "n": 1,
      "rumbo": 41,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -11.747492,
@@ -2380,7 +2553,8 @@
      "n": 1,
      "rumbo": 221,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2391,7 +2565,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje Variante de Pasamayo",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje Variante de Pasamayo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.743884,
@@ -2414,7 +2589,8 @@
      "rumbo": 342,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2425,7 +2601,8 @@
    "via_visible": "Carretera Serpentín de Pasamayo",
    "punto": "Unidad de peaje Serpentín de Pasamayo",
    "nombre_visible": "Carretera Serpentín de Pasamayo - Peaje Unidad de peaje Serpentín de Pasamayo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.627275,
@@ -2443,7 +2620,8 @@
      "rumbo": 83,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2454,7 +2632,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Sur",
    "punto": "Unidad de peaje Quiulla",
    "nombre_visible": "Carretera Longitudinal de la Sierra Sur - Peaje Unidad de peaje Quiulla",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.448105,
@@ -2471,7 +2650,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -11.448076,
@@ -2479,7 +2659,8 @@
      "n": 1,
      "rumbo": 214,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2490,7 +2671,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Norte",
    "punto": "Unidad de peaje Casaracra",
    "nombre_visible": "Carretera Longitudinal de la Sierra Norte - Peaje Unidad de peaje Casaracra",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.440616,
@@ -2508,7 +2690,8 @@
      "rumbo": 137,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2519,7 +2702,8 @@
    "via_visible": "PE-30C",
    "punto": "Unidad de peaje San Lorenzo",
    "nombre_visible": "PE-30C - Peaje Unidad de peaje San Lorenzo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.345024,
@@ -2536,7 +2720,8 @@
      "rumbo": 51,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2547,7 +2732,8 @@
    "via_visible": "PE-20C",
    "punto": "Unidad de Peaje Huataya",
    "nombre_visible": "PE-20C - Peaje Unidad de Peaje Huataya",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.191429,
@@ -2564,7 +2750,8 @@
      "n": 1,
      "rumbo": 145,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -11.191374,
@@ -2572,7 +2759,8 @@
      "n": 1,
      "rumbo": 325,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2583,7 +2771,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje El Paraíso",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje El Paraíso",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -11.149508,
@@ -2601,7 +2790,8 @@
      "rumbo": 84,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2612,7 +2802,8 @@
    "via_visible": "Carretera Central",
    "punto": "Unidad de peaje Chalhuapuquio",
    "nombre_visible": "Carretera Central - Peaje Unidad de peaje Chalhuapuquio",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -10.602451,
@@ -2629,7 +2820,8 @@
      "n": 1,
      "rumbo": 178,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -10.602449,
@@ -2637,7 +2829,8 @@
      "n": 1,
      "rumbo": 358,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2648,7 +2841,8 @@
    "via_visible": "Panamericana Norte",
    "punto": "Unidad de peaje Fortaleza",
    "nombre_visible": "Panamericana Norte - Peaje Unidad de peaje Fortaleza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -10.57202,
@@ -2665,7 +2859,8 @@
      "n": 1,
      "rumbo": 39,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -10.571998,
@@ -2673,7 +2868,8 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2684,7 +2880,8 @@
    "via_visible": "Carretera a Huaraz",
    "punto": "Unidad de peaje Tunán",
    "nombre_visible": "Carretera a Huaraz - Peaje Unidad de peaje Tunán",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -10.197093,
@@ -2701,7 +2898,8 @@
      "rumbo": 54,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2712,7 +2910,8 @@
    "via_visible": "Via Llamac-Chiquián",
    "punto": "Llamac",
    "nombre_visible": "Via Llamac-Chiquián - Peaje Llamac",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -10.141266,
@@ -2730,7 +2929,8 @@
      "rumbo": 159,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2741,7 +2941,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Norte",
    "punto": "Unidad de peaje Ambo",
    "nombre_visible": "Carretera Longitudinal de la Sierra Norte - Peaje Unidad de peaje Ambo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -10.103009,
@@ -2759,7 +2960,8 @@
      "n": 1,
      "rumbo": 155,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -10.102974,
@@ -2767,7 +2969,8 @@
      "n": 1,
      "rumbo": 334,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2778,7 +2981,8 @@
    "via_visible": "PE-1N",
    "punto": "9 de Octubre",
    "nombre_visible": "PE-1N - Peaje 9 de Octubre",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.92387,
@@ -2795,7 +2999,8 @@
      "n": 1,
      "rumbo": 0,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -9.92387,
@@ -2803,7 +3008,8 @@
      "n": 1,
      "rumbo": 180,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2814,7 +3020,8 @@
    "via_visible": "Panamericana Norte",
    "punto": "Unidad de peaje Huarmey",
    "nombre_visible": "Panamericana Norte - Peaje Unidad de peaje Huarmey",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.877952,
@@ -2832,7 +3039,8 @@
      "rumbo": 177,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2843,7 +3051,8 @@
    "via_visible": "Carretera Longitudinal de la Sierra Norte",
    "punto": "Unidad de peaje Catac",
    "nombre_visible": "Carretera Longitudinal de la Sierra Norte - Peaje Unidad de peaje Catac",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.839516,
@@ -2861,7 +3070,8 @@
      "rumbo": 89,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2872,14 +3082,15 @@
    "via_visible": "Carretera Central",
    "punto": "Unidad de peaje Chullqui",
    "nombre_visible": "Carretera Central - Peaje Unidad de peaje Chullqui",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.362303,
    "lon": -77.523029,
-   "nombre": "Peaje cerca de Aco",
+   "nombre": "Peaje cerca de Atocpampa",
    "tipo": "cabina",
-   "localidad": "Aco",
+   "localidad": "Atocpampa",
    "fuente": "armado",
    "cabinas": [
     {
@@ -2889,7 +3100,8 @@
      "rumbo": 337,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2897,9 +3109,10 @@
     "distancia_m": 0.0
    },
    "pais": "PE",
-   "punto": "Aco",
-   "nombre_visible": "Peaje Aco",
-   "confianza": "media"
+   "punto": "Atocpampa",
+   "nombre_visible": "Peaje Atocpampa",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.296272,
@@ -2908,7 +3121,7 @@
    "tipo": "cabina",
    "via": "Panamericana Norte",
    "ref": "PE-1N",
-   "localidad": "Huambacho el Arenal",
+   "localidad": "Huambacho la Huaca",
    "fuente": "armado",
    "cabinas": [
     {
@@ -2917,7 +3130,8 @@
      "n": 1,
      "rumbo": 157,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -9.296242,
@@ -2925,7 +3139,8 @@
      "n": 1,
      "rumbo": 337,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2934,9 +3149,10 @@
    },
    "pais": "PE",
    "via_visible": "PE-1N",
-   "punto": "Huambacho el Arenal",
-   "nombre_visible": "PE-1N - Peaje Huambacho el Arenal",
-   "confianza": "media"
+   "punto": "Huambacho la Huaca",
+   "nombre_visible": "PE-1N - Peaje Huambacho la Huaca",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.174195,
@@ -2954,7 +3170,8 @@
      "rumbo": 133,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2965,7 +3182,8 @@
    "via_visible": "Panamericana Norte",
    "punto": "Unidad de peaje Vesique",
    "nombre_visible": "Panamericana Norte - Peaje Unidad de peaje Vesique",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -9.048907,
@@ -2982,7 +3200,8 @@
      "n": 1,
      "rumbo": 5,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -9.048895,
@@ -2990,7 +3209,8 @@
      "n": 1,
      "rumbo": 183,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3001,7 +3221,8 @@
    "via_visible": "PE-1NQ",
    "punto": "Santa",
    "nombre_visible": "PE-1NQ - Peaje Santa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": -8.377915,
@@ -3019,7 +3240,8 @@
      "n": 1,
      "rumbo": 140,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -8.377862,
@@ -3027,7 +3249,8 @@
      "n": 1,
      "rumbo": 317,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3038,7 +3261,8 @@
    "via_visible": "PE-1N",
    "punto": "Puerto Morín",
    "nombre_visible": "PE-1N - Peaje Puerto Morín",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -8.028759,
@@ -3056,7 +3280,8 @@
      "rumbo": 201,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3067,7 +3292,8 @@
    "via_visible": "Carretera Industrial",
    "punto": "Unidad de peaje Menocucho",
    "nombre_visible": "Carretera Industrial - Peaje Unidad de peaje Menocucho",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -7.875842,
@@ -3084,7 +3310,8 @@
      "n": 3,
      "rumbo": 155,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -7.875793,
@@ -3092,7 +3319,8 @@
      "n": 2,
      "rumbo": 334,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3103,7 +3331,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Chicama",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Chicama",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -7.304565,
@@ -3121,7 +3350,8 @@
      "rumbo": 273,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3132,7 +3362,8 @@
    "via_visible": "Carretera Ciudad de Dios - Cajamarca",
    "punto": "Unidad de peaje Ciudad de Dios",
    "nombre_visible": "Carretera Ciudad de Dios - Cajamarca - Peaje Unidad de peaje Ciudad de Dios",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -7.111671,
@@ -3149,7 +3380,8 @@
      "n": 2,
      "rumbo": 129,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -7.111631,
@@ -3157,7 +3389,8 @@
      "n": 2,
      "rumbo": 308,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3168,7 +3401,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Pacanguilla",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Pacanguilla",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.925763,
@@ -3185,7 +3419,8 @@
      "rumbo": 220,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3196,7 +3431,8 @@
    "via_visible": "PE-1NI",
    "punto": "San Nicolás",
    "nombre_visible": "PE-1NI - Peaje San Nicolás",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.702499,
@@ -3213,7 +3449,8 @@
      "rumbo": 196,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3224,7 +3461,8 @@
    "via_visible": "PE-06A",
    "punto": "Unidad de peaje Cuculí",
    "nombre_visible": "PE-06A - Peaje Unidad de peaje Cuculí",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.667173,
@@ -3241,7 +3479,8 @@
      "n": 3,
      "rumbo": 15,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -6.667156,
@@ -3249,7 +3488,8 @@
      "n": 2,
      "rumbo": 197,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3260,7 +3500,8 @@
    "via_visible": "Carretera Lambayeque - Olmos",
    "punto": "Unidad de peaje Mocce",
    "nombre_visible": "Carretera Lambayeque - Olmos - Peaje Unidad de peaje Mocce",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.534396,
@@ -3279,7 +3520,8 @@
      "rumbo": 127,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3290,7 +3532,8 @@
    "via_visible": "PE-1N",
    "punto": "Mórrope",
    "nombre_visible": "PE-1N - Peaje Mórrope",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.500995,
@@ -3308,7 +3551,8 @@
      "rumbo": 127,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3319,7 +3563,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Morrope",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Morrope",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.312383,
@@ -3336,7 +3581,8 @@
      "rumbo": 0,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 15.0
+     "ancho": 15.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3347,7 +3593,8 @@
    "via_visible": "PE-5NB",
    "punto": "Unidad de peaje Pongo",
    "nombre_visible": "PE-5NB - Peaje Unidad de peaje Pongo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -6.053763,
@@ -3365,7 +3612,8 @@
      "rumbo": 305,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3376,7 +3624,8 @@
    "via_visible": "Carretera Presidente Fernando Belaúnde Terry",
    "punto": "Unidad de peaje Moyobamba",
    "nombre_visible": "Carretera Presidente Fernando Belaúnde Terry - Peaje Unidad de peaje Moyobamba",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.947406,
@@ -3394,7 +3643,8 @@
      "rumbo": 58,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3405,7 +3655,8 @@
    "via_visible": "Carretera Interocéanica Norte",
    "punto": "Unidad de peaje Olmos",
    "nombre_visible": "Carretera Interocéanica Norte - Peaje Unidad de peaje Olmos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.940134,
@@ -3423,7 +3674,8 @@
      "rumbo": 108,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3434,7 +3686,8 @@
    "via_visible": "Carretera Presidente Fernando Belaúnde Terry",
    "punto": "Unidad de peaje Pomahuanca",
    "nombre_visible": "Carretera Presidente Fernando Belaúnde Terry - Peaje Unidad de peaje Pomahuanca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.931825,
@@ -3452,7 +3705,8 @@
      "rumbo": 181,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3463,7 +3717,8 @@
    "via_visible": "Carretera Presidente Fernando Belaúnde Terry",
    "punto": "Unidad de peaje Pedro Ruiz",
    "nombre_visible": "Carretera Presidente Fernando Belaúnde Terry - Peaje Unidad de peaje Pedro Ruiz",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.74472,
@@ -3481,7 +3736,8 @@
      "rumbo": 58,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3492,7 +3748,8 @@
    "via_visible": "Carretera Presidente Fernando Belaúnde Terry",
    "punto": "Unidad de peaje Utcubamba",
    "nombre_visible": "Carretera Presidente Fernando Belaúnde Terry - Peaje Unidad de peaje Utcubamba",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.697502,
@@ -3510,7 +3767,8 @@
      "rumbo": 292,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3521,7 +3779,8 @@
    "via_visible": "Carretera Presidente Fernando Belaúnde Terry",
    "punto": "Unidad de peaje Aguas Claras",
    "nombre_visible": "Carretera Presidente Fernando Belaúnde Terry - Peaje Unidad de peaje Aguas Claras",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.634429,
@@ -3539,7 +3798,8 @@
      "rumbo": 346,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3550,7 +3810,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Nuevo Peaje Piura",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Nuevo Peaje Piura",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.423317,
@@ -3567,7 +3828,8 @@
      "rumbo": 67,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3578,7 +3840,8 @@
    "via_visible": "PE-02A",
    "punto": "Unidad de peaje Loma Larga Baja",
    "nombre_visible": "PE-02A - Peaje Unidad de peaje Loma Larga Baja",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.289037,
@@ -3596,7 +3859,8 @@
      "rumbo": 12,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3607,7 +3871,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje Bayovar",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje Bayovar",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.165575,
@@ -3625,7 +3890,8 @@
      "rumbo": 275,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3636,7 +3902,8 @@
    "via_visible": "Carretera Interoceánica Norte",
    "punto": "Unidad de peaje Km 50- Chulucanas",
    "nombre_visible": "Carretera Interoceánica Norte - Peaje Unidad de peaje Km 50- Chulucanas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.108923,
@@ -3653,7 +3920,8 @@
      "n": 1,
      "rumbo": 98,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -5.108839,
@@ -3661,7 +3929,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3672,7 +3941,8 @@
    "via_visible": "Carretera Paita - Piura",
    "punto": "Unidad de peaje Paita",
    "nombre_visible": "Carretera Paita - Piura - Peaje Unidad de peaje Paita",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -5.038423,
@@ -3689,7 +3959,8 @@
      "n": 1,
      "rumbo": 3,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -5.038421,
@@ -3697,7 +3968,8 @@
      "n": 1,
      "rumbo": 183,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3708,7 +3980,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje Sullana",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje Sullana",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -4.934454,
@@ -3726,7 +3999,8 @@
      "rumbo": 247,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3737,7 +4011,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje Tambo Grande",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje Tambo Grande",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -4.601313,
@@ -3755,7 +4030,8 @@
      "rumbo": 304,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3766,7 +4042,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje Talara",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje Talara",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -3.932317,
@@ -3784,7 +4061,8 @@
      "rumbo": 62,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3795,7 +4073,8 @@
    "via_visible": "Carretera Panamericana Norte",
    "punto": "Unidad de peaje Cancas",
    "nombre_visible": "Carretera Panamericana Norte - Peaje Unidad de peaje Cancas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -3821,6 +4100,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-23T13:31Z",
+ "generado": "2026-12-01T00:40Z",
  "alertas": []
 }
