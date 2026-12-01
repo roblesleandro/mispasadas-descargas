@@ -6,6 +6,16 @@
   "oficial": 0,
   "osm": 3,
   "armado": 2,
+  "geoceldas6": {
+   "modalidad": {
+    "UNKNOWN": 5
+   },
+   "funcion": {
+    "sin_funcion": 5,
+    "TRONCAL": 2
+   },
+   "compuestas": 0
+  },
   "total": 5,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -49,7 +59,8 @@
    "pais": "GY",
    "punto": "Demerara Timbers Ltd.",
    "nombre_visible": "Toll Demerara Timbers Ltd.",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 5.995373,
@@ -75,7 +86,8 @@
    "via_visible": "Soesdyke-Linden Highway",
    "punto": "Linden",
    "nombre_visible": "Soesdyke-Linden Highway - Toll Linden",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 6.007946,
@@ -98,7 +110,8 @@
    "via_visible": "Soesdyke-Linden Highway",
    "punto": "Mayor & Town Council - Town of Linden",
    "nombre_visible": "Soesdyke-Linden Highway - Toll Mayor & Town Council - Town of Linden",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 6.281259,
@@ -120,7 +133,8 @@
      "n": 1,
      "rumbo": 105,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -131,7 +145,8 @@
    "via_visible": "West Berbice Highway",
    "punto": "Rosignol",
    "nombre_visible": "West Berbice Highway - Toll Rosignol",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 6.767442,
@@ -153,7 +168,8 @@
      "rumbo": 299,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -164,10 +180,11 @@
    "via_visible": "Demerara Harbour Bridge",
    "punto": "Demerara Harbour Bridge Toll Booth",
    "nombre_visible": "Demerara Harbour Bridge - Toll Demerara Harbour Bridge Toll Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-08T01:11Z",
+ "generado": "2026-12-01T02:44Z",
  "alertas": []
 }
