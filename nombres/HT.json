@@ -6,6 +6,16 @@
   "oficial": 0,
   "osm": 0,
   "armado": 2,
+  "geoceldas6": {
+   "modalidad": {
+    "UNKNOWN": 1,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "sin_funcion": 2
+   },
+   "compuestas": 0
+  },
   "total": 2,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -52,7 +62,8 @@
    "via_visible": "Route de Waaf Jérémie",
    "punto": "Bellecourt",
    "nombre_visible": "Route de Waaf Jérémie - Péage Bellecourt",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 18.664293,
@@ -78,10 +89,11 @@
    "pais": "HT",
    "punto": "Lerebours",
    "nombre_visible": "Portique Lerebours",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-08T00:32Z",
+ "generado": "2026-12-01T02:32Z",
  "alertas": []
 }
