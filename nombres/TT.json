@@ -6,6 +6,15 @@
   "oficial": 0,
   "osm": 3,
   "armado": 0,
+  "geoceldas6": {
+   "modalidad": {
+    "UNKNOWN": 3
+   },
+   "funcion": {
+    "sin_funcion": 4
+   },
+   "compuestas": 0
+  },
   "total": 3,
   "confianza_baja": 0,
   "excluidas": 1,
@@ -17,8 +26,8 @@
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 2,
-   "corregidas": 2,
+   "ok": 3,
+   "corregidas": 1,
    "sin_referencia": 0,
    "corrida_anterior": {
     "ok": 3,
@@ -49,7 +58,8 @@
    "pais": "TT",
    "punto": "MSC Gard Booth",
    "nombre_visible": "Toll MSC Gard Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 10.294098,
@@ -80,7 +90,8 @@
    "pais": "TT",
    "punto": "Security Booth",
    "nombre_visible": "Toll Security Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 10.645473,
@@ -102,22 +113,20 @@
    "pais": "TT",
    "punto": "Republic Bank Security Booth",
    "nombre_visible": "Toll Republic Bank Security Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "UNKNOWN"
   }
  ],
  "excluidas": [
   {
-   "lat": 10.603425,
-   "lon": -61.341161,
-   "nombre": "Caribbean Airlines Employee Parking",
+   "lat": 10.603778,
+   "lon": -61.339167,
+   "nombre": "Peaje Piarco International Airport",
    "tipo": "cabina",
-   "fuente": "osm",
+   "via": "Piarco International Airport",
+   "localidad": "Piarco",
+   "fuente": "armado",
    "cabinas": [
-    {
-     "lat": 10.603425,
-     "lon": -61.341161,
-     "n": 2
-    },
     {
      "lat": 10.603778,
      "lon": -61.339167,
@@ -125,16 +134,12 @@
     }
    ],
    "posicion": {
-    "estado": "corregida",
-    "antes_m": 74,
-    "centro_plaza": [
-     10.603543,
-     -61.340496
-    ]
+    "estado": "ok",
+    "distancia_m": 0.0
    },
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-08T01:18Z",
+ "generado": "2026-12-01T02:55Z",
  "alertas": []
 }
