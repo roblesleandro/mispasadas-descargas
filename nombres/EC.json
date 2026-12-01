@@ -6,6 +6,17 @@
   "oficial": 1,
   "osm": 24,
   "armado": 33,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 55,
+    "FREE_FLOW": 3
+   },
+   "funcion": {
+    "sin_funcion": 25,
+    "TRONCAL": 72
+   },
+   "compuestas": 0
+  },
   "total": 58,
   "confianza_baja": 0,
   "excluidas": 1,
@@ -53,7 +64,8 @@
    "via_visible": "E35",
    "punto": "Loja",
    "nombre_visible": "E35 - Peaje Loja",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -3.272282,
@@ -71,7 +83,8 @@
      "rumbo": 149,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -82,7 +95,8 @@
    "via_visible": "Carretera La Ramada Nabón",
    "punto": "Shiña",
    "nombre_visible": "Carretera La Ramada Nabón - Pórtico Shiña",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -3.156588,
@@ -99,7 +113,8 @@
      "rumbo": 291,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -110,7 +125,8 @@
    "via_visible": "García Moreno",
    "punto": "de El Chorro",
    "nombre_visible": "García Moreno - Peaje de El Chorro",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -3.124981,
@@ -128,7 +144,8 @@
      "n": 1,
      "rumbo": 13,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -3.124953,
@@ -136,7 +153,8 @@
      "n": 1,
      "rumbo": 193,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -147,7 +165,8 @@
    "via_visible": "E25",
    "punto": "Rio Bonito",
    "nombre_visible": "E25 - Peaje Rio Bonito",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.974771,
@@ -165,7 +184,8 @@
      "rumbo": 77,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -176,7 +196,8 @@
    "via_visible": "Vía a Tutupali",
    "punto": "Guagua Tarqui",
    "nombre_visible": "Vía a Tutupali - Peaje Guagua Tarqui",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.967024,
@@ -193,7 +214,8 @@
      "rumbo": 196,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -204,7 +226,8 @@
    "via_visible": "Vía Tarqui - Gullanzhapa - Turi",
    "punto": "El verde",
    "nombre_visible": "Vía Tarqui - Gullanzhapa - Turi - Peaje El verde",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.962182,
@@ -222,7 +245,8 @@
      "rumbo": 80,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -233,7 +257,8 @@
    "via_visible": "Vía a Tutupali",
    "punto": "Nero",
    "nombre_visible": "Vía a Tutupali - Peaje Nero",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.790261,
@@ -251,7 +276,8 @@
      "n": 1,
      "rumbo": 24,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.790229,
@@ -259,7 +285,8 @@
      "n": 1,
      "rumbo": 206,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -270,7 +297,8 @@
    "via_visible": "E25",
    "punto": "Jaime Roldos",
    "nombre_visible": "E25 - Peaje Jaime Roldos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.784652,
@@ -288,7 +316,8 @@
      "rumbo": 229,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -300,7 +329,8 @@
    "punto": "Control Integrado",
    "nombre_visible": "Vía Cuenca - Molleturo - Puerto Inca - Peaje Control Integrado",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.784636,
@@ -318,7 +348,8 @@
      "rumbo": 200,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -330,7 +361,8 @@
    "punto": "Control Integrado",
    "nombre_visible": "Vía Cuenca - Molleturo - Puerto Inca - Peaje Control Integrado",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.614388,
@@ -349,7 +381,8 @@
      "rumbo": 142,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -360,7 +393,8 @@
    "via_visible": "Vía Cuenca - Molleturo - Puerto Inca",
    "punto": "San Rafael",
    "nombre_visible": "Vía Cuenca - Molleturo - Puerto Inca - Peaje San Rafael",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.553934,
@@ -377,7 +411,8 @@
      "n": 1,
      "rumbo": 49,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.553882,
@@ -385,7 +420,8 @@
      "n": 1,
      "rumbo": 230,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -396,7 +432,8 @@
    "via_visible": "E25",
    "punto": "Puerto Inca",
    "nombre_visible": "E25 - Peaje Puerto Inca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.391786,
@@ -413,7 +450,8 @@
      "n": 1,
      "rumbo": 106,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.391764,
@@ -421,7 +459,8 @@
      "n": 1,
      "rumbo": 286,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.391706,
@@ -437,7 +476,8 @@
    "via_visible": "Vía a la Costa",
    "punto": "Olmedo",
    "nombre_visible": "Vía a la Costa - Peaje Olmedo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.347659,
@@ -455,7 +495,8 @@
      "rumbo": 131,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -466,7 +507,8 @@
    "via_visible": "E45",
    "punto": "Rio Blanco",
    "nombre_visible": "E45 - Pórtico Rio Blanco",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -2.302651,
@@ -484,7 +526,8 @@
      "rumbo": 82,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -495,7 +538,8 @@
    "via_visible": "E487",
    "punto": "El Triunfo",
    "nombre_visible": "E487 - Peaje El Triunfo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.232435,
@@ -513,7 +557,8 @@
      "n": 1,
      "rumbo": 358,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.232366,
@@ -521,7 +566,8 @@
      "n": 1,
      "rumbo": 202,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -536,7 +582,8 @@
    "via_visible": "E25",
    "punto": "Virgen de Fátima",
    "nombre_visible": "E25 - Peaje Virgen de Fátima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.222304,
@@ -555,7 +602,8 @@
      "n": 2,
      "rumbo": 57,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.222258,
@@ -568,7 +616,8 @@
      "n": 1,
      "rumbo": 237,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -579,7 +628,8 @@
    "via_visible": "Vía a la Costa",
    "punto": "Chongón",
    "nombre_visible": "Vía a la Costa - Peaje Chongón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.218796,
@@ -598,7 +648,8 @@
      "rumbo": 283,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -609,7 +660,8 @@
    "via_visible": "Vía Durán - Vírgen de Fátima",
    "punto": "Santay",
    "nombre_visible": "Vía Durán - Vírgen de Fátima - Peaje Santay",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.202231,
@@ -626,7 +678,8 @@
      "n": 4,
      "rumbo": 114,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.202234,
@@ -639,7 +692,8 @@
      "n": 4,
      "rumbo": 287,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -650,7 +704,8 @@
    "via_visible": "Vía Guayaquil - Vírgen de Fátima",
    "punto": "Boliche",
    "nombre_visible": "Vía Guayaquil - Vírgen de Fátima - Peaje Boliche",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.12788,
@@ -667,7 +722,8 @@
      "n": 3,
      "rumbo": 50,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.127822,
@@ -675,7 +731,8 @@
      "n": 3,
      "rumbo": 229,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -686,7 +743,8 @@
    "via_visible": "Vía San Jacinto de Yaguachi - Durán",
    "punto": "Yaguachi",
    "nombre_visible": "Vía San Jacinto de Yaguachi - Durán - Peaje Yaguachi",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.046248,
@@ -703,7 +761,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -2.046179,
@@ -711,7 +770,8 @@
      "n": 1,
      "rumbo": 279,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -722,7 +782,8 @@
    "via_visible": "Vía San Jacinto de Yaguachi - Samborondón",
    "punto": "El P. A. N.",
    "nombre_visible": "Vía San Jacinto de Yaguachi - Samborondón - Peaje El P. A. N.",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -2.036138,
@@ -743,7 +804,8 @@
      "n": 1,
      "rumbo": 265,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -754,7 +816,8 @@
    "via_visible": "Vía Samborondon - Guayaquil",
    "punto": "Samborondón",
    "nombre_visible": "Vía Samborondon - Guayaquil - Peaje Samborondón",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.948007,
@@ -770,7 +833,8 @@
      "n": 4,
      "rumbo": 3,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.948008,
@@ -778,7 +842,8 @@
      "n": 4,
      "rumbo": 183,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.947981,
@@ -794,7 +859,8 @@
    "via_visible": "E48",
    "punto": "Chivería",
    "nombre_visible": "E48 - Peaje Chivería",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.941229,
@@ -818,7 +884,8 @@
      "n": 2,
      "rumbo": 159,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.941201,
@@ -826,7 +893,8 @@
      "n": 2,
      "rumbo": 340,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -837,7 +905,8 @@
    "via_visible": "Vía a Salitre",
    "punto": "El Naranjo",
    "nombre_visible": "Vía a Salitre - Peaje El Naranjo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.778629,
@@ -855,7 +924,8 @@
      "n": 2,
      "rumbo": 116,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.778616,
@@ -868,7 +938,8 @@
      "n": 2,
      "rumbo": 307,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -879,7 +950,8 @@
    "via_visible": "E482",
    "punto": "Potrerillo",
    "nombre_visible": "E482 - Peaje Potrerillo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.574828,
@@ -896,7 +968,8 @@
      "n": 2,
      "rumbo": 160,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.574847,
@@ -909,7 +982,8 @@
      "n": 2,
      "rumbo": 340,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -920,7 +994,8 @@
    "via_visible": "E35",
    "punto": "San Andres",
    "nombre_visible": "E35 - Peaje San Andres",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.531832,
@@ -939,7 +1014,8 @@
      "n": 2,
      "rumbo": 177,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.53183,
@@ -947,7 +1023,8 @@
      "n": 2,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -958,7 +1035,8 @@
    "via_visible": "Vía Palestina - Balzar",
    "punto": "Colimes",
    "nombre_visible": "Vía Palestina - Balzar - Peaje Colimes",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.162175,
@@ -975,7 +1053,8 @@
      "n": 2,
      "rumbo": 36,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.16215,
@@ -983,7 +1062,8 @@
      "n": 2,
      "rumbo": 216,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -994,7 +1074,8 @@
    "via_visible": "Vía Balzar - El Empalme",
    "punto": "Guayas Norte",
    "nombre_visible": "Vía Balzar - El Empalme - Peaje Guayas Norte",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.074082,
@@ -1012,7 +1093,8 @@
      "n": 1,
      "rumbo": 19,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.074045,
@@ -1020,7 +1102,8 @@
      "n": 1,
      "rumbo": 198,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1031,7 +1114,8 @@
    "via_visible": "E35",
    "punto": "Panzaleo",
    "nombre_visible": "E35 - Peaje Panzaleo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -1.069051,
@@ -1048,7 +1132,8 @@
      "n": 4,
      "rumbo": 142,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -1.069058,
@@ -1061,7 +1146,8 @@
      "n": 4,
      "rumbo": 322,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1072,7 +1158,8 @@
    "via_visible": "E30",
    "punto": "La Pila",
    "nombre_visible": "E30 - Peaje La Pila",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.868989,
@@ -1089,7 +1176,8 @@
      "rumbo": 55,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1100,7 +1188,8 @@
    "via_visible": "Av. Zumbahua Quilotoa",
    "punto": "Control Quilotoa",
    "nombre_visible": "Av. Zumbahua Quilotoa - Peaje Control Quilotoa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.689754,
@@ -1123,7 +1212,8 @@
    "via_visible": "Troncal de la Costa",
    "punto": "LOS ANGELES",
    "nombre_visible": "Troncal de la Costa - Peaje LOS ANGELES",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.683916,
@@ -1146,7 +1236,8 @@
    "pais": "EC",
    "punto": "Santa María",
    "nombre_visible": "Peaje Santa María",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.545835,
@@ -1163,7 +1254,8 @@
      "n": 1,
      "rumbo": 16,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -0.545798,
@@ -1171,7 +1263,8 @@
      "n": 1,
      "rumbo": 196,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1182,7 +1275,8 @@
    "via_visible": "Vía Alóag Latacunga",
    "punto": "Machachi",
    "nombre_visible": "Vía Alóag Latacunga - Peaje Machachi",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.444576,
@@ -1199,7 +1293,8 @@
      "n": 1,
      "rumbo": 120,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -0.444533,
@@ -1207,7 +1302,8 @@
      "n": 1,
      "rumbo": 299,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1218,7 +1314,8 @@
    "via_visible": "Avenida Quito",
    "punto": "Aloag oeste",
    "nombre_visible": "Avenida Quito - Peaje Aloag oeste",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.359722,
@@ -1241,7 +1338,8 @@
    "via_visible": "E25",
    "punto": "CONGOMA",
    "nombre_visible": "E25 - Peaje CONGOMA",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.352886,
@@ -1260,7 +1358,8 @@
      "rumbo": 142,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1271,7 +1370,8 @@
    "via_visible": "Avenida Quito",
    "punto": "Manuel Cornejo Astorga Tandapi",
    "nombre_visible": "Avenida Quito - Peaje Manuel Cornejo Astorga Tandapi",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.316295,
@@ -1289,7 +1389,8 @@
      "n": 1,
      "rumbo": 36,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -0.316243,
@@ -1297,7 +1398,8 @@
      "n": 1,
      "rumbo": 216,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1308,7 +1410,8 @@
    "via_visible": "E35",
    "punto": "La Merced",
    "nombre_visible": "E35 - Peaje La Merced",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.275385,
@@ -1326,7 +1429,8 @@
      "rumbo": 319,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1337,7 +1441,8 @@
    "via_visible": "Vía Quito",
    "punto": "de Santo Domingo",
    "nombre_visible": "Vía Quito - Peaje de Santo Domingo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.245774,
@@ -1355,7 +1460,8 @@
      "rumbo": 104,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1366,7 +1472,8 @@
    "via_visible": "Avenida 2 de Agosto",
    "punto": "Lumbisí",
    "nombre_visible": "Avenida 2 de Agosto - Peaje Lumbisí",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.243571,
@@ -1382,7 +1489,8 @@
      "n": 1,
      "rumbo": 164,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -0.243548,
@@ -1390,7 +1498,8 @@
      "n": 1,
      "rumbo": 348,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1401,7 +1510,8 @@
    "via_visible": "Autopista General Rumiñahui",
    "punto": "RUMIÑAHUI",
    "nombre_visible": "Autopista General Rumiñahui - Peaje RUMIÑAHUI",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.19225,
@@ -1420,7 +1530,8 @@
      "rumbo": 67,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1431,7 +1542,8 @@
    "via_visible": "Vía Interoceánica",
    "punto": "Miravalle",
    "nombre_visible": "Vía Interoceánica - Peaje Miravalle",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.182305,
@@ -1459,7 +1571,8 @@
    "via_visible": "Avenida Atahualpa",
    "punto": "Comuna Miraflores",
    "nombre_visible": "Avenida Atahualpa - Pórtico Comuna Miraflores",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -0.151066,
@@ -1487,7 +1600,8 @@
    "via_visible": "Avenida Brasil",
    "punto": "Atucucho",
    "nombre_visible": "Avenida Brasil - Peaje Atucucho",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.145024,
@@ -1522,7 +1636,8 @@
    "punto": "Atucucho",
    "nombre_visible": "Avenida de la Prensa - Peaje Atucucho",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.142424,
@@ -1563,7 +1678,8 @@
    "punto": "Atucucho",
    "nombre_visible": "Avenida de la Prensa - Peaje Atucucho",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.12728,
@@ -1597,7 +1713,8 @@
    "via_visible": "Avenida General Eloy Alfaro",
    "punto": "Puertas del Sol",
    "nombre_visible": "Avenida General Eloy Alfaro - Peaje Puertas del Sol",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.099271,
@@ -1620,7 +1737,8 @@
      "n": 1,
      "rumbo": 47,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -0.099096,
@@ -1628,7 +1746,8 @@
      "n": 1,
      "rumbo": 228,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1639,7 +1758,8 @@
    "via_visible": "Avenida Panamericana Norte",
    "punto": "San Miguel del Común",
    "nombre_visible": "Avenida Panamericana Norte - Peaje San Miguel del Común",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.077187,
@@ -1665,7 +1785,8 @@
    "pais": "EC",
    "punto": "Mindo",
    "nombre_visible": "Peaje Mindo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -0.051036,
@@ -1693,7 +1814,8 @@
    "via_visible": "Via a la Hacienda San Vicente",
    "punto": "Mindo",
    "nombre_visible": "Via a la Hacienda San Vicente - Peaje Mindo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.004641,
@@ -1711,7 +1833,8 @@
      "n": 1,
      "rumbo": 146,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 0.004686,
@@ -1719,7 +1842,8 @@
      "n": 1,
      "rumbo": 325,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1730,7 +1854,8 @@
    "via_visible": "Vía Cayambe Cusubamba",
    "punto": "Guachala",
    "nombre_visible": "Vía Cayambe Cusubamba - Peaje Guachala",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.004858,
@@ -1748,7 +1873,8 @@
      "n": 3,
      "rumbo": 102,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 0.004927,
@@ -1756,7 +1882,8 @@
      "n": 3,
      "rumbo": 281,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1767,7 +1894,8 @@
    "via_visible": "Vía Guayllabamba Tabacundo",
    "punto": "Hacienda Chimburlo",
    "nombre_visible": "Vía Guayllabamba Tabacundo - Peaje Hacienda Chimburlo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.289264,
@@ -1784,7 +1912,8 @@
      "n": 3,
      "rumbo": 10,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 0.28928,
@@ -1792,7 +1921,8 @@
      "n": 3,
      "rumbo": 191,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1803,7 +1933,8 @@
    "via_visible": "E35",
    "punto": "San Roque",
    "nombre_visible": "E35 - Peaje San Roque",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.376516,
@@ -1819,7 +1950,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1830,7 +1962,8 @@
    "via_visible": "E35",
    "punto": "Laguna de Yahuarcocha",
    "nombre_visible": "E35 - Peaje Laguna de Yahuarcocha",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.468895,
@@ -1847,7 +1980,8 @@
      "n": 2,
      "rumbo": 102,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 0.468943,
@@ -1855,7 +1989,8 @@
      "n": 2,
      "rumbo": 282,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1866,7 +2001,8 @@
    "via_visible": "Vía El Juncal Ibarra",
    "punto": "Control de Mascarilla",
    "nombre_visible": "Vía El Juncal Ibarra - Peaje Control de Mascarilla",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.604651,
@@ -1884,7 +2020,8 @@
      "n": 2,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 0.604697,
@@ -1892,7 +2029,8 @@
      "n": 2,
      "rumbo": 280,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1903,7 +2041,8 @@
    "via_visible": "Vía San Gabriel Tulcán",
    "punto": "Cristóbal Colón",
    "nombre_visible": "Vía San Gabriel Tulcán - Peaje Cristóbal Colón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 0.644648,
@@ -1926,7 +2065,8 @@
    "pais": "EC",
    "punto": "La Libertad",
    "nombre_visible": "Peaje La Libertad",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 1.425456,
@@ -1944,7 +2084,8 @@
    "punto": "Cano",
    "nombre_visible": "Carretera Panamericana - Peaje Cano",
    "confianza": "alta",
-   "plaza": "Cano"
+   "plaza": "Cano",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -1990,6 +2131,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-23T14:30Z",
+ "generado": "2026-12-01T01:12Z",
  "alertas": []
 }
