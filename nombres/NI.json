@@ -6,6 +6,15 @@
   "oficial": 0,
   "osm": 0,
   "armado": 2,
+  "geoceldas6": {
+   "modalidad": {
+    "UNKNOWN": 2
+   },
+   "funcion": {
+    "TRONCAL": 2
+   },
+   "compuestas": 0
+  },
   "total": 2,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -44,7 +53,8 @@
      "rumbo": 82,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -54,7 +64,8 @@
    "pais": "NI",
    "punto": "Rota",
    "nombre_visible": "Peaje Rota",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
   },
   {
    "lat": 12.736753,
@@ -73,7 +84,8 @@
      "rumbo": 65,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -84,10 +96,11 @@
    "via_visible": "NIC-17",
    "punto": "Villa Siquia",
    "nombre_visible": "NIC-17 - Peaje Villa Siquia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-07T23:36Z",
+ "generado": "2026-12-01T02:07Z",
  "alertas": []
 }
