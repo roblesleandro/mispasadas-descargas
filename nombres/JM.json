@@ -5,19 +5,32 @@
  "resumen": {
   "oficial": 0,
   "osm": 11,
-  "armado": 2,
-  "total": 13,
+  "armado": 3,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 13,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "ENTRADA": 5,
+    "TRONCAL": 13,
+    "SALIDA": 4,
+    "sin_funcion": 6
+   },
+   "compuestas": 0
+  },
+  "total": 14,
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
    "CENTRAL": 13,
    "SALIDA": 4,
    "ENTRADA": 5,
-   "sin_tipo": 4
+   "sin_tipo": 6
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 12,
+   "ok": 13,
    "corregidas": 1,
    "sin_referencia": 0,
    "corrida_anterior": {
@@ -44,7 +57,8 @@
      "n": 2,
      "rumbo": 203,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -55,7 +69,8 @@
    "via_visible": "NMIA Departures",
    "punto": "Kingston",
    "nombre_visible": "NMIA Departures - Toll Kingston",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.938867,
@@ -72,7 +87,8 @@
      "n": 1,
      "rumbo": 288,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 17.938936,
@@ -80,7 +96,8 @@
      "n": 1,
      "rumbo": 108,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -91,7 +108,8 @@
    "via_visible": "T1",
    "punto": "May Pen Toll Booth",
    "nombre_visible": "T1 - Toll May Pen Toll Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.939898,
@@ -108,7 +126,8 @@
      "n": 1,
      "rumbo": 258,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 17.939976,
@@ -116,7 +135,8 @@
      "n": 1,
      "rumbo": 80,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -127,7 +147,8 @@
    "via_visible": "T1",
    "punto": "Vineyards Toll Plaza West",
    "nombre_visible": "T1 - Toll Vineyards Toll Plaza West",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.964915,
@@ -144,7 +165,8 @@
      "n": 1,
      "rumbo": 294,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 17.964915,
@@ -152,7 +174,8 @@
      "n": 1,
      "rumbo": 114,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 17.968207,
@@ -160,7 +183,8 @@
      "n": 1,
      "rumbo": 203,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 17.968256,
@@ -168,7 +192,8 @@
      "n": 1,
      "rumbo": 24,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -183,7 +208,8 @@
    "via_visible": "T1",
    "punto": "Toll Gate Toll Plaza",
    "nombre_visible": "T1 - Toll Gate Toll Plaza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.968029,
@@ -200,7 +226,8 @@
      "n": 1,
      "rumbo": 244,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 17.967994,
@@ -213,7 +240,8 @@
      "n": 1,
      "rumbo": 65,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -224,7 +252,8 @@
    "via_visible": "T2",
    "punto": "Portmore Toll Booth",
    "nombre_visible": "T2 - Toll Portmore Toll Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 17.975616,
@@ -246,7 +275,8 @@
      "n": 1,
      "rumbo": 179,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -256,7 +286,8 @@
    "pais": "JM",
    "punto": "Spanish Town Toll Plaza",
    "nombre_visible": "Toll Spanish Town Toll Plaza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.009453,
@@ -273,7 +304,8 @@
      "n": 1,
      "rumbo": 322,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.009513,
@@ -281,7 +313,8 @@
      "n": 1,
      "rumbo": 141,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -292,7 +325,8 @@
    "via_visible": "T3",
    "punto": "Caymanas Toll Plaza",
    "nombre_visible": "T3 - Toll Caymanas Toll Plaza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.038486,
@@ -307,7 +341,8 @@
      "n": 1,
      "rumbo": 284,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 18.038567,
@@ -324,7 +359,8 @@
    "pais": "JM",
    "punto": "Angels Toll Booth",
    "nombre_visible": "Toll Angels Toll Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.156991,
@@ -339,7 +375,8 @@
      "n": 1,
      "rumbo": 177,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 18.156993,
@@ -347,7 +384,8 @@
      "n": 1,
      "rumbo": 0,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -358,7 +396,8 @@
    "via_visible": "T3",
    "punto": "Linstead Toll Plaza",
    "nombre_visible": "T3 - Toll Linstead Toll Plaza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.161524,
@@ -375,7 +414,8 @@
      "rumbo": 3,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -385,7 +425,8 @@
    "pais": "JM",
    "punto": "Linstead",
    "nombre_visible": "Toll gantry Linstead",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 18.260519,
@@ -411,7 +452,8 @@
    "via_visible": "T3",
    "punto": "Moneague Toll Booth",
    "nombre_visible": "T3 - Toll Moneague Toll Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.33155,
@@ -426,7 +468,8 @@
      "n": 1,
      "rumbo": 254,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 18.331608,
@@ -434,7 +477,8 @@
      "n": 1,
      "rumbo": 73,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -444,7 +488,8 @@
    "pais": "JM",
    "punto": "Golden Grove Toll Booth",
    "nombre_visible": "Toll Golden Grove Toll Booth",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.346188,
@@ -461,7 +506,8 @@
      "n": 1,
      "rumbo": 332,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.346241,
@@ -469,7 +515,8 @@
      "n": 1,
      "rumbo": 150,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -480,10 +527,47 @@
    "via_visible": "T3",
    "punto": "Mammee Bay Toll plaza",
    "nombre_visible": "T3 - Toll Mammee Bay Toll plaza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 18.457027,
+   "lon": -77.898645,
+   "nombre": "Peaje Montego Bay Bypass (B15)",
+   "tipo": "cabina",
+   "via": "Montego Bay Bypass",
+   "ref": "B15",
+   "localidad": "Montego Bay",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 18.456991,
+     "lon": -77.898635,
+     "n": 1,
+     "rumbo": 240,
+     "ancho": 7.0
+    },
+    {
+     "lat": 18.457064,
+     "lon": -77.898655,
+     "n": 1,
+     "rumbo": 62,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 4.1
+   },
+   "pais": "JM",
+   "via_visible": "B15",
+   "punto": "Montego Bay",
+   "nombre_visible": "B15 - Toll Montego Bay",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-08T00:39Z",
+ "generado": "2026-12-01T02:34Z",
  "alertas": []
 }
