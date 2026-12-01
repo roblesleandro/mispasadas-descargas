@@ -6,14 +6,27 @@
   "oficial": 0,
   "osm": 9,
   "armado": 12,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 20,
+    "MIXED": 1
+   },
+   "funcion": {
+    "TRONCAL": 31,
+    "SALIDA": 1,
+    "ENTRADA": 1,
+    "sin_funcion": 4
+   },
+   "compuestas": 0
+  },
   "total": 21,
   "confianza_baja": 0,
   "excluidas": 1,
   "tipos_filas": {
-   "CENTRAL": 30,
-   "SALIDA": 0,
-   "ENTRADA": 0,
-   "sin_tipo": 7
+   "CENTRAL": 31,
+   "SALIDA": 1,
+   "ENTRADA": 1,
+   "sin_tipo": 4
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -44,7 +57,8 @@
      "rumbo": 44,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -55,7 +69,8 @@
    "via_visible": "Autopista Cabo Rojo Acetillar",
    "punto": "del parque nacional sierra de bahoruco",
    "nombre_visible": "Autopista Cabo Rojo Acetillar - Peaje del parque nacional sierra de bahoruco",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.275461,
@@ -73,7 +88,8 @@
      "rumbo": 343,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -84,7 +100,8 @@
    "via_visible": "Circunvalación de Baní",
    "punto": "Cañafistol",
    "nombre_visible": "Circunvalación de Baní - Peaje Cañafistol",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.426538,
@@ -92,7 +109,7 @@
    "nombre": "Peaje Avenida Independencia",
    "tipo": "cabina",
    "via": "Avenida Independencia",
-   "localidad": "Bajos de Haina",
+   "localidad": "Quitasueño",
    "fuente": "armado",
    "cabinas": [
     {
@@ -101,7 +118,8 @@
      "n": 1,
      "rumbo": 45,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.426557,
@@ -109,7 +127,8 @@
      "n": 2,
      "rumbo": 219,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -118,9 +137,10 @@
    },
    "pais": "DO",
    "via_visible": "Avenida Independencia",
-   "punto": "Bajos de Haina",
-   "nombre_visible": "Avenida Independencia - Peaje Bajos de Haina",
-   "confianza": "media"
+   "punto": "Quitasueño",
+   "nombre_visible": "Avenida Independencia - Peaje Quitasueño",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.428937,
@@ -129,7 +149,7 @@
    "tipo": "cabina",
    "via": "Autopista 30 de Mayo",
    "ref": "RD-2",
-   "localidad": "El Carril",
+   "localidad": "Quitasueño",
    "fuente": "armado",
    "cabinas": [
     {
@@ -138,7 +158,8 @@
      "n": 1,
      "rumbo": 118,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.429031,
@@ -146,7 +167,8 @@
      "n": 1,
      "rumbo": 299,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -155,9 +177,10 @@
    },
    "pais": "DO",
    "via_visible": "Autopista 30 de Mayo",
-   "punto": "El Carril",
-   "nombre_visible": "Autopista 30 de Mayo - Peaje El Carril",
-   "confianza": "media"
+   "punto": "Quitasueño",
+   "nombre_visible": "Autopista 30 de Mayo - Peaje Quitasueño",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.430856,
@@ -173,14 +196,18 @@
      "lon": -69.637937,
      "n": 10,
      "rumbo": 88,
-     "ancho": 35.0
+     "tipo": "SALIDA",
+     "ancho": 35.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 18.43117,
      "lon": -69.636653,
      "n": 1,
      "rumbo": 267,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -191,7 +218,8 @@
    "via_visible": "Calle San Andrés",
    "punto": "Andrés",
    "nombre_visible": "Calle San Andrés - Peaje Andrés",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.435113,
@@ -209,7 +237,8 @@
      "rumbo": 321,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -220,7 +249,8 @@
    "via_visible": "Circunvalación de Azua",
    "punto": "Los Jovillos",
    "nombre_visible": "Circunvalación de Azua - Peaje Los Jovillos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.443044,
@@ -229,7 +259,7 @@
    "tipo": "cabina",
    "via": "Autopista 6 de Noviembre",
    "ref": "RD-6",
-   "localidad": "El Carril",
+   "localidad": "Quitasueño",
    "fuente": "armado",
    "cabinas": [
     {
@@ -238,7 +268,8 @@
      "n": 1,
      "rumbo": 45,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.443263,
@@ -246,7 +277,8 @@
      "n": 1,
      "rumbo": 219,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -259,9 +291,10 @@
    },
    "pais": "DO",
    "via_visible": "Autopista 6 de Noviembre",
-   "punto": "El Carril",
-   "nombre_visible": "Autopista 6 de Noviembre - Peaje El Carril",
-   "confianza": "media"
+   "punto": "Quitasueño",
+   "nombre_visible": "Autopista 6 de Noviembre - Peaje Quitasueño",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.452655,
@@ -278,7 +311,8 @@
      "n": 1,
      "rumbo": 112,
      "tipo": "CENTRAL",
-     "ancho": 35.0
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.452666,
@@ -294,7 +328,8 @@
    "via_visible": "Autopista Las Américas",
    "punto": "La Caleta",
    "nombre_visible": "Autopista Las Américas - Peaje La Caleta",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 18.453095,
@@ -312,7 +347,8 @@
      "n": 1,
      "rumbo": 117,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.453158,
@@ -320,7 +356,8 @@
      "n": 1,
      "rumbo": 298,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -331,7 +368,8 @@
    "via_visible": "Circunvalación de La Romana",
    "punto": "Villa Hermosa",
    "nombre_visible": "Circunvalación de La Romana - Peaje Villa Hermosa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.464445,
@@ -349,7 +387,8 @@
      "rumbo": 0,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -360,7 +399,8 @@
    "via_visible": "Autopista del Nordeste",
    "punto": "Estación Marbella",
    "nombre_visible": "Autopista del Nordeste - Peaje Estación Marbella",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.467551,
@@ -376,7 +416,8 @@
      "n": 1,
      "rumbo": 31,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.467531,
@@ -389,7 +430,8 @@
      "n": 1,
      "rumbo": 211,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -400,7 +442,8 @@
    "via_visible": "Circunvalación de Santo Domingo",
    "punto": "Bajos de Haina",
    "nombre_visible": "Circunvalación de Santo Domingo - Peaje Bajos de Haina",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.474755,
@@ -418,7 +461,8 @@
      "n": 1,
      "rumbo": 180,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.474759,
@@ -426,7 +470,8 @@
      "n": 1,
      "rumbo": 0,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -437,7 +482,8 @@
    "via_visible": "Autopista del Coral",
    "punto": "Benerito",
    "nombre_visible": "Autopista del Coral - Peaje Benerito",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.567227,
@@ -454,7 +500,9 @@
      "lon": -70.086938,
      "n": 1,
      "rumbo": 250,
-     "ancho": 7.0
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -466,7 +514,8 @@
    "punto": "Pedro Brand",
    "nombre_visible": "Autopista Duarte - Peaje Pedro Brand",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.568355,
@@ -484,7 +533,8 @@
      "n": 1,
      "rumbo": 63,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.568433,
@@ -492,7 +542,8 @@
      "n": 1,
      "rumbo": 244,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -503,7 +554,8 @@
    "via_visible": "Autopista del Coral",
    "punto": "Verón",
    "nombre_visible": "Autopista del Coral - Peaje Verón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.572212,
@@ -519,7 +571,8 @@
      "n": 1,
      "rumbo": 136,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.572204,
@@ -532,7 +585,8 @@
      "n": 1,
      "rumbo": 316,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -543,7 +597,8 @@
    "via_visible": "Circunvalación de Santo Domingo",
    "punto": "El Cabreto",
    "nombre_visible": "Circunvalación de Santo Domingo - Peaje El Cabreto",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.580046,
@@ -561,7 +616,8 @@
      "rumbo": 359,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -572,7 +628,8 @@
    "via_visible": "Autopista del Nordeste",
    "punto": "Naranjal",
    "nombre_visible": "Autopista del Nordeste - Peaje Naranjal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.584997,
@@ -590,7 +647,8 @@
      "n": 1,
      "rumbo": 128,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.584997,
@@ -598,7 +656,8 @@
      "n": 1,
      "rumbo": 308,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -614,7 +673,8 @@
    "punto": "Pedro Brand",
    "nombre_visible": "Autopista Duarte - Peaje Pedro Brand",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 18.590176,
@@ -630,7 +690,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 18.590159,
@@ -643,7 +704,8 @@
      "n": 1,
      "rumbo": 281,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -654,7 +716,8 @@
    "via_visible": "Circunvalación de Santo Domingo",
    "punto": "Santo Domingo Norte",
    "nombre_visible": "Circunvalación de Santo Domingo - Peaje Santo Domingo Norte",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 19.116489,
@@ -672,7 +735,8 @@
      "rumbo": 352,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -683,7 +747,8 @@
    "via_visible": "Autopista del Nordeste",
    "punto": "Estación Guaraguao",
    "nombre_visible": "Autopista del Nordeste - Peaje Estación Guaraguao",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 19.256149,
@@ -701,7 +766,8 @@
      "rumbo": 277,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -712,7 +778,8 @@
    "via_visible": "DR-5",
    "punto": "El Catey",
    "nombre_visible": "DR-5 - Peaje El Catey",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 19.521084,
@@ -729,7 +796,8 @@
      "n": 1,
      "rumbo": 94,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 19.521132,
@@ -737,7 +805,8 @@
      "n": 1,
      "rumbo": 275,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -748,7 +817,8 @@
    "via_visible": "Avenida Circunvalación Norte",
    "punto": "Palmar Arriba",
    "nombre_visible": "Avenida Circunvalación Norte - Peaje Palmar Arriba",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -777,8 +847,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-07T23:55Z",
- "alertas": [
-  "DO: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-01T02:10Z",
+ "alertas": []
 }
