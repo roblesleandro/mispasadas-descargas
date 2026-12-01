@@ -6,6 +6,16 @@
   "oficial": 11,
   "osm": 67,
   "armado": 4,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 82
+   },
+   "funcion": {
+    "TRONCAL": 96,
+    "sin_funcion": 14
+   },
+   "compuestas": 0
+  },
   "total": 82,
   "confianza_baja": 0,
   "excluidas": 1,
@@ -21,8 +31,8 @@
    "corregidas": 6,
    "sin_referencia": 11,
    "corrida_anterior": {
-    "ok": 70,
-    "a_mas_de_15_m": 1,
+    "ok": 71,
+    "a_mas_de_15_m": 0,
     "sin_referencia": 11,
     "total": 82
    }
@@ -45,7 +55,8 @@
    "punto": "San Luis De Gaceno",
    "nombre_visible": "Vía San Luis de Gaceno - El Secreto - Peaje San Luis De Gaceno",
    "confianza": "alta",
-   "plaza": "San Luis De Gaceno"
+   "plaza": "San Luis De Gaceno",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 5.631279,
@@ -63,7 +74,8 @@
    "punto": "El Crucero",
    "nombre_visible": "Ruta 62 - Peaje El Crucero",
    "confianza": "alta",
-   "plaza": "El Crucero"
+   "plaza": "El Crucero",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 6.178236,
@@ -81,7 +93,8 @@
    "punto": "Oiba",
    "nombre_visible": "Vía Socorro - Vado Real - Peaje Oiba",
    "confianza": "alta",
-   "plaza": "Oiba"
+   "plaza": "Oiba",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 6.617696,
@@ -99,7 +112,8 @@
    "punto": "Curití",
    "nombre_visible": "Vía Piedecuesta - San Gil - Peaje Curití",
    "confianza": "alta",
-   "plaza": "Curití"
+   "plaza": "Curití",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 6.825634,
@@ -117,7 +131,8 @@
    "punto": "Los Curos",
    "nombre_visible": "Vía Piedecuesta - San Gil - Peaje Los Curos",
    "confianza": "alta",
-   "plaza": "Los Curos"
+   "plaza": "Los Curos",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.107994,
@@ -135,7 +150,8 @@
    "punto": "El Picacho",
    "nombre_visible": "Vía Bucaramanga - Cúcuta - Peaje El Picacho",
    "confianza": "alta",
-   "plaza": "El Picacho"
+   "plaza": "El Picacho",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.42139,
@@ -153,7 +169,8 @@
    "punto": "Pamplonita",
    "nombre_visible": "Vía Pamplona - Cúcuta - Peaje Pamplonita",
    "confianza": "alta",
-   "plaza": "Pamplonita"
+   "plaza": "Pamplonita",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.554331,
@@ -171,7 +188,8 @@
    "punto": "Río Blanco",
    "nombre_visible": "Vía El Playón - San Alberto - Peaje Río Blanco",
    "confianza": "alta",
-   "plaza": "Río Blanco"
+   "plaza": "Río Blanco",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.641056,
@@ -189,7 +207,8 @@
      "rumbo": 311,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -200,7 +219,8 @@
    "via_visible": "Troncal 5",
    "punto": "San Cristóbal",
    "nombre_visible": "Troncal 5 - Peaje San Cristóbal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.794532,
@@ -239,7 +259,8 @@
    "via_visible": "Autopista San Cristóbal - La Fría",
    "punto": "Barrancas",
    "nombre_visible": "Autopista San Cristóbal - La Fría - Peaje Barrancas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.809803,
@@ -257,7 +278,8 @@
      "rumbo": 31,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -268,7 +290,8 @@
    "via_visible": "Carretera Nacional Barinas - San Cristóbal",
    "punto": "de Santa Bárbara",
    "nombre_visible": "Carretera Nacional Barinas - San Cristóbal - Peaje de Santa Bárbara",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 7.867456,
@@ -286,7 +309,8 @@
    "punto": "LA PARADA",
    "nombre_visible": "Autopista Internacional - Peaje LA PARADA",
    "confianza": "alta",
-   "plaza": "LA PARADA"
+   "plaza": "LA PARADA",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.127877,
@@ -303,7 +327,8 @@
      "n": 1,
      "rumbo": 6,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -315,7 +340,8 @@
    "punto": "del Puente Angostura",
    "nombre_visible": "Troncal 16 - Peaje del Puente Angostura",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.156785,
@@ -332,7 +358,8 @@
      "n": 1,
      "rumbo": 203,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -344,7 +371,8 @@
    "punto": "del Puente Angostura",
    "nombre_visible": "Troncal 16 - Peaje del Puente Angostura",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.206374,
@@ -361,7 +389,8 @@
      "n": 1,
      "rumbo": 43,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 8.206433,
@@ -369,7 +398,8 @@
      "n": 1,
      "rumbo": 224,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -380,7 +410,8 @@
    "via_visible": "Troncal 19",
    "punto": "Guayana",
    "nombre_visible": "Troncal 19 - Peaje Guayana",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.247792,
@@ -397,7 +428,8 @@
      "n": 1,
      "rumbo": 199,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 8.247792,
@@ -405,7 +437,8 @@
      "n": 1,
      "rumbo": 26,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -420,7 +453,8 @@
    "via_visible": "Local 10",
    "punto": "del Puente Orinokia",
    "nombre_visible": "Local 10 - Peaje del Puente Orinokia",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.277075,
@@ -438,7 +472,8 @@
      "rumbo": 320,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -449,7 +484,8 @@
    "via_visible": "Troncal 10",
    "punto": "de Palo Grande",
    "nombre_visible": "Troncal 10 - Peaje de Palo Grande",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.591016,
@@ -467,7 +503,8 @@
      "rumbo": 253,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -478,7 +515,8 @@
    "via_visible": "Local 8",
    "punto": "de El Vigía",
    "nombre_visible": "Local 8 - Peaje de El Vigía",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.598477,
@@ -496,7 +534,8 @@
      "rumbo": 79,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -507,7 +546,8 @@
    "via_visible": "Carretera Nacional Barinas - San Cristóbal",
    "punto": "de La Caramuca",
    "nombre_visible": "Carretera Nacional Barinas - San Cristóbal - Peaje de La Caramuca",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.738304,
@@ -525,7 +565,8 @@
      "rumbo": 116,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -536,7 +577,8 @@
    "via_visible": "Carretera Nacional El Tigre - Ciudad Bolívar",
    "punto": "de Guanipa",
    "nombre_visible": "Carretera Nacional El Tigre - Ciudad Bolívar - Peaje de Guanipa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.846862,
@@ -554,7 +596,8 @@
      "rumbo": 293,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -565,7 +608,8 @@
    "via_visible": "Carretera Nacional Barinas - Guanare",
    "punto": "de Boconoíto",
    "nombre_visible": "Carretera Nacional Barinas - Guanare - Peaje de Boconoíto",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.855283,
@@ -582,7 +626,8 @@
      "n": 1,
      "rumbo": 77,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 8.855323,
@@ -590,7 +635,8 @@
      "n": 1,
      "rumbo": 257,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -601,7 +647,8 @@
    "via_visible": "Autopista José Antonio Páez",
    "punto": "de Boconoíto",
    "nombre_visible": "Autopista José Antonio Páez - Peaje de Boconoíto",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.063726,
@@ -619,7 +666,8 @@
      "n": 1,
      "rumbo": 163,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.063738,
@@ -627,7 +675,8 @@
      "n": 1,
      "rumbo": 343,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -638,7 +687,8 @@
    "via_visible": "Troncal 2",
    "punto": "El Rastro",
    "nombre_visible": "Troncal 2 - Peaje El Rastro",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.286624,
@@ -655,7 +705,8 @@
      "n": 1,
      "rumbo": 51,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.286668,
@@ -663,7 +714,8 @@
      "n": 1,
      "rumbo": 232,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -674,7 +726,8 @@
    "via_visible": "Carretera Panamericana Arapuey - Mendoza",
    "punto": "de Buena Vista",
    "nombre_visible": "Carretera Panamericana Arapuey - Mendoza - Peaje de Buena Vista",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.287762,
@@ -690,7 +743,8 @@
      "n": 1,
      "rumbo": 90,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.287814,
@@ -698,7 +752,8 @@
      "n": 1,
      "rumbo": 270,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -709,7 +764,8 @@
    "via_visible": "Troncal 5",
    "punto": "de Ospino",
    "nombre_visible": "Troncal 5 - Peaje de Ospino",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.400534,
@@ -726,7 +782,8 @@
      "n": 2,
      "rumbo": 168,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.400545,
@@ -734,7 +791,8 @@
      "n": 2,
      "rumbo": 348,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -745,7 +803,8 @@
    "via_visible": "Troncal 10",
    "punto": "de El Blanquero",
    "nombre_visible": "Troncal 10 - Peaje de El Blanquero",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.480284,
@@ -762,7 +821,8 @@
      "n": 1,
      "rumbo": 180,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.480293,
@@ -770,7 +830,8 @@
      "n": 1,
      "rumbo": 354,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -781,7 +842,8 @@
    "via_visible": "Carretera Nacional Vía a Valera",
    "punto": "Peraza",
    "nombre_visible": "Carretera Nacional Vía a Valera - Peaje Peraza",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.488078,
@@ -814,7 +876,8 @@
    "via_visible": "Distribuidor La Flecha",
    "punto": "de La Flecha",
    "nombre_visible": "Distribuidor La Flecha - Peaje de La Flecha",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.602405,
@@ -831,7 +894,8 @@
      "n": 1,
      "rumbo": 231,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -842,7 +906,8 @@
    "via_visible": "Carretera Nacional San Juan - Dos Caminos",
    "punto": "Ortíz",
    "nombre_visible": "Carretera Nacional San Juan - Dos Caminos - Peaje Ortíz",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.644056,
@@ -860,7 +925,8 @@
      "rumbo": 91,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -871,7 +937,8 @@
    "via_visible": "Carretera Nacional Barcelona - Maturín",
    "punto": "de San Ramón",
    "nombre_visible": "Carretera Nacional Barcelona - Maturín - Peaje de San Ramón",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.650454,
@@ -888,7 +955,8 @@
      "n": 1,
      "rumbo": 122,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.65053,
@@ -896,7 +964,8 @@
      "n": 1,
      "rumbo": 305,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -907,7 +976,8 @@
    "via_visible": "Troncal 5",
    "punto": "de Caramacate",
    "nombre_visible": "Troncal 5 - Peaje de Caramacate",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.660147,
@@ -924,7 +994,8 @@
      "n": 1,
      "rumbo": 154,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.660154,
@@ -932,7 +1003,8 @@
      "n": 1,
      "rumbo": 334,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -943,7 +1015,8 @@
    "via_visible": "Autopista Barquisimeto - Acarigua",
    "punto": "La Lucía",
    "nombre_visible": "Autopista Barquisimeto - Acarigua - Peaje La Lucía",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.68722,
@@ -961,7 +1034,8 @@
      "rumbo": 92,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -972,7 +1046,8 @@
    "via_visible": "Carretera Vieja Acarigua - San Carlos",
    "punto": "de Apartaderos",
    "nombre_visible": "Carretera Vieja Acarigua - San Carlos - Peaje de Apartaderos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.692448,
@@ -990,7 +1065,8 @@
      "rumbo": 69,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1001,7 +1077,8 @@
    "via_visible": "Carretera Vieja Acarigua - San Carlos",
    "punto": "de Carrizal",
    "nombre_visible": "Carretera Vieja Acarigua - San Carlos - Peaje de Carrizal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.712013,
@@ -1018,7 +1095,8 @@
      "rumbo": 329,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1029,7 +1107,8 @@
    "via_visible": "Carretera Monay - San Antonio",
    "punto": "San Antonio",
    "nombre_visible": "Carretera Monay - San Antonio - Peaje San Antonio",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.715978,
@@ -1047,7 +1126,8 @@
      "rumbo": 316,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1058,7 +1138,8 @@
    "via_visible": "Carretera Trujillo - Zulia",
    "punto": "El Encanto",
    "nombre_visible": "Carretera Trujillo - Zulia - Peaje El Encanto",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.736013,
@@ -1075,7 +1156,8 @@
      "n": 4,
      "rumbo": 42,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.736073,
@@ -1083,7 +1165,8 @@
      "n": 2,
      "rumbo": 222,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1094,7 +1177,8 @@
    "via_visible": "Troncal 4",
    "punto": "Simón Planas",
    "nombre_visible": "Troncal 4 - Peaje Simón Planas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.825435,
@@ -1111,7 +1195,8 @@
      "n": 2,
      "rumbo": 59,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.825482,
@@ -1119,7 +1204,8 @@
      "n": 2,
      "rumbo": 239,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1130,7 +1216,8 @@
    "via_visible": "Troncal 1",
    "punto": "La Libertad",
    "nombre_visible": "Troncal 1 - Peaje La Libertad",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.953177,
@@ -1148,7 +1235,8 @@
      "rumbo": 268,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1159,7 +1247,8 @@
    "via_visible": "Carretera Nacional Tinaquillo - Campo Carabobo",
    "punto": "de Taguanes",
    "nombre_visible": "Carretera Nacional Tinaquillo - Campo Carabobo - Peaje de Taguanes",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.008603,
@@ -1177,7 +1266,8 @@
      "rumbo": 131,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1188,7 +1278,8 @@
    "via_visible": "Troncal 2",
    "punto": "de Villa de Cura",
    "nombre_visible": "Troncal 2 - Peaje de Villa de Cura",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.04477,
@@ -1206,7 +1297,8 @@
      "rumbo": 173,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1217,7 +1309,8 @@
    "via_visible": "Carretera Nacional Machiques - La Fría",
    "punto": "de Machiques",
    "nombre_visible": "Carretera Nacional Machiques - La Fría - Peaje de Machiques",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.050133,
@@ -1234,7 +1327,8 @@
      "n": 1,
      "rumbo": 105,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.050642,
@@ -1242,7 +1336,8 @@
      "n": 1,
      "rumbo": 286,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1257,7 +1352,8 @@
    "via_visible": "Autopista Gran Mariscal de Ayacucho",
    "punto": "Los Potocos",
    "nombre_visible": "Autopista Gran Mariscal de Ayacucho - Peaje Los Potocos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.056345,
@@ -1275,7 +1371,8 @@
      "rumbo": 278,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1286,7 +1383,8 @@
    "via_visible": "Carretera Nacional Vía a Oriente",
    "punto": "de Boca de Uchire",
    "nombre_visible": "Carretera Nacional Vía a Oriente - Peaje de Boca de Uchire",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.067099,
@@ -1303,7 +1401,8 @@
      "n": 1,
      "rumbo": 127,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.067165,
@@ -1311,7 +1410,8 @@
      "n": 1,
      "rumbo": 305,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1322,7 +1422,8 @@
    "via_visible": "Troncal 16",
    "punto": "Los Mesones",
    "nombre_visible": "Troncal 16 - Peaje Los Mesones",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.070396,
@@ -1339,7 +1440,8 @@
      "n": 2,
      "rumbo": 75,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.070459,
@@ -1347,7 +1449,8 @@
      "n": 2,
      "rumbo": 253,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1358,7 +1461,8 @@
    "via_visible": "Troncal 17",
    "punto": "El Venado",
    "nombre_visible": "Troncal 17 - Peaje El Venado",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.08331,
@@ -1375,7 +1479,8 @@
      "n": 4,
      "rumbo": 249,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1386,7 +1491,8 @@
    "via_visible": "Autopista Cimarrón Andresote",
    "punto": "El Cardenalito",
    "nombre_visible": "Autopista Cimarrón Andresote - Peaje El Cardenalito",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.091287,
@@ -1403,7 +1509,8 @@
      "n": 3,
      "rumbo": 96,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.09136,
@@ -1411,7 +1518,8 @@
      "n": 3,
      "rumbo": 277,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1422,7 +1530,8 @@
    "via_visible": "Troncal 1",
    "punto": "Caseteja",
    "nombre_visible": "Troncal 1 - Peaje Caseteja",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.091408,
@@ -1439,7 +1548,8 @@
      "n": 2,
      "rumbo": 87,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.091461,
@@ -1447,7 +1557,8 @@
      "n": 2,
      "rumbo": 267,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1458,7 +1569,8 @@
    "via_visible": "Troncal 17",
    "punto": "Jacinto Lara",
    "nombre_visible": "Troncal 17 - Peaje Jacinto Lara",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.121726,
@@ -1476,7 +1588,8 @@
    "punto": "San Diego",
    "nombre_visible": "Ruta 49 - Peaje San Diego",
    "confianza": "alta",
-   "plaza": "San Diego"
+   "plaza": "San Diego",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.13044,
@@ -1494,7 +1607,8 @@
      "rumbo": 307,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1505,7 +1619,8 @@
    "via_visible": "Carretera Nacional Vía a Oriente",
    "punto": "de Playa Pintada",
    "nombre_visible": "Carretera Nacional Vía a Oriente - Peaje de Playa Pintada",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.139952,
@@ -1522,7 +1637,8 @@
      "n": 2,
      "rumbo": 77,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.140003,
@@ -1530,7 +1646,8 @@
      "n": 2,
      "rumbo": 256,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1541,7 +1658,8 @@
    "via_visible": "Troncal 11",
    "punto": "Hato Viejo",
    "nombre_visible": "Troncal 11 - Peaje Hato Viejo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.206703,
@@ -1558,7 +1676,8 @@
      "n": 1,
      "rumbo": 172,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1569,7 +1688,8 @@
    "via_visible": "Troncal 2",
    "punto": "La Encrucijada",
    "nombre_visible": "Troncal 2 - Peaje La Encrucijada",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.222263,
@@ -1586,7 +1706,8 @@
      "n": 2,
      "rumbo": 114,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1597,7 +1718,8 @@
    "via_visible": "R-8",
    "punto": "Palo Negro",
    "nombre_visible": "R-8 - Peaje Palo Negro",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.225291,
@@ -1624,7 +1746,8 @@
    "via_visible": "Distribuidor La Victoria",
    "punto": "La Victoria",
    "nombre_visible": "Distribuidor La Victoria - Peaje La Victoria",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.251291,
@@ -1641,7 +1764,8 @@
      "n": 1,
      "rumbo": 147,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.25131,
@@ -1649,7 +1773,8 @@
      "n": 1,
      "rumbo": 327,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1660,7 +1785,8 @@
    "via_visible": "Troncal 1",
    "punto": "Tapa Tapa",
    "nombre_visible": "Troncal 1 - Peaje Tapa Tapa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.251362,
@@ -1677,7 +1803,8 @@
      "n": 7,
      "rumbo": 65,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.25173,
@@ -1685,7 +1812,8 @@
      "n": 6,
      "rumbo": 246,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1700,7 +1828,8 @@
    "via_visible": "Troncal 1",
    "punto": "de Guacara",
    "nombre_visible": "Troncal 1 - Peaje de Guacara",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.252202,
@@ -1717,7 +1846,8 @@
      "n": 2,
      "rumbo": 177,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.252203,
@@ -1725,7 +1855,8 @@
      "n": 2,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1737,7 +1868,8 @@
    "punto": "Tazón",
    "nombre_visible": "Troncal 1 - Peaje Tazón",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.260116,
@@ -1754,7 +1886,8 @@
      "n": 8,
      "rumbo": 298,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1765,7 +1898,8 @@
    "via_visible": "Troncal 1",
    "punto": "La Cabrera",
    "nombre_visible": "Troncal 1 - Peaje La Cabrera",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.278811,
@@ -1782,7 +1916,8 @@
      "n": 1,
      "rumbo": 161,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.278828,
@@ -1790,7 +1925,8 @@
      "n": 1,
      "rumbo": 341,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1801,7 +1937,8 @@
    "via_visible": "Troncal 1",
    "punto": "Santa Clara",
    "nombre_visible": "Troncal 1 - Peaje Santa Clara",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.280748,
@@ -1818,7 +1955,8 @@
      "n": 1,
      "rumbo": 54,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.280789,
@@ -1826,7 +1964,8 @@
      "n": 1,
      "rumbo": 236,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1837,7 +1976,8 @@
    "via_visible": "Local 3",
    "punto": "de Las Peñitas",
    "nombre_visible": "Local 3 - Peaje de Las Peñitas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.297843,
@@ -1854,7 +1994,8 @@
      "n": 5,
      "rumbo": 107,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.297972,
@@ -1862,7 +2003,8 @@
      "n": 5,
      "rumbo": 288,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1873,7 +2015,8 @@
    "via_visible": "Troncal 1",
    "punto": "La Entrada",
    "nombre_visible": "Troncal 1 - Peaje La Entrada",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.305207,
@@ -1907,7 +2050,8 @@
    "via_visible": "Autopista Valencia - Puerto Cabello",
    "punto": "de Las Trincheras",
    "nombre_visible": "Autopista Valencia - Puerto Cabello - Peaje de Las Trincheras",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.341788,
@@ -1925,7 +2069,8 @@
      "rumbo": 45,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1936,7 +2081,8 @@
    "via_visible": "Carretera Nacional Maracaibo - Villa del Rosario",
    "punto": "de El Rosario",
    "nombre_visible": "Carretera Nacional Maracaibo - Villa del Rosario - Peaje de El Rosario",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.388961,
@@ -1953,7 +2099,8 @@
      "n": 10,
      "rumbo": 4,
      "tipo": "CENTRAL",
-     "ancho": 35.0
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.389006,
@@ -1961,7 +2108,8 @@
      "n": 8,
      "rumbo": 183,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1977,7 +2125,8 @@
    "punto": "Tazón",
    "nombre_visible": "Troncal 1 - Peaje Tazón",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.444639,
@@ -1994,7 +2143,8 @@
      "n": 1,
      "rumbo": 74,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.444684,
@@ -2002,7 +2152,8 @@
      "n": 1,
      "rumbo": 254,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2013,7 +2164,8 @@
    "via_visible": "Autopista Centro Occidental",
    "punto": "La Raya",
    "nombre_visible": "Autopista Centro Occidental - Peaje La Raya",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.445077,
@@ -2030,7 +2182,8 @@
      "n": 2,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.445128,
@@ -2038,7 +2191,8 @@
      "n": 2,
      "rumbo": 258,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2049,7 +2203,8 @@
    "via_visible": "Troncal 1",
    "punto": "La Raya",
    "nombre_visible": "Troncal 1 - Peaje La Raya",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.445993,
@@ -2066,7 +2221,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.446056,
@@ -2074,7 +2230,8 @@
      "n": 1,
      "rumbo": 285,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2085,7 +2242,8 @@
    "via_visible": "Carretera Nacional Cumaná - Carúpano",
    "punto": "El Peñón",
    "nombre_visible": "Carretera Nacional Cumaná - Carúpano - Peaje El Peñón",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.495392,
@@ -2103,7 +2261,8 @@
      "rumbo": 275,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2114,7 +2273,8 @@
    "via_visible": "Carretera Regional Cariaco - Casanay",
    "punto": "Cariaco",
    "nombre_visible": "Carretera Regional Cariaco - Casanay - Peaje Cariaco",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.530282,
@@ -2132,7 +2292,8 @@
      "rumbo": 219,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2143,7 +2304,8 @@
    "via_visible": "Carretera Nacional Cumaná - Carúpano",
    "punto": "de Cariaco",
    "nombre_visible": "Carretera Nacional Cumaná - Carúpano - Peaje de Cariaco",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.53225,
@@ -2160,7 +2322,8 @@
      "n": 5,
      "rumbo": 142,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2171,7 +2334,8 @@
    "via_visible": "Troncal 17",
    "punto": "La Rita",
    "nombre_visible": "Troncal 17 - Peaje La Rita",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.573431,
@@ -2188,7 +2352,8 @@
      "n": 6,
      "rumbo": 88,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2199,7 +2364,8 @@
    "via_visible": "Troncal 3",
    "punto": "Puente Sobre El Lago",
    "nombre_visible": "Troncal 3 - Peaje Puente Sobre El Lago",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.576009,
@@ -2221,7 +2387,8 @@
      "n": 3,
      "rumbo": 269,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2232,7 +2399,8 @@
    "via_visible": "Troncal 17",
    "punto": "Punta Iguana",
    "nombre_visible": "Troncal 17 - Peaje Punta Iguana",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.578168,
@@ -2249,7 +2417,8 @@
      "n": 3,
      "rumbo": 73,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 10.578247,
@@ -2257,7 +2426,8 @@
      "n": 2,
      "rumbo": 253,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2268,7 +2438,8 @@
    "via_visible": "Troncal 3",
    "punto": "La Chinita",
    "nombre_visible": "Troncal 3 - Peaje La Chinita",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.59495,
@@ -2328,7 +2499,8 @@
    "via_visible": "Local 6",
    "punto": "Catia La Mar",
    "nombre_visible": "Local 6 - Peaje Catia La Mar",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.60236,
@@ -2346,7 +2518,8 @@
      "n": 1,
      "rumbo": 324,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2357,7 +2530,8 @@
    "via_visible": "Troncal 3",
    "punto": "Boca del Yaracuy",
    "nombre_visible": "Troncal 3 - Peaje Boca del Yaracuy",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.77972,
@@ -2375,7 +2549,8 @@
      "rumbo": 217,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2386,11 +2561,12 @@
    "via_visible": "Carretera Falcón - Zulia",
    "punto": "Los Pedros",
    "nombre_visible": "Carretera Falcón - Zulia - Peaje Los Pedros",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 10.798493,
-   "lon": -71.711768,
+   "lat": 10.798549,
+   "lon": -71.71178,
    "nombre": "Peaje San Rafael",
    "tipo": "cabina",
    "via": "Carretera Nacional Maracaibo - El Moján",
@@ -2398,13 +2574,14 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 10.798493,
-     "lon": -71.711768,
+     "lat": 10.798549,
+     "lon": -71.71178,
      "n": 1,
-     "rumbo": 108,
+     "rumbo": 107,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2415,7 +2592,8 @@
    "via_visible": "Carretera Nacional Maracaibo - El Moján",
    "punto": "San Rafael",
    "nombre_visible": "Carretera Nacional Maracaibo - El Moján - Peaje San Rafael",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 10.800016,
@@ -2433,11 +2611,12 @@
    "punto": "San Juan",
    "nombre_visible": "Vía San Juan del Cesar - Distracción - Peaje San Juan",
    "confianza": "alta",
-   "plaza": "San Juan"
+   "plaza": "San Juan",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 10.997084,
-   "lon": -71.793486,
+   "lat": 10.9971,
+   "lon": -71.79348,
    "nombre": "Peaje de Sinamaica",
    "tipo": "cabina",
    "via": "Carretera Nacional Paraguaipoa - El Moján",
@@ -2445,31 +2624,34 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 10.997049,
-     "lon": -71.793507,
+     "lat": 10.997045,
+     "lon": -71.79351,
      "n": 1,
-     "rumbo": 118,
+     "rumbo": 120,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
-     "lat": 10.99712,
-     "lon": -71.793466,
+     "lat": 10.997154,
+     "lon": -71.793451,
      "n": 1,
-     "rumbo": 305,
+     "rumbo": 295,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 4.5
+    "distancia_m": 6.8
    },
    "pais": "VE",
    "via_visible": "Carretera Nacional Paraguaipoa - El Moján",
    "punto": "de Sinamaica",
    "nombre_visible": "Carretera Nacional Paraguaipoa - El Moján - Peaje de Sinamaica",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 11.216289,
@@ -2487,7 +2669,8 @@
      "rumbo": 103,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2498,7 +2681,8 @@
    "via_visible": "Carretera Nacional Coro - Tucacas",
    "punto": "Maicillal",
    "nombre_visible": "Carretera Nacional Coro - Tucacas - Peaje Maicillal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 11.355974,
@@ -2521,7 +2705,8 @@
    "via_visible": "Carretera Nacional Paraguaipoa - Paraguachón",
    "punto": "de Guarero",
    "nombre_visible": "Carretera Nacional Paraguaipoa - Paraguachón - Peaje de Guarero",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 11.451977,
@@ -2538,7 +2723,8 @@
      "n": 1,
      "rumbo": 31,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 11.452026,
@@ -2546,7 +2732,8 @@
      "n": 1,
      "rumbo": 210,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2557,7 +2744,8 @@
    "via_visible": "Troncal 4",
    "punto": "Los Médanos",
    "nombre_visible": "Troncal 4 - Peaje Los Médanos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -2584,6 +2772,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-08T00:12Z",
+ "generado": "2026-12-01T02:21Z",
  "alertas": []
 }
