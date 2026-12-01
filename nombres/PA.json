@@ -6,14 +6,27 @@
   "oficial": 0,
   "osm": 1,
   "armado": 24,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 9,
+    "AUTOMATIC_BARRIER": 15,
+    "FREE_FLOW": 1
+   },
+   "funcion": {
+    "TRONCAL": 12,
+    "sin_funcion": 40,
+    "TRONCAL_COMPUESTA": 10
+   },
+   "compuestas": 4
+  },
   "total": 25,
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
-   "CENTRAL": 19,
-   "SALIDA": 16,
-   "ENTRADA": 14,
-   "sin_tipo": 13
+   "CENTRAL": 13,
+   "SALIDA": 0,
+   "ENTRADA": 0,
+   "sin_tipo": 49
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -21,10 +34,10 @@
    "corregidas": 17,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 24,
+    "ok": 25,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 24
+    "total": 25
    }
   }
  },
@@ -46,7 +59,8 @@
      "rumbo": 206,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -57,7 +71,8 @@
    "via_visible": "Ruta 40",
    "punto": "Alto Caballero",
    "nombre_visible": "Ruta 40 - Peaje Alto Caballero",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.643921,
@@ -83,7 +98,8 @@
    "via_visible": "Paseo María",
    "punto": "Garita de Seguridad Altos del Maria",
    "nombre_visible": "Paseo María - Peaje Garita de Seguridad Altos del Maria",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.895215,
@@ -109,7 +125,8 @@
    "via_visible": "Autopista Arraiján - La Chorrera",
    "punto": "La Chorrera",
    "nombre_visible": "Autopista Arraiján - La Chorrera - Peaje La Chorrera",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.965194,
@@ -136,7 +153,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Norte - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 8.979759,
@@ -161,7 +179,8 @@
      "n": 1,
      "rumbo": 53,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 8.979769,
@@ -176,7 +195,8 @@
      "n": 1,
      "rumbo": 238,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -192,7 +212,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Norte - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 8.981138,
@@ -208,8 +229,7 @@
      "lon": -79.508149,
      "n": 1,
      "rumbo": 106,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 8.981138,
@@ -232,7 +252,8 @@
    "via_visible": "Calle Coronado",
    "punto": "Panamá",
    "nombre_visible": "Calle Coronado - Peaje Panamá",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 8.986769,
@@ -248,8 +269,8 @@
      "lon": -79.500566,
      "n": 1,
      "rumbo": 217,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 8.986769,
@@ -264,7 +285,8 @@
      "n": 1,
      "rumbo": 222,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 8.990649,
@@ -287,7 +309,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Sur - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 8.990901,
@@ -315,7 +338,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Sur - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 8.993717,
@@ -332,32 +356,30 @@
      "lon": -79.541095,
      "n": 1,
      "rumbo": 177,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 8.992166,
      "lon": -79.541011,
      "n": 1,
      "rumbo": 358,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 8.993717,
      "lon": -79.540398,
      "n": 1,
      "rumbo": 341,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 8.99659,
      "lon": -79.541414,
      "n": 1,
      "rumbo": 312,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -373,7 +395,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Norte - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.005043,
@@ -390,24 +413,23 @@
      "lon": -79.540999,
      "n": 1,
      "rumbo": 0,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 9.005034,
      "lon": -79.542323,
      "n": 1,
      "rumbo": 171,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.005043,
      "lon": -79.542252,
      "n": 1,
      "rumbo": 352,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -423,7 +445,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Norte - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.012321,
@@ -439,16 +462,14 @@
      "lon": -79.477755,
      "n": 1,
      "rumbo": 304,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.012321,
      "lon": -79.477196,
      "n": 1,
      "rumbo": 210,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -464,7 +485,8 @@
    "punto": "San Antonio",
    "nombre_visible": "Corredor Sur - Peaje San Antonio",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.010775,
@@ -481,16 +503,14 @@
      "lon": -79.543096,
      "n": 1,
      "rumbo": 111,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.012087,
      "lon": -79.543095,
      "n": 1,
      "rumbo": 341,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -506,7 +526,8 @@
    "punto": "Panamá",
    "nombre_visible": "Corredor Norte - Peaje Panamá",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.025866,
@@ -522,16 +543,14 @@
      "lon": -79.465649,
      "n": 1,
      "rumbo": 50,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.026632,
      "lon": -79.466032,
      "n": 1,
      "rumbo": 262,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -547,7 +566,8 @@
    "punto": "San Antonio",
    "nombre_visible": "Corredor Sur - Peaje San Antonio",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.034655,
@@ -564,39 +584,38 @@
      "lon": -79.535889,
      "n": 1,
      "rumbo": 93,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 9.032587,
      "lon": -79.537637,
      "n": 1,
      "rumbo": 130,
-     "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 9.033655,
      "lon": -79.535554,
      "n": 1,
      "rumbo": 174,
-     "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 9.034655,
      "lon": -79.536018,
      "n": 2,
      "rumbo": 165,
-     "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 9.036811,
      "lon": -79.534358,
      "n": 1,
      "rumbo": 209,
-     "tipo": "CENTRAL",
      "ancho": 7.0
     },
     {
@@ -604,7 +623,6 @@
      "lon": -79.53379,
      "n": 1,
      "rumbo": 129,
-     "tipo": "CENTRAL",
      "ancho": 7.0
     },
     {
@@ -612,7 +630,6 @@
      "lon": -79.533693,
      "n": 2,
      "rumbo": 298,
-     "tipo": "CENTRAL",
      "ancho": 7.0
     }
    ],
@@ -629,7 +646,8 @@
    "punto": "Valle de San Francisco",
    "nombre_visible": "Corredor Norte - Peaje Valle de San Francisco",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.037032,
@@ -645,8 +663,7 @@
      "lon": -79.422077,
      "n": 1,
      "rumbo": 143,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.036834,
@@ -654,7 +671,8 @@
      "n": 1,
      "rumbo": 79,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.037032,
@@ -662,15 +680,15 @@
      "n": 1,
      "rumbo": 259,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.03812,
      "lon": -79.422196,
      "n": 1,
      "rumbo": 211,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -686,7 +704,8 @@
    "punto": "San Antonio",
    "nombre_visible": "Corredor Sur - Peaje San Antonio",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.048657,
@@ -704,7 +723,8 @@
      "n": 1,
      "rumbo": 27,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.048657,
@@ -712,7 +732,8 @@
      "n": 1,
      "rumbo": 206,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -728,7 +749,8 @@
    "punto": "Valle de San Francisco",
    "nombre_visible": "Corredor Norte - Peaje Valle de San Francisco",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.059711,
@@ -745,32 +767,28 @@
      "lon": -79.511285,
      "n": 1,
      "rumbo": 231,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.059711,
      "lon": -79.510582,
      "n": 1,
      "rumbo": 37,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.06005,
      "lon": -79.507663,
      "n": 1,
      "rumbo": 81,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.060462,
      "lon": -79.508732,
      "n": 1,
      "rumbo": 299,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -785,7 +803,8 @@
    "via_visible": "Corredor Norte",
    "punto": "Las Lajas",
    "nombre_visible": "Corredor Norte - Peaje Las Lajas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.072986,
@@ -801,16 +820,14 @@
      "lon": -79.479118,
      "n": 1,
      "rumbo": 141,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.072986,
      "lon": -79.480198,
      "n": 1,
      "rumbo": 323,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -825,7 +842,8 @@
    "via_visible": "Avenida Rafael E. Alemán",
    "punto": "San Antonio",
    "nombre_visible": "Avenida Rafael E. Alemán - Peaje San Antonio",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.082373,
@@ -841,8 +859,7 @@
      "lon": -79.462866,
      "n": 1,
      "rumbo": 177,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.076516,
@@ -850,22 +867,21 @@
      "n": 1,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.08095,
      "lon": -79.46088,
      "n": 1,
      "rumbo": 140,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.082373,
      "lon": -79.461758,
      "n": 2,
      "rumbo": 298,
-     "tipo": "ENTRADA",
      "ancho": 7.0
     }
    ],
@@ -881,7 +897,8 @@
    "via_visible": "Avenida Manuel Fernando Zárate",
    "punto": "San Antonio",
    "nombre_visible": "Avenida Manuel Fernando Zárate - Peaje San Antonio",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.085561,
@@ -905,8 +922,7 @@
      "lon": -79.442983,
      "n": 1,
      "rumbo": 216,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -917,7 +933,8 @@
    "via_visible": "Corredor Norte",
    "punto": "Pedregal",
    "nombre_visible": "Corredor Norte - Peaje Pedregal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.090424,
@@ -934,16 +951,14 @@
      "lon": -79.432204,
      "n": 1,
      "rumbo": 115,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 7.0
     },
     {
      "lat": 9.09122,
      "lon": -79.432015,
      "n": 1,
      "rumbo": 256,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -958,7 +973,8 @@
    "via_visible": "Corredor Norte",
    "punto": "Pedregal",
    "nombre_visible": "Corredor Norte - Pórtico Pedregal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 9.102,
@@ -976,7 +992,8 @@
      "n": 1,
      "rumbo": 144,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.102032,
@@ -984,7 +1001,8 @@
      "n": 1,
      "rumbo": 322,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -995,7 +1013,8 @@
    "via_visible": "Corredor Norte",
    "punto": "Las Mañanitas",
    "nombre_visible": "Corredor Norte - Peaje Las Mañanitas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": 9.263159,
@@ -1013,7 +1032,8 @@
      "n": 1,
      "rumbo": 123,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.263159,
@@ -1021,7 +1041,8 @@
      "n": 1,
      "rumbo": 303,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1036,7 +1057,8 @@
    "via_visible": "Autopista Panamá–Colón",
    "punto": "Buena Vista",
    "nombre_visible": "Autopista Panamá–Colón - Peaje Buena Vista",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.293278,
@@ -1061,7 +1083,8 @@
    "via_visible": "Vía Nusagandi",
    "punto": "El Llano",
    "nombre_visible": "Vía Nusagandi - Peaje El Llano",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 9.318887,
@@ -1100,10 +1123,13 @@
    "via_visible": "Autopista Panamá–Colón",
    "punto": "Nueva Italia",
    "nombre_visible": "Autopista Panamá–Colón - Peaje Nueva Italia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-23T14:33Z",
- "alertas": []
+ "generado": "2026-12-01T01:26Z",
+ "alertas": [
+  "PA: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
+ ]
 }
