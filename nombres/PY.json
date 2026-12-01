@@ -6,6 +6,16 @@
   "oficial": 5,
   "osm": 17,
   "armado": 26,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 48
+   },
+   "funcion": {
+    "TRONCAL": 58,
+    "sin_funcion": 33
+   },
+   "compuestas": 0
+  },
   "total": 48,
   "confianza_baja": 0,
   "excluidas": 2,
@@ -45,7 +55,8 @@
    "punto": "Ituzaingó",
    "nombre_visible": "Ruta Nacional 12 - Peaje Ituzaingó",
    "confianza": "alta",
-   "plaza": "Ituzaingó (Noreste)"
+   "plaza": "Ituzaingó (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.44621,
@@ -63,7 +74,8 @@
    "punto": "Puente General Belgrano",
    "nombre_visible": "Ruta Nacional 16 - Peaje Puente General Belgrano",
    "confianza": "alta",
-   "plaza": "Puente General Belgrano (Litoral)"
+   "plaza": "Puente General Belgrano (Litoral)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.42841,
@@ -81,7 +93,8 @@
    "punto": "Santa Ana",
    "nombre_visible": "Ruta Nacional 12 - Peaje Santa Ana",
    "confianza": "alta",
-   "plaza": "Santa Ana (Noreste)"
+   "plaza": "Santa Ana (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.193451,
@@ -98,7 +111,8 @@
      "n": 1,
      "rumbo": 110,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -27.193391,
@@ -106,7 +120,8 @@
      "n": 1,
      "rumbo": 288,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -117,7 +132,8 @@
    "via_visible": "Ruta Nacional Mariscal López",
    "punto": "Coronel Bogado",
    "nombre_visible": "Ruta Nacional Mariscal López - Peaje Coronel Bogado",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.18683,
@@ -135,7 +151,8 @@
    "punto": "Makallé",
    "nombre_visible": "Ruta Nacional 16 - Peaje Makallé",
    "confianza": "alta",
-   "plaza": "Makallé (Litoral)"
+   "plaza": "Makallé (Litoral)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.175937,
@@ -161,7 +178,8 @@
    "via_visible": "Ruta PY01",
    "punto": "Coronel Bogado",
    "nombre_visible": "Ruta PY01 - Peaje Coronel Bogado",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.140621,
@@ -180,7 +198,8 @@
      "rumbo": 236,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -191,7 +210,8 @@
    "via_visible": "Ruta PY06",
    "punto": "Picada Boca",
    "nombre_visible": "Ruta PY06 - Peaje Picada Boca",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.065406,
@@ -223,7 +243,8 @@
    "pais": "PY",
    "punto": "Hohenau",
    "nombre_visible": "Peaje Hohenau",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.406267,
@@ -241,7 +262,8 @@
      "n": 1,
      "rumbo": 171,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -26.406259,
@@ -249,7 +271,8 @@
      "n": 1,
      "rumbo": 350,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -261,7 +284,8 @@
    "punto": "Villa Florida",
    "nombre_visible": "Ruta PY01 - Peaje Villa Florida",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.376269,
@@ -279,7 +303,8 @@
      "n": 1,
      "rumbo": 159,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -26.376251,
@@ -287,7 +312,8 @@
      "n": 1,
      "rumbo": 338,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -299,7 +325,8 @@
    "punto": "Villa Florida",
    "nombre_visible": "Ruta PY01 - Peaje Villa Florida",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.33614,
@@ -317,7 +344,8 @@
    "punto": "Colonia Victoria",
    "nombre_visible": "Ruta Nacional 12 - Peaje Colonia Victoria",
    "confianza": "alta",
-   "plaza": "Colonia Victoria (Noreste)"
+   "plaza": "Colonia Victoria (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.273366,
@@ -336,7 +364,8 @@
      "rumbo": 178,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -26.273315,
@@ -352,7 +381,8 @@
    "via_visible": "Ruta Nacional PY07",
    "punto": "Mayor Julio Dionisio Otaño",
    "nombre_visible": "Ruta Nacional PY07 - Peaje Mayor Julio Dionisio Otaño",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.109519,
@@ -371,7 +401,8 @@
      "rumbo": 206,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -382,7 +413,8 @@
    "via_visible": "Ruta PY06",
    "punto": "Nueva Jerusalén Tres",
    "nombre_visible": "Ruta PY06 - Peaje Nueva Jerusalén Tres",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.102662,
@@ -419,7 +451,8 @@
    "pais": "PY",
    "punto": "San Juan Nepomuceno",
    "nombre_visible": "Peaje San Juan Nepomuceno",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.012956,
@@ -452,7 +485,8 @@
    "via_visible": "Sendero Tupãsy Ykuá",
    "punto": "Valle Pe",
    "nombre_visible": "Sendero Tupãsy Ykuá - Peaje Valle Pe",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.609973,
@@ -486,7 +520,8 @@
    "via_visible": "Corredor Metropolitano del Este - Acceso al Puente de la Integración (en construcción)",
    "punto": "Puerto Iguazú",
    "nombre_visible": "Corredor Metropolitano del Este - Acceso al Puente de la Integración (en construcción) - Peaje Puert",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.604796,
@@ -524,7 +559,8 @@
    "pais": "PY",
    "punto": "Itacurubí",
    "nombre_visible": "Peaje Itacurubí",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.530876,
@@ -541,7 +577,8 @@
      "n": 3,
      "rumbo": 127,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.530875,
@@ -554,7 +591,8 @@
      "n": 3,
      "rumbo": 307,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -565,7 +603,8 @@
    "via_visible": "Ruta Nacional Mariscal López",
    "punto": "Itá",
    "nombre_visible": "Ruta Nacional Mariscal López - Peaje Itá",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.514571,
@@ -599,7 +638,8 @@
    "via_visible": "Alejo García",
    "punto": "Ciudad del Este",
    "nombre_visible": "Alejo García - Peaje Ciudad del Este",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.486892,
@@ -616,7 +656,8 @@
      "n": 1,
      "rumbo": 94,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.486891,
@@ -629,7 +670,8 @@
      "n": 1,
      "rumbo": 273,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -640,7 +682,8 @@
    "via_visible": "Ruta Nacional Mariscal Estigarribia",
    "punto": "Minga Guazú",
    "nombre_visible": "Ruta Nacional Mariscal Estigarribia - Peaje Minga Guazú",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.477344,
@@ -657,7 +700,8 @@
      "n": 3,
      "rumbo": 73,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.477346,
@@ -670,7 +714,8 @@
      "n": 3,
      "rumbo": 251,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -681,7 +726,8 @@
    "via_visible": "Ruta Nacional Mariscal Estigarribia",
    "punto": "Nueva Londres",
    "nombre_visible": "Ruta Nacional Mariscal Estigarribia - Peaje Nueva Londres",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.420866,
@@ -707,7 +753,8 @@
    "via_visible": "Ruta Departamental 027",
    "punto": "Julián Augusto Saldívar",
    "nombre_visible": "Ruta Departamental 027 - Peaje Julián Augusto Saldívar",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.402738,
@@ -724,7 +771,8 @@
      "n": 4,
      "rumbo": 56,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.402739,
@@ -737,7 +785,8 @@
      "n": 4,
      "rumbo": 236,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -748,7 +797,8 @@
    "via_visible": "Ruta Nacional Mariscal Estigarribia",
    "punto": "Juan Manuel Frutos",
    "nombre_visible": "Ruta Nacional Mariscal Estigarribia - Peaje Juan Manuel Frutos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.389316,
@@ -765,7 +815,8 @@
      "n": 4,
      "rumbo": 70,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.389324,
@@ -778,7 +829,8 @@
      "n": 4,
      "rumbo": 250,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -789,7 +841,8 @@
    "via_visible": "Ruta Nacional Mariscal Estigarribia",
    "punto": "Ypacaraí",
    "nombre_visible": "Ruta Nacional Mariscal Estigarribia - Peaje Ypacaraí",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.22592,
@@ -806,7 +859,8 @@
      "n": 4,
      "rumbo": 137,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.225935,
@@ -819,7 +873,8 @@
      "n": 4,
      "rumbo": 315,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -830,7 +885,8 @@
    "via_visible": "Ruta Departamental D075",
    "punto": "Héroes del Chaco",
    "nombre_visible": "Ruta Departamental D075 - Peaje Héroes del Chaco",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.208146,
@@ -847,7 +903,8 @@
      "n": 1,
      "rumbo": 87,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.208141,
@@ -860,7 +917,8 @@
      "n": 1,
      "rumbo": 265,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -871,7 +929,8 @@
    "via_visible": "D012",
    "punto": "Ecovía",
    "nombre_visible": "D012 - Peaje Ecovía",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.177208,
@@ -888,7 +947,8 @@
      "n": 3,
      "rumbo": 133,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.177213,
@@ -901,7 +961,8 @@
      "n": 3,
      "rumbo": 312,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -912,7 +973,8 @@
    "via_visible": "Ruta Departamental 025",
    "punto": "Remanso",
    "nombre_visible": "Ruta Departamental 025 - Peaje Remanso",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.176572,
@@ -938,7 +1000,8 @@
    "via_visible": "Ruta PY03",
    "punto": "Limpio",
    "nombre_visible": "Ruta PY03 - Peaje Limpio",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -25.118187,
@@ -955,7 +1018,8 @@
      "n": 1,
      "rumbo": 52,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -25.118201,
@@ -968,7 +1032,8 @@
      "n": 1,
      "rumbo": 231,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -979,7 +1044,8 @@
    "via_visible": "Ruta Nacional General Elizardo Aquino",
    "punto": "de Emboscada",
    "nombre_visible": "Ruta Nacional General Elizardo Aquino - Peaje de Emboscada",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.945225,
@@ -996,7 +1062,8 @@
      "n": 1,
      "rumbo": 163,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.945221,
@@ -1009,7 +1076,8 @@
      "n": 1,
      "rumbo": 338,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1020,7 +1088,8 @@
    "via_visible": "Ruta Nacional Presidente Carlos Antonio López",
    "punto": "Cerrito",
    "nombre_visible": "Ruta Nacional Presidente Carlos Antonio López - Peaje Cerrito",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.81881,
@@ -1038,7 +1107,8 @@
      "n": 1,
      "rumbo": 81,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.818749,
@@ -1046,7 +1116,8 @@
      "n": 1,
      "rumbo": 264,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1057,7 +1128,8 @@
    "via_visible": "Ruta PY03",
    "punto": "25 de Diciembre",
    "nombre_visible": "Ruta PY03 - Peaje 25 de Diciembre",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.697521,
@@ -1075,7 +1147,8 @@
      "n": 1,
      "rumbo": 147,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.697507,
@@ -1083,7 +1156,8 @@
      "n": 1,
      "rumbo": 328,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1094,7 +1168,8 @@
    "via_visible": "Ruta PY08",
    "punto": "Arroyo Moroti",
    "nombre_visible": "Ruta PY08 - Peaje Arroyo Moroti",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.566955,
@@ -1111,7 +1186,8 @@
      "n": 1,
      "rumbo": 41,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.566956,
@@ -1124,7 +1200,8 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1135,7 +1212,8 @@
    "via_visible": "Ruta Nacional General Aquino",
    "punto": "Guayaybí",
    "nombre_visible": "Ruta Nacional General Aquino - Peaje Guayaybí",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.640522,
@@ -1157,7 +1235,8 @@
      "n": 1,
      "rumbo": 10,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -23.640511,
@@ -1165,7 +1244,8 @@
      "n": 1,
      "rumbo": 192,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1176,7 +1256,8 @@
    "via_visible": "Ruta Nacional Blás Garay",
    "punto": "Río Verde",
    "nombre_visible": "Ruta Nacional Blás Garay - Peaje Río Verde",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.504424,
@@ -1193,7 +1274,8 @@
      "n": 2,
      "rumbo": 148,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -23.504452,
@@ -1206,7 +1288,8 @@
      "n": 2,
      "rumbo": 326,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -23.502383,
@@ -1214,7 +1297,8 @@
      "n": 1,
      "rumbo": 147,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -23.502354,
@@ -1227,7 +1311,8 @@
      "n": 1,
      "rumbo": 326,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1242,7 +1327,8 @@
    "via_visible": "Ruta Nacional Presidente Carlos Antonio López",
    "punto": "Pozo Colorado",
    "nombre_visible": "Ruta Nacional Presidente Carlos Antonio López - Peaje Pozo Colorado",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.472426,
@@ -1261,7 +1347,8 @@
      "rumbo": 46,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -23.471788,
@@ -1270,7 +1357,8 @@
      "rumbo": 334,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1285,7 +1373,8 @@
    "via_visible": "Ruta PY16",
    "punto": "Novoctas",
    "nombre_visible": "Ruta PY16 - Peaje Novoctas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.455143,
@@ -1308,7 +1397,8 @@
      "rumbo": 91,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1323,7 +1413,8 @@
    "via_visible": "Ruta Nacional General Caballero",
    "punto": "Cruce Douglas",
    "nombre_visible": "Ruta Nacional General Caballero - Peaje Cruce Douglas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.444464,
@@ -1342,7 +1433,8 @@
      "rumbo": 85,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1353,7 +1445,8 @@
    "via_visible": "Ruta PY05",
    "punto": "Pozo Colorado",
    "nombre_visible": "Ruta PY05 - Peaje Pozo Colorado",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.146092,
@@ -1370,7 +1463,8 @@
      "n": 1,
      "rumbo": 50,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -23.146099,
@@ -1383,7 +1477,8 @@
      "n": 1,
      "rumbo": 230,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1394,7 +1489,8 @@
    "via_visible": "Ruta Nacional General Caballero",
    "punto": "Horqueta",
    "nombre_visible": "Ruta Nacional General Caballero - Peaje Horqueta",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -23.080643,
@@ -1413,7 +1509,8 @@
      "rumbo": 278,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1424,7 +1521,8 @@
    "via_visible": "Ruta de la Amistad",
    "punto": "Río Verde",
    "nombre_visible": "Ruta de la Amistad - Peaje Río Verde",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -22.697688,
@@ -1442,7 +1540,8 @@
      "rumbo": 269,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1453,7 +1552,8 @@
    "via_visible": "Linea 11",
    "punto": "Yacacvash",
    "nombre_visible": "Linea 11 - Peaje Yacacvash",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -22.328171,
@@ -1470,7 +1570,8 @@
      "n": 2,
      "rumbo": 129,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -22.328125,
@@ -1478,7 +1579,8 @@
      "n": 2,
      "rumbo": 309,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1489,7 +1591,8 @@
    "via_visible": "Ruta Nacional Presidente Carlos Antonio López",
    "punto": "Cruce Toledo",
    "nombre_visible": "Ruta Nacional Presidente Carlos Antonio López - Peaje Cruce Toledo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -22.077056,
@@ -1508,7 +1611,8 @@
      "rumbo": 216,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1519,7 +1623,8 @@
    "via_visible": "Ruta PY15",
    "punto": "Rosaleda",
    "nombre_visible": "Ruta PY15 - Peaje Rosaleda",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -22.054196,
@@ -1538,7 +1643,8 @@
      "rumbo": 0,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1549,7 +1655,8 @@
    "via_visible": "Ruta PY16",
    "punto": "Comunidad Indigena La Esquina",
    "nombre_visible": "Ruta PY16 - Peaje Comunidad Indigena La Esquina",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -21.83598,
@@ -1568,7 +1675,8 @@
      "rumbo": 0,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1579,7 +1687,8 @@
    "via_visible": "Ruta PY09",
    "punto": "Rosaleda",
    "nombre_visible": "Ruta PY09 - Peaje Rosaleda",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -21.648293,
@@ -1597,7 +1706,8 @@
      "rumbo": 355,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1608,7 +1718,8 @@
    "via_visible": "Picada Michel",
    "punto": "Comunidad Indigena Cuyabia",
    "nombre_visible": "Picada Michel - Peaje Comunidad Indigena Cuyabia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -21.294207,
@@ -1627,7 +1738,8 @@
      "rumbo": 355,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -21.293943,
@@ -1636,7 +1748,8 @@
      "rumbo": 66,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1651,7 +1764,8 @@
    "via_visible": "D092",
    "punto": "Monte Claro",
    "nombre_visible": "D092 - Peaje Monte Claro",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -20.914587,
@@ -1670,7 +1784,8 @@
      "rumbo": 332,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1681,7 +1796,8 @@
    "via_visible": "Ruta PY16",
    "punto": "Teniente Martínez",
    "nombre_visible": "Ruta PY16 - Peaje Teniente Martínez",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -1733,6 +1849,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-23T12:23Z",
+ "generado": "2026-12-01T00:04Z",
  "alertas": []
 }
