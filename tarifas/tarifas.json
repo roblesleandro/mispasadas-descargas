@@ -2145,96 +2145,96 @@
     "habiles": [],
     "finde": []
    },
-   "nota": "Tarifas del MTOP con IVA: con TAG (Telepeaje) y sin TAG (SUCIVE). La básica sin TAG es $196.57 para autos. Se actualizan el 1 de junio y el 1 de diciembre.",
+   "nota": "Tarifas del MTOP con IVA: con TAG (Telepeaje) y sin TAG (SUCIVE). La básica sin TAG es $212.84 para autos. Se actualizan el 1 de junio y el 1 de diciembre.",
    "categorias_oficiales": {
     "1": {
-     "basica": 196.57,
-     "telepeaje": 167.0,
-     "sucive": 214.0
+     "basica": 212.84,
+     "telepeaje": 181.0,
+     "sucive": 232.0
     },
     "2": {
-     "basica": 196.57,
-     "telepeaje": 167.0,
-     "sucive": 214.0
+     "basica": 212.84,
+     "telepeaje": 181.0,
+     "sucive": 232.0
     },
     "3": {
-     "basica": 258.5,
-     "telepeaje": 220.0,
-     "sucive": 282.0
+     "basica": 274.63,
+     "telepeaje": 233.0,
+     "sucive": 299.0
     },
     "4": {
-     "basica": 258.5,
-     "telepeaje": 220.0,
-     "sucive": 282.0
+     "basica": 274.63,
+     "telepeaje": 233.0,
+     "sucive": 299.0
     },
     "5": {
-     "basica": 258.5,
-     "telepeaje": 220.0,
-     "sucive": 282.0
+     "basica": 274.63,
+     "telepeaje": 233.0,
+     "sucive": 299.0
     },
     "6": {
-     "basica": 527.78,
-     "telepeaje": 449.0,
-     "sucive": 575.0
+     "basica": 560.71,
+     "telepeaje": 477.0,
+     "sucive": 611.0
     },
     "7": {
-     "basica": 883.22,
-     "telepeaje": 751.0,
-     "sucive": 963.0
+     "basica": 938.33,
+     "telepeaje": 798.0,
+     "sucive": 1023.0
     }
    },
    "tramos": {
     "Uruguay": {
      "telepase": {
       "auto": [
-       167.0,
-       167.0
+       181.0,
+       181.0
       ],
       "remolque": [
-       220.0,
-       220.0
+       233.0,
+       233.0
       ],
       "pesado2": [
-       220.0,
-       220.0
+       233.0,
+       233.0
       ],
       "pesado3": [
-       220.0,
-       220.0
+       233.0,
+       233.0
       ],
       "pesado4": [
-       449.0,
-       449.0
+       477.0,
+       477.0
       ],
       "pesado5": [
-       449.0,
-       449.0
+       477.0,
+       477.0
       ]
      },
      "manual": {
       "auto": [
-       214.0,
-       214.0
+       232.0,
+       232.0
       ],
       "remolque": [
-       282.0,
-       282.0
+       299.0,
+       299.0
       ],
       "pesado2": [
-       282.0,
-       282.0
+       299.0,
+       299.0
       ],
       "pesado3": [
-       282.0,
-       282.0
+       299.0,
+       299.0
       ],
       "pesado4": [
-       575.0,
-       575.0
+       611.0,
+       611.0
       ],
       "pesado5": [
-       575.0,
-       575.0
+       611.0,
+       611.0
       ]
      }
     }
@@ -13010,5 +13010,5 @@
    "tipo": "cabina"
   }
  ],
- "generado": "2026-12-01T10:19Z"
+ "generado": "2026-12-09T23:42Z"
 }
