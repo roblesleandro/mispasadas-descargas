@@ -1,7 +1,7 @@
 {
- "version": "do-2026-12-01",
+ "version": "do-2026-12-10",
  "pais": "DO",
- "generado": "2026-12-01T14:08:45+00:00",
+ "generado": "2026-12-10T01:02:36+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "INTRANT anunció fotomultas: sin listado."
@@ -61,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14275404602",
-   "source_version": "do-2026-12-01",
+   "source_version": "do-2026-12-10",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -85,7 +85,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14275408201",
-   "source_version": "do-2026-12-01",
+   "source_version": "do-2026-12-10",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
