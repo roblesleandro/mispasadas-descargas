@@ -1069,7 +1069,7 @@
      }
     }
    },
-   "desactualizado": false
+   "desactualizado": true
   },
   "AUMESA": {
    "nombre": "Autovía del Mercosur (RN 12 y 14)",
@@ -13010,5 +13010,5 @@
    "tipo": "cabina"
   }
  ],
- "generado": "2026-12-09T23:42Z"
+ "generado": "2026-12-10T18:34Z"
 }
