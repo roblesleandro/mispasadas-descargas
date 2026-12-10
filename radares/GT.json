@@ -1,7 +1,7 @@
 {
- "version": "gt-2026-12-01",
+ "version": "gt-2026-12-10",
  "pais": "GT",
- "generado": "2026-12-01T13:39:22+00:00",
+ "generado": "2026-12-10T00:56:14+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin fuente oficial."
@@ -20,8 +20,8 @@
   "limite_revisar": 0,
   "limite_desconocido": 0,
   "revisados_esta_corrida": 0,
-  "sin_via": 1,
-  "via_completada_esta_corrida": 0,
+  "sin_via": 0,
+  "via_completada_esta_corrida": 1,
   "limites_dudosos_sacados": 0,
   "por_control": {
    "VELOCIDAD": 12,
@@ -50,9 +50,7 @@
    }
   }
  },
- "alertas": [
-  "GT: falló un lote de vías (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
- ],
+ "alertas": [],
  "radars": [
   {
    "radar_id": "osm-gt-n7431766721",
@@ -63,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766721",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -92,7 +90,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766713",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -118,7 +116,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7435720157",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -144,7 +142,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766719",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -173,7 +171,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766715",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -202,7 +200,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766717",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -231,7 +229,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/975951206",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -252,14 +250,14 @@
   },
   {
    "radar_id": "osm-gt-n634829393",
-   "name": "Radar",
+   "name": "Boulevard Rafael Landívar - Radar",
    "radar_type": "FIXED_SPEED",
-   "latitude": 14.598539,
-   "longitude": -90.48279,
+   "latitude": 14.598503,
+   "longitude": -90.482844,
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/634829393",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -272,7 +270,8 @@
     "offset_m": 0.0,
     "reference": "node/634829393"
    },
-   "display_name": "Radar",
+   "road_label": "Boulevard Rafael Landívar",
+   "display_name": "Boulevard Rafael Landívar - Radar",
    "country": "GT"
   },
   {
@@ -284,7 +283,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/487628086",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -312,7 +311,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/975948894",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -340,7 +339,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6524952436",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -366,7 +365,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6524952437",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -392,7 +391,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5296708521",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -420,7 +419,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5296705423",
-   "source_version": "gt-2026-12-01",
+   "source_version": "gt-2026-12-10",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
