@@ -13,8 +13,8 @@
     "FREE_FLOW": 8
    },
    "funcion": {
-    "sin_funcion": 42,
-    "ENTRADA": 39,
+    "sin_funcion": 43,
+    "ENTRADA": 38,
     "SALIDA": 25,
     "TRONCAL": 175,
     "TRONCAL_COMPUESTA": 12,
@@ -28,8 +28,8 @@
   "tipos_filas": {
    "CENTRAL": 181,
    "SALIDA": 28,
-   "ENTRADA": 42,
-   "sin_tipo": 44
+   "ENTRADA": 41,
+   "sin_tipo": 45
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -2537,21 +2537,19 @@
      "funcion": "TRONCAL"
     },
     {
-     "lat": -34.571285,
-     "lon": -58.400648,
+     "lat": -34.571165,
+     "lon": -58.400975,
      "n": 1,
-     "rumbo": 284,
-     "tipo": "ENTRADA",
-     "ancho": 3.5,
-     "funcion": "ENTRADA"
+     "rumbo": 303,
+     "ancho": 7.0
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 35,
+    "antes_m": 43,
     "centro_plaza": [
-     -34.572644,
-     -58.398138
+     -34.572614,
+     -58.39822
     ]
    },
    "pais": "AR",
@@ -6398,9 +6396,9 @@
   {
    "lat": -24.842004,
    "lon": -65.477474,
-   "nombre": "Peaje cerca de General Alvarado",
+   "nombre": "Peaje cerca de Cerrillos",
    "tipo": "cabina",
-   "localidad": "General Alvarado",
+   "localidad": "Cerrillos",
    "fuente": "armado",
    "cabinas": [
     {
@@ -6427,8 +6425,8 @@
     "distancia_m": 11.9
    },
    "pais": "AR",
-   "punto": "General Alvarado",
-   "nombre_visible": "Peaje General Alvarado",
+   "punto": "Cerrillos",
+   "nombre_visible": "Peaje Cerrillos",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -6620,6 +6618,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-30T23:08Z",
+ "generado": "2026-12-14T23:16Z",
  "alertas": []
 }
