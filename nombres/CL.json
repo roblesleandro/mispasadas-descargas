@@ -4,35 +4,35 @@
  "moneda": "CLP",
  "resumen": {
   "oficial": 3,
-  "osm": 135,
+  "osm": 136,
   "armado": 113,
   "geoceldas6": {
    "modalidad": {
     "TRADITIONAL_BARRIER": 154,
-    "FREE_FLOW": 93,
+    "FREE_FLOW": 94,
     "MIXED": 4
    },
    "funcion": {
     "ENTRADA": 21,
-    "TRONCAL": 244,
+    "TRONCAL": 246,
     "SALIDA": 88,
     "sin_funcion": 44,
     "TRONCAL_COMPUESTA": 16
    },
    "compuestas": 6
   },
-  "total": 251,
+  "total": 252,
   "confianza_baja": 0,
   "excluidas": 2,
   "tipos_filas": {
-   "CENTRAL": 258,
+   "CENTRAL": 260,
    "SALIDA": 88,
    "ENTRADA": 22,
    "sin_tipo": 45
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 170,
+   "ok": 171,
    "corregidas": 80,
    "sin_referencia": 3,
    "corrida_anterior": {
@@ -2393,6 +2393,45 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -36.730181,
+   "lon": -72.855746,
+   "nombre": "Peaje Troncal Agua Amarilla",
+   "tipo": "portico",
+   "via": "Autopista del Itata",
+   "ref": "152",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -36.730224,
+     "lon": -72.855748,
+     "n": 1,
+     "rumbo": 91,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": -36.730137,
+     "lon": -72.855745,
+     "n": 1,
+     "rumbo": 271,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 4.8
+   },
+   "pais": "CL",
+   "via_visible": "Autopista del Itata",
+   "punto": "Troncal Agua Amarilla",
+   "nombre_visible": "Autopista del Itata - Pórtico TAG Troncal Agua Amarilla",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -36.728414,
    "lon": -72.865382,
    "nombre": "Peaje Troncal Agua Amarilla",
@@ -2402,8 +2441,8 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": -36.73008,
-     "lon": -72.860217,
+     "lat": -36.7302,
+     "lon": -72.86021,
      "n": 1,
      "rumbo": 92,
      "tipo": "CENTRAL",
@@ -2411,8 +2450,8 @@
      "funcion": "TRONCAL"
     },
     {
-     "lat": -36.72999,
-     "lon": -72.860209,
+     "lat": -36.729927,
+     "lon": -72.860194,
      "n": 1,
      "rumbo": 272,
      "tipo": "CENTRAL",
@@ -2440,10 +2479,10 @@
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 241,
+    "antes_m": 242,
     "centro_plaza": [
-     -36.729203,
-     -72.862863
+     -36.729217,
+     -72.862858
     ]
    },
    "pais": "CL",
@@ -9408,8 +9447,8 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   },
   {
-   "lat": -23.448667,
-   "lon": -70.440258,
+   "lat": -23.448645,
+   "lon": -70.440256,
    "nombre": "Peaje Acceso a Aeropuerto Andrés Sabella",
    "tipo": "cabina",
    "via": "Acceso a Aeropuerto Andrés Sabella",
@@ -9417,10 +9456,10 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -23.448667,
-     "lon": -70.440258,
+     "lat": -23.448645,
+     "lon": -70.440256,
      "n": 1,
-     "rumbo": 280,
+     "rumbo": 276,
      "doble": true,
      "ancho": 7.0
     }
@@ -9432,6 +9471,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-01T00:20Z",
+ "generado": "2026-12-14T23:58Z",
  "alertas": []
 }
