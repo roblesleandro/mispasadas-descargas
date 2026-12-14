@@ -4,42 +4,42 @@
  "moneda": "BRL",
  "resumen": {
   "oficial": 64,
-  "osm": 31,
-  "armado": 517,
+  "osm": 34,
+  "armado": 518,
   "geoceldas6": {
    "modalidad": {
-    "TRADITIONAL_BARRIER": 447,
-    "FREE_FLOW": 49,
+    "TRADITIONAL_BARRIER": 448,
+    "FREE_FLOW": 52,
     "MIXED": 116
    },
    "funcion": {
-    "TRONCAL": 918,
+    "TRONCAL": 921,
     "TRONCAL_COMPUESTA": 22,
-    "sin_funcion": 36,
+    "sin_funcion": 37,
     "ENTRADA": 5,
     "SALIDA": 5
    },
    "compuestas": 9
   },
-  "total": 612,
+  "total": 616,
   "confianza_baja": 0,
   "excluidas": 1,
   "tipos_filas": {
-   "CENTRAL": 934,
+   "CENTRAL": 937,
    "SALIDA": 5,
    "ENTRADA": 5,
-   "sin_tipo": 42
+   "sin_tipo": 43
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 439,
+   "ok": 443,
    "corregidas": 110,
    "sin_referencia": 64,
    "corrida_anterior": {
-    "ok": 537,
-    "a_mas_de_15_m": 8,
-    "sin_referencia": 65,
-    "total": 610
+    "ok": 549,
+    "a_mas_de_15_m": 0,
+    "sin_referencia": 64,
+    "total": 613
    }
   }
  },
@@ -4698,6 +4698,36 @@
    "modalidad": "MIXED"
   },
   {
+   "lat": -23.860943,
+   "lon": -46.573619,
+   "nombre": "Pedágio Eletrônico Km 37+300 - Sentido Capital",
+   "tipo": "portico",
+   "via": "Rodovia dos Imigrantes",
+   "ref": "SP-160",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -23.860943,
+     "lon": -46.573619,
+     "n": 1,
+     "rumbo": 357,
+     "tipo": "CENTRAL",
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia dos Imigrantes",
+   "punto": "Eletrônico Km 37+300 - Sentido Capital",
+   "nombre_visible": "Rodovia dos Imigrantes - Pórtico free flow Eletrônico Km 37+300 - Sentido Capital",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -23.860879,
    "lon": -46.142796,
    "nombre": "Peaje SP-061",
@@ -4864,6 +4894,75 @@
    "nombre_visible": "Avenida Antônio Januário do Nascimento - Pedágio São Sebastião",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -23.803082,
+   "lon": -46.510285,
+   "nombre": "Pedágio Eletrônico Km 33 - Sentido Litoral",
+   "tipo": "portico",
+   "via": "Rodovia Anchieta",
+   "ref": "SP-150",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -23.80311,
+     "lon": -46.510322,
+     "n": 1,
+     "rumbo": 173,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": -23.803055,
+     "lon": -46.510247,
+     "n": 1,
+     "rumbo": 353,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 4.9
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Anchieta",
+   "punto": "Eletrônico Km 33 - Sentido Litoral",
+   "nombre_visible": "Rodovia Anchieta - Pórtico free flow Eletrônico Km 33 - Sentido Litoral",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": -23.794573,
+   "lon": -46.594172,
+   "nombre": "Pedágio Eletrônico Km 29+300 - Sentido Litoral",
+   "tipo": "portico",
+   "via": "Rodovia dos Imigrantes",
+   "ref": "SP-160",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -23.794573,
+     "lon": -46.594172,
+     "n": 1,
+     "rumbo": 156,
+     "tipo": "CENTRAL",
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia dos Imigrantes",
+   "punto": "Eletrônico Km 29+300 - Sentido Litoral",
+   "nombre_visible": "Rodovia dos Imigrantes - Pórtico free flow Eletrônico Km 29+300 - Sentido Litoral",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -23.789382,
@@ -6095,12 +6194,10 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": -23.495744,
-   "lon": -46.555969,
+   "lat": -23.495872,
+   "lon": -46.559215,
    "nombre": "Pedágio free flow",
    "tipo": "portico",
-   "via": "Rodovia Presidente Dutra",
-   "ref": "BR-116",
    "fuente": "osm",
    "cabinas": [
     {
@@ -6118,36 +6215,26 @@
      "ancho": 7.0
     },
     {
-     "lat": -23.495863,
-     "lon": -46.555866,
+     "lat": -23.495718,
+     "lon": -46.555993,
      "n": 1,
-     "rumbo": 53,
-     "tipo": "CENTRAL",
-     "ancho": 7.0,
-     "funcion": "TRONCAL"
-    },
-    {
-     "lat": -23.495744,
-     "lon": -46.555969,
-     "n": 2,
      "rumbo": 233,
      "ancho": 7.0
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 156,
+    "antes_m": 103,
     "centro_plaza": [
-     -23.4962,
-     -46.55742
+     -23.496455,
+     -46.55843
     ]
    },
    "pais": "BR",
-   "via_visible": "Rodovia Presidente Dutra",
+   "via_visible": "Rodovia Fernão Dias",
    "punto": "free flow",
-   "nombre_visible": "Rodovia Presidente Dutra - Pórtico free flow free flow",
+   "nombre_visible": "Rodovia Fernão Dias - Pórtico free flow free flow",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -6490,12 +6577,12 @@
   {
    "lat": -23.45034,
    "lon": -46.462943,
-   "nombre": "Pórtico Via Marginal Rodovia Presidente Dutra (SP-060) km 216",
+   "nombre": "Pórtico Via Marginal Rodovia Presidente Dutra (BR-116) km 216",
    "tipo": "portico",
    "via": "Via Marginal Rodovia Presidente Dutra",
-   "ref": "SP-060;BR-116",
+   "ref": "BR-116;SP-060",
    "km": "216",
-   "localidad": "Guarulhos",
+   "localidad": "Jardim Presidente Dutra",
    "fuente": "armado",
    "cabinas": [
     {
@@ -6513,10 +6600,11 @@
     "distancia_m": 0.0
    },
    "pais": "BR",
-   "via_visible": "SP-060",
-   "punto": "Guarulhos",
-   "nombre_visible": "SP-060 - Pórtico free flow Guarulhos",
+   "via_visible": "BR-116",
+   "punto": "Jardim Presidente Dutra",
+   "nombre_visible": "BR-116 - Pórtico free flow Jardim Presidente Dutra",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -6618,12 +6706,12 @@
   {
    "lat": -23.435272,
    "lon": -46.427008,
-   "nombre": "Pórtico Rodovia Presidente Dutra (SP-060) km 212",
+   "nombre": "Pórtico Rodovia Presidente Dutra (BR-116) km 212",
    "tipo": "portico",
    "via": "Rodovia Presidente Dutra",
-   "ref": "SP-060;BR-116",
+   "ref": "BR-116;SP-060",
    "km": "212",
-   "localidad": "Itaquaquecetuba",
+   "localidad": "Jardim Presidente Dutra",
    "fuente": "armado",
    "cabinas": [
     {
@@ -6641,10 +6729,11 @@
     "distancia_m": 0.0
    },
    "pais": "BR",
-   "via_visible": "Rodovia Presidente Dutra",
-   "punto": "Itaquaquecetuba",
-   "nombre_visible": "Rodovia Presidente Dutra - Pórtico free flow Itaquaquecetuba",
+   "via_visible": "BR-116",
+   "punto": "Jardim Presidente Dutra",
+   "nombre_visible": "BR-116 - Pórtico free flow Jardim Presidente Dutra",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -6695,7 +6784,7 @@
      "lat": -23.430255,
      "lon": -46.273154,
      "n": 1,
-     "rumbo": 125,
+     "rumbo": 126,
      "tipo": "CENTRAL",
      "ancho": 7.0,
      "funcion": "TRONCAL"
@@ -7068,7 +7157,7 @@
    "tipo": "portico",
    "via": "Rodoanel Mário Covas",
    "ref": "SP-021",
-   "localidad": "Arujá",
+   "localidad": "Jardim Presidente Dutra",
    "fuente": "armado",
    "cabinas": [
     {
@@ -7096,8 +7185,8 @@
    },
    "pais": "BR",
    "via_visible": "Rodoanel Mário Covas",
-   "punto": "Arujá",
-   "nombre_visible": "Rodoanel Mário Covas - Pórtico free flow Arujá",
+   "punto": "Jardim Presidente Dutra",
+   "nombre_visible": "Rodoanel Mário Covas - Pórtico free flow Jardim Presidente Dutra",
    "confianza": "media",
    "modalidad": "FREE_FLOW"
   },
@@ -7605,10 +7694,10 @@
   {
    "lat": -23.302404,
    "lon": -46.025268,
-   "nombre": "Peaje Rodovia Presidente Dutra (SP-060) km 167",
+   "nombre": "Peaje Rodovia Presidente Dutra (BR-116) km 167",
    "tipo": "cabina",
    "via": "Rodovia Presidente Dutra",
-   "ref": "SP-060;BR-116",
+   "ref": "BR-116;SP-060",
    "km": "167",
    "localidad": "Jacareí",
    "fuente": "armado",
@@ -7641,10 +7730,11 @@
     ]
    },
    "pais": "BR",
-   "via_visible": "Rodovia Presidente Dutra",
+   "via_visible": "BR-116",
    "punto": "Jacareí",
-   "nombre_visible": "Rodovia Presidente Dutra - Pedágio Jacareí",
+   "nombre_visible": "BR-116 - Pedágio Jacareí",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "MIXED"
   },
   {
@@ -7715,6 +7805,7 @@
    "punto": "Jacareí",
    "nombre_visible": "BR-116 - Pedágio Jacareí",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "MIXED"
   },
   {
@@ -9454,8 +9545,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": -22.897601,
-   "lon": -48.764374,
+   "lat": -22.897628,
+   "lon": -48.764348,
    "nombre": "Peaje Rodovia João Mellão (SP-255) km 229",
    "tipo": "cabina",
    "via": "Rodovia João Mellão",
@@ -9474,10 +9565,10 @@
      "funcion": "TRONCAL"
     },
     {
-     "lat": -22.897551,
-     "lon": -48.764506,
+     "lat": -22.897606,
+     "lon": -48.764455,
      "n": 1,
-     "rumbo": 202,
+     "rumbo": 200,
      "tipo": "CENTRAL",
      "ancho": 7.0,
      "funcion": "TRONCAL"
@@ -9485,7 +9576,7 @@
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 14.6
+    "distancia_m": 11.2
    },
    "pais": "BR",
    "via_visible": "Rodovia João Mellão",
@@ -10645,10 +10736,10 @@
   {
    "lat": -22.648374,
    "lon": -47.807224,
-   "nombre": "Peaje SP-304 km 183,4",
+   "nombre": "Peaje SP-304 km 183",
    "tipo": "cabina",
    "ref": "SP-304",
-   "km": "183,4",
+   "km": "183",
    "localidad": "Ártemis",
    "fuente": "armado",
    "cabinas": [
@@ -10906,11 +10997,11 @@
   {
    "lat": -22.572327,
    "lon": -50.517236,
-   "nombre": "Peaje Rodovia Manílio Gobbli (SP-284) km 458,3",
+   "nombre": "Peaje Rodovia Manílio Gobbli (SP-284) km 458",
    "tipo": "cabina",
    "via": "Rodovia Manílio Gobbli",
    "ref": "SP-284",
-   "km": "458,3",
+   "km": "458",
    "localidad": "Assis",
    "fuente": "armado",
    "cabinas": [
@@ -13146,8 +13237,8 @@
    "modalidad": "MIXED"
   },
   {
-   "lat": -22.027349,
-   "lon": -48.40316,
+   "lat": -22.027373,
+   "lon": -48.403174,
    "nombre": "Peaje Rodovia Comandante João Ribeiro de Barros (SP-255) km 117",
    "tipo": "cabina",
    "via": "Rodovia Comandante João Ribeiro de Barros",
@@ -13157,17 +13248,17 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -22.027404,
-     "lon": -48.403059,
+     "lat": -22.027414,
+     "lon": -48.403062,
      "n": 1,
-     "rumbo": 34,
+     "rumbo": 33,
      "tipo": "CENTRAL",
      "ancho": 7.0,
      "funcion": "TRONCAL"
     },
     {
-     "lat": -22.027293,
-     "lon": -48.403261,
+     "lat": -22.027331,
+     "lon": -48.403285,
      "n": 1,
      "rumbo": 213,
      "tipo": "CENTRAL",
@@ -13177,7 +13268,7 @@
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 12.1
+    "distancia_m": 12.4
    },
    "pais": "BR",
    "via_visible": "Rodovia Comandante João Ribeiro de Barros",
@@ -13419,11 +13510,11 @@
   {
    "lat": -21.959379,
    "lon": -50.955159,
-   "nombre": "Peaje Rodovia Assis Chateaubriand (SP-425) km 400,1",
+   "nombre": "Peaje Rodovia Assis Chateaubriand (SP-425) km 400",
    "tipo": "cabina",
    "via": "Rodovia Assis Chateaubriand",
    "ref": "SP-425",
-   "km": "400,1",
+   "km": "400",
    "localidad": "Sagres",
    "fuente": "armado",
    "cabinas": [
@@ -14458,8 +14549,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": -21.571673,
-   "lon": -47.94873,
+   "lat": -21.57171,
+   "lon": -47.948739,
    "nombre": "Peaje Rodovia Antônio Machado Sant'Anna (SP-255) km 46",
    "tipo": "cabina",
    "via": "Rodovia Antônio Machado Sant'Anna",
@@ -14469,19 +14560,19 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -21.571711,
-     "lon": -47.948609,
+     "lat": -21.571736,
+     "lon": -47.948614,
      "n": 1,
-     "rumbo": 18,
+     "rumbo": 16,
      "tipo": "CENTRAL",
      "ancho": 21.0,
      "funcion": "TRONCAL"
     },
     {
-     "lat": -21.571635,
-     "lon": -47.948851,
+     "lat": -21.571685,
+     "lon": -47.948863,
      "n": 1,
-     "rumbo": 196,
+     "rumbo": 195,
      "tipo": "CENTRAL",
      "ancho": 21.0,
      "funcion": "TRONCAL"
@@ -14489,7 +14580,7 @@
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 13.2
+    "distancia_m": 13.1
    },
    "pais": "BR",
    "via_visible": "Rodovia Antônio Machado Sant'Anna",
@@ -15784,8 +15875,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": -20.943059,
-   "lon": -47.633372,
+   "lat": -20.943046,
+   "lon": -47.633397,
    "nombre": "Peaje Rodovia Cândido Portinari (SP-334) km 344",
    "tipo": "cabina",
    "via": "Rodovia Cândido Portinari",
@@ -15795,30 +15886,30 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -20.943059,
-     "lon": -47.633372,
+     "lat": -20.943046,
+     "lon": -47.633397,
      "n": 1,
      "rumbo": 22,
      "tipo": "CENTRAL",
-     "ancho": 24.5,
+     "ancho": 7.0,
      "funcion": "TRONCAL"
     },
     {
-     "lat": -20.942956,
-     "lon": -47.633649,
+     "lat": -20.942948,
+     "lon": -47.633736,
      "n": 1,
-     "rumbo": 201,
+     "rumbo": 204,
      "tipo": "CENTRAL",
-     "ancho": 24.5,
+     "ancho": 7.0,
      "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 15,
+    "antes_m": 18,
     "centro_plaza": [
-     -20.943008,
-     -47.63351
+     -20.942997,
+     -47.633566
     ]
    },
    "pais": "BR",
@@ -16208,7 +16299,7 @@
      "lat": -20.714045,
      "lon": -47.506002,
      "n": 1,
-     "rumbo": 19,
+     "rumbo": 22,
      "tipo": "CENTRAL",
      "ancho": 17.5,
      "funcion": "TRONCAL"
@@ -18437,8 +18528,9 @@
   {
    "lat": -18.876423,
    "lon": -48.519637,
-   "nombre": "Peaje BR-365 km 646",
+   "nombre": "Peaje Rodovia BR-365 km 646",
    "tipo": "cabina",
+   "via": "Rodovia BR-365",
    "ref": "BR-365",
    "km": "646",
    "localidad": "Posto Laranjeiras",
@@ -18468,9 +18560,9 @@
     "distancia_m": 8.0
    },
    "pais": "BR",
-   "via_visible": "BR-365",
+   "via_visible": "Rodovia BR-365",
    "punto": "Posto Laranjeiras",
-   "nombre_visible": "BR-365 - Pedágio Posto Laranjeiras",
+   "nombre_visible": "Rodovia BR-365 - Pedágio Posto Laranjeiras",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -19975,7 +20067,7 @@
    "nombre": "Peaje BR-070",
    "tipo": "cabina",
    "ref": "BR-070",
-   "localidad": "Chapada dos Guimarães",
+   "localidad": "Coxipó da Ponte",
    "fuente": "armado",
    "cabinas": [
     {
@@ -20003,8 +20095,8 @@
    },
    "pais": "BR",
    "via_visible": "BR-070",
-   "punto": "Chapada dos Guimarães",
-   "nombre_visible": "BR-070 - Pedágio Chapada dos Guimarães",
+   "punto": "Coxipó da Ponte",
+   "nombre_visible": "BR-070 - Pedágio Coxipó da Ponte",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -20497,6 +20589,7 @@
    "lon": -57.917788,
    "nombre": "Peaje MT-170 km 107",
    "tipo": "cabina",
+   "via": "MT-170",
    "ref": "MT-170",
    "km": "107",
    "localidad": "São Jorge",
@@ -20934,6 +21027,34 @@
    "via_visible": "MT-449",
    "punto": "Lucas do Rio Verde",
    "nombre_visible": "MT-449 - Pedágio Lucas do Rio Verde",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -12.954083,
+   "lon": -38.503126,
+   "nombre": "Peaje Avenida Engenheiro Oscar Pontes",
+   "tipo": "cabina",
+   "via": "Avenida Engenheiro Oscar Pontes",
+   "localidad": "Salvador",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -12.954083,
+     "lon": -38.503126,
+     "n": 4,
+     "rumbo": 1,
+     "ancho": 14.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Avenida Engenheiro Oscar Pontes",
+   "punto": "Salvador",
+   "nombre_visible": "Avenida Engenheiro Oscar Pontes - Pedágio Salvador",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -22857,7 +22978,7 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-30T23:57Z",
+ "generado": "2026-12-14T23:47Z",
  "alertas": [
   "BR: no se pudo leer ANTT – Praças de pedágio (rodovias federais concedidas) (no se encontró un recurso «dados-dos-pracas-de-pedagio(\\d+)_(\\d{4})\\.json$» en https://dados.antt.gov.br/dataset/praca-de-pedagio (¿cambió la página?))."
  ]
