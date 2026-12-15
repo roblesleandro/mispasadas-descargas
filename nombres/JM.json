@@ -13,9 +13,9 @@
    },
    "funcion": {
     "ENTRADA": 5,
-    "TRONCAL": 13,
+    "TRONCAL": 15,
     "SALIDA": 4,
-    "sin_funcion": 6
+    "sin_funcion": 4
    },
    "compuestas": 0
   },
@@ -23,10 +23,10 @@
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
-   "CENTRAL": 13,
+   "CENTRAL": 15,
    "SALIDA": 4,
    "ENTRADA": 5,
-   "sin_tipo": 6
+   "sin_tipo": 4
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -34,10 +34,10 @@
    "corregidas": 1,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 13,
+    "ok": 14,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 13
+    "total": 14
    }
   }
  },
@@ -531,43 +531,46 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 18.457027,
-   "lon": -77.898645,
-   "nombre": "Peaje Montego Bay Bypass (B15)",
+   "lat": 18.457099,
+   "lon": -77.89868,
+   "nombre": "Peaje Montego Bay Bypass",
    "tipo": "cabina",
    "via": "Montego Bay Bypass",
-   "ref": "B15",
    "localidad": "Montego Bay",
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.456991,
-     "lon": -77.898635,
+     "lat": 18.457022,
+     "lon": -77.898651,
      "n": 1,
-     "rumbo": 240,
-     "ancho": 7.0
+     "rumbo": 241,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
-     "lat": 18.457064,
-     "lon": -77.898655,
+     "lat": 18.457176,
+     "lon": -77.898709,
      "n": 1,
-     "rumbo": 62,
-     "ancho": 7.0
+     "rumbo": 64,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 4.1
+    "distancia_m": 9.0
    },
    "pais": "JM",
-   "via_visible": "B15",
+   "via_visible": "Montego Bay Bypass",
    "punto": "Montego Bay",
-   "nombre_visible": "B15 - Toll Montego Bay",
+   "nombre_visible": "Montego Bay Bypass - Toll Montego Bay",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-12-01T02:34Z",
+ "generado": "2026-12-15T01:04Z",
  "alertas": []
 }
