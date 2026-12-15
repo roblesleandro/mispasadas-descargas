@@ -6,6 +6,15 @@
   "oficial": 0,
   "osm": 0,
   "armado": 1,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 1
+   },
+   "funcion": {
+    "TRONCAL": 1
+   },
+   "compuestas": 0
+  },
   "total": 1,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -44,7 +53,8 @@
      "n": 1,
      "rumbo": 25,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -55,10 +65,11 @@
    "via_visible": "Paradise Island Bridge",
    "punto": "Nassau",
    "nombre_visible": "Paradise Island Bridge - Toll Nassau",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-08T01:31Z",
+ "generado": "2026-12-15T01:11Z",
  "alertas": []
 }
