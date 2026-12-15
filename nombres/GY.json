@@ -65,9 +65,9 @@
   {
    "lat": 5.995373,
    "lon": -58.302336,
-   "nombre": "Peaje Soesdyke-Linden Highway km 70",
+   "nombre": "Peaje Wismar/MacKenzie Bridge km 70",
    "tipo": "cabina",
-   "via": "Soesdyke-Linden Highway",
+   "via": "Wismar/MacKenzie Bridge",
    "km": "70",
    "localidad": "Linden",
    "fuente": "armado",
@@ -83,9 +83,9 @@
     "distancia_m": 0.0
    },
    "pais": "GY",
-   "via_visible": "Soesdyke-Linden Highway",
+   "via_visible": "Wismar/MacKenzie Bridge",
    "punto": "Linden",
-   "nombre_visible": "Soesdyke-Linden Highway - Toll Linden",
+   "nombre_visible": "Wismar/MacKenzie Bridge - Toll Linden",
    "confianza": "media",
    "modalidad": "UNKNOWN"
   },
@@ -185,6 +185,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-01T02:44Z",
+ "generado": "2026-12-15T01:07Z",
  "alertas": []
 }
