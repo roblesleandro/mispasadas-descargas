@@ -6,6 +6,21 @@
   "oficial": 0,
   "osm": 59,
   "armado": 152,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 144,
+    "FREE_FLOW": 50,
+    "MIXED": 17
+   },
+   "funcion": {
+    "TRONCAL": 134,
+    "sin_funcion": 152,
+    "SALIDA": 68,
+    "ENTRADA": 69,
+    "TRONCAL_COMPUESTA": 2
+   },
+   "compuestas": 1
+  },
   "total": 211,
   "confianza_baja": 0,
   "excluidas": 0,
@@ -46,7 +61,8 @@
      "n": 4,
      "rumbo": 144,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 37.19601,
@@ -54,7 +70,8 @@
      "n": 4,
      "rumbo": 324,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -69,7 +86,8 @@
    "via_visible": "Autoestrada do Sul",
    "punto": "Paderne",
    "nombre_visible": "Autoestrada do Sul - Portagem Paderne",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.253565,
@@ -101,7 +119,8 @@
    "pais": "PT",
    "punto": "São Bartolomeu de Messines",
    "nombre_visible": "Portagem São Bartolomeu de Messines",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.520777,
@@ -117,7 +136,8 @@
      "n": 2,
      "rumbo": 96,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.520843,
@@ -125,7 +145,8 @@
      "n": 2,
      "rumbo": 277,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -135,7 +156,8 @@
    "pais": "PT",
    "punto": "Gomes Aires",
    "nombre_visible": "Portagem Gomes Aires",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.667674,
@@ -150,7 +172,8 @@
      "n": 2,
      "rumbo": 33,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.667716,
@@ -158,7 +181,8 @@
      "n": 2,
      "rumbo": 214,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -168,13 +192,15 @@
    "pais": "PT",
    "punto": "Portagem de Castro Verde - Ourique",
    "nombre_visible": "Portagem de Castro Verde - Ourique",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.895429,
    "lon": -8.235988,
-   "nombre": "Peaje cerca de Rio de Moinhos",
+   "nombre": "Peaje ER 261",
    "tipo": "cabina",
+   "ref": "ER 261",
    "localidad": "Rio de Moinhos",
    "fuente": "armado",
    "cabinas": [
@@ -184,7 +210,8 @@
      "n": 2,
      "rumbo": 359,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.89543,
@@ -192,7 +219,8 @@
      "n": 2,
      "rumbo": 179,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -200,15 +228,20 @@
     "distancia_m": 5.8
    },
    "pais": "PT",
+   "via_visible": "ER261",
    "punto": "Rio de Moinhos",
-   "nombre_visible": "Portagem Rio de Moinhos",
-   "confianza": "media"
+   "nombre_visible": "ER261 - Portagem Rio de Moinhos",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.119404,
    "lon": -8.414374,
-   "nombre": "Peaje cerca de Azinheira dos Barros",
+   "nombre": "Peaje Autoestrada do Baixo Alentejo (A 26) km 20",
    "tipo": "cabina",
+   "via": "Autoestrada do Baixo Alentejo",
+   "ref": "A 26;IP 8",
+   "km": "20",
    "localidad": "Azinheira dos Barros",
    "fuente": "armado",
    "cabinas": [
@@ -235,14 +268,15 @@
    "via_visible": "Autoestrada do Baixo Alentejo",
    "punto": "Azinheira dos Barros",
    "nombre_visible": "Autoestrada do Baixo Alentejo - Portagem Azinheira dos Barros",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.223177,
    "lon": -8.525157,
-   "nombre": "Peaje IP 8",
+   "nombre": "Peaje IC 33",
    "tipo": "cabina",
-   "ref": "IP 8",
+   "ref": "IC 33;IP 8",
    "localidad": "Grândola",
    "fuente": "armado",
    "cabinas": [
@@ -252,7 +286,8 @@
      "n": 3,
      "rumbo": 70,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.223244,
@@ -260,7 +295,8 @@
      "n": 3,
      "rumbo": 250,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -268,10 +304,11 @@
     "distancia_m": 7.9
    },
    "pais": "PT",
-   "via_visible": "IP8",
+   "via_visible": "IC33",
    "punto": "Grândola",
-   "nombre_visible": "IP8 - Portagem Grândola",
-   "confianza": "media"
+   "nombre_visible": "IC33 - Portagem Grândola",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.416222,
@@ -289,7 +326,8 @@
      "n": 2,
      "rumbo": 45,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.416235,
@@ -312,7 +350,8 @@
    "via_visible": "Autoestrada do Sul",
    "punto": "Alcácer do Sal",
    "nombre_visible": "Autoestrada do Sul - Portagem Alcácer do Sal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.521809,
@@ -329,7 +368,8 @@
      "n": 1,
      "rumbo": 56,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -340,7 +380,8 @@
    "via_visible": "Avenida Jaime Rebelo",
    "punto": "Setúbal",
    "nombre_visible": "Avenida Jaime Rebelo - Portagem Setúbal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.568554,
@@ -362,7 +403,8 @@
      "n": 4,
      "rumbo": 2,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.568555,
@@ -370,7 +412,8 @@
      "n": 4,
      "rumbo": 182,
      "tipo": "CENTRAL",
-     "ancho": 50.0
+     "ancho": 50.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -381,7 +424,8 @@
    "via_visible": "Autoestrada do Sul do Tejo",
    "punto": "Setúbal",
    "nombre_visible": "Autoestrada do Sul do Tejo - Portagem Setúbal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.579282,
@@ -399,7 +443,8 @@
      "n": 2,
      "rumbo": 82,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.579282,
@@ -407,7 +452,8 @@
      "n": 2,
      "rumbo": 261,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.582835,
@@ -436,7 +482,8 @@
    "via_visible": "Autoestrada do Sul",
    "punto": "Coina",
    "nombre_visible": "Autoestrada do Sul - Portagem Coina",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.584441,
@@ -455,7 +502,8 @@
      "n": 2,
      "rumbo": 112,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.584493,
@@ -463,7 +511,8 @@
      "n": 2,
      "rumbo": 292,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -474,12 +523,13 @@
    "via_visible": "Autoestrada do Sul",
    "punto": "Aires",
    "nombre_visible": "Autoestrada do Sul - Portagem Aires",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.597748,
    "lon": -8.673642,
-   "nombre": "Peaje Brisa (2)",
+   "nombre": "Peaje Brisa",
    "tipo": "cabina",
    "localidad": "Landeira",
    "fuente": "armado",
@@ -511,7 +561,8 @@
    "pais": "PT",
    "punto": "Landeira",
    "nombre_visible": "Portagem Landeira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.598635,
@@ -530,7 +581,8 @@
      "n": 1,
      "rumbo": 86,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.5987,
@@ -538,7 +590,8 @@
      "n": 1,
      "rumbo": 267,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -549,7 +602,8 @@
    "via_visible": "A33",
    "punto": "Coina",
    "nombre_visible": "A33 - Pórtico Coina",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 38.598796,
@@ -565,7 +619,8 @@
      "n": 2,
      "rumbo": 162,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.59882,
@@ -582,7 +637,8 @@
    "pais": "PT",
    "punto": "Guadalupe",
    "nombre_visible": "Portagem Guadalupe",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.602799,
@@ -601,7 +657,8 @@
      "n": 1,
      "rumbo": 86,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.602857,
@@ -609,7 +666,8 @@
      "n": 1,
      "rumbo": 266,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -620,7 +678,8 @@
    "via_visible": "A33",
    "punto": "Amora",
    "nombre_visible": "A33 - Pórtico Amora",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 38.620704,
@@ -638,7 +697,8 @@
      "n": 1,
      "rumbo": 128,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.620746,
@@ -646,7 +706,8 @@
      "n": 1,
      "rumbo": 310,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -657,13 +718,16 @@
    "via_visible": "A33",
    "punto": "Charneca de Caparica",
    "nombre_visible": "A33 - Pórtico Charneca de Caparica",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 38.643533,
    "lon": -7.855274,
-   "nombre": "Peaje cerca de Canaviais",
+   "nombre": "Peaje Variante Nascente de Évora (IP 2)",
    "tipo": "cabina",
+   "via": "Variante Nascente de Évora",
+   "ref": "IP 2",
    "localidad": "Canaviais",
    "fuente": "armado",
    "cabinas": [
@@ -673,7 +737,8 @@
      "n": 2,
      "rumbo": 154,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.643563,
@@ -681,7 +746,8 @@
      "n": 2,
      "rumbo": 335,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -689,15 +755,16 @@
     "distancia_m": 7.5
    },
    "pais": "PT",
-   "via_visible": "Variante Nascente de Évora",
+   "via_visible": "IP2",
    "punto": "Canaviais",
-   "nombre_visible": "Variante Nascente de Évora - Portagem Canaviais",
-   "confianza": "media"
+   "nombre_visible": "IP2 - Portagem Canaviais",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.652427,
    "lon": -8.433128,
-   "nombre": "Peaje Brisa (3)",
+   "nombre": "Peaje Brisa (2)",
    "tipo": "cabina",
    "localidad": "Vendas Novas",
    "fuente": "armado",
@@ -708,7 +775,8 @@
      "n": 2,
      "rumbo": 2,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.652431,
@@ -725,7 +793,8 @@
    "pais": "PT",
    "punto": "Vendas Novas",
    "nombre_visible": "Portagem Vendas Novas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.655801,
@@ -761,7 +830,8 @@
    "pais": "PT",
    "punto": "Pinhal Novo",
    "nombre_visible": "Portagem Pinhal Novo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.656624,
@@ -787,7 +857,8 @@
    "via_visible": "EM 1008",
    "punto": "Costa da Caparica",
    "nombre_visible": "EM 1008 - Portagem Costa da Caparica",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.661977,
@@ -804,7 +875,8 @@
      "n": 2,
      "rumbo": 173,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.661993,
@@ -812,7 +884,8 @@
      "n": 2,
      "rumbo": 353,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -823,12 +896,13 @@
    "via_visible": "Autoestrada do Sul do Tejo",
    "punto": "Pinhal Novo",
    "nombre_visible": "Autoestrada do Sul do Tejo - Portagem Pinhal Novo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.664444,
    "lon": -8.231155,
-   "nombre": "Peaje Brisa (4)",
+   "nombre": "Peaje Brisa (3)",
    "tipo": "cabina",
    "localidad": "Montemor-o-Novo",
    "fuente": "armado",
@@ -839,7 +913,8 @@
      "n": 3,
      "rumbo": 143,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.664485,
@@ -857,7 +932,8 @@
    "punto": "Montemor-o-Novo",
    "nombre_visible": "Portagem Montemor-o-Novo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.665211,
@@ -873,7 +949,8 @@
      "n": 2,
      "rumbo": 115,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.665259,
@@ -891,7 +968,8 @@
    "punto": "Montemor-o-Novo",
    "nombre_visible": "Portagem Montemor-o-Novo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.674303,
@@ -918,7 +996,8 @@
    "via_visible": "Embarque de veículos",
    "punto": "Trafaria",
    "nombre_visible": "Embarque de veículos - Portagem Trafaria",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.675974,
@@ -950,7 +1029,8 @@
    "via_visible": "A2",
    "punto": "Portagem da Ponte 25 de Abril",
    "nombre_visible": "A2 - Portagem da Ponte 25 de Abril",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.686024,
@@ -967,7 +1047,8 @@
      "n": 3,
      "rumbo": 51,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.686081,
@@ -975,7 +1056,8 @@
      "n": 2,
      "rumbo": 231,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -986,7 +1068,8 @@
    "via_visible": "A13",
    "punto": "Pegões",
    "nombre_visible": "A13 - Portagem Pegões",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 38.706322,
@@ -1011,7 +1094,8 @@
    "via_visible": "Avenida de Ceuta",
    "punto": "Alcântara",
    "nombre_visible": "Avenida de Ceuta - Portagem Alcântara",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.707751,
@@ -1033,7 +1117,8 @@
      "n": 1,
      "rumbo": 183,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.70545,
@@ -1074,47 +1159,51 @@
    "via_visible": "Autoestrada da Costa do Estoril",
    "punto": "Portagem de Carcavelos",
    "nombre_visible": "Autoestrada da Costa do Estoril - Portagem de Carcavelos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 38.711683,
-   "lon": -9.301717,
-   "nombre": "Peaje cerca de Porto Salvo (2)",
+   "lat": 38.711679,
+   "lon": -9.301729,
+   "nombre": "Peaje Brisa (5)",
    "tipo": "cabina",
    "localidad": "Porto Salvo",
    "fuente": "armado",
    "cabinas": [
     {
      "lat": 38.711679,
-     "lon": -9.301615,
-     "n": 1,
+     "lon": -9.301667,
+     "n": 2,
      "rumbo": 3,
      "ancho": 14.0
     },
     {
-     "lat": 38.711687,
-     "lon": -9.301818,
-     "n": 1,
+     "lat": 38.71168,
+     "lon": -9.301792,
+     "n": 2,
      "rumbo": 182,
      "ancho": 10.5
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 8.8
+    "distancia_m": 5.4
    },
    "pais": "PT",
    "via_visible": "Autoestrada da Costa do Estoril",
    "punto": "Porto Salvo",
    "nombre_visible": "Autoestrada da Costa do Estoril - Portagem Porto Salvo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.71358,
    "lon": -9.292745,
-   "nombre": "Peaje cerca de Porto Salvo",
+   "nombre": "Peaje Autoestrada da Costa do Estoril (A 5)",
    "tipo": "cabina",
+   "via": "Autoestrada da Costa do Estoril",
+   "ref": "A 5",
    "localidad": "Porto Salvo",
    "fuente": "armado",
    "cabinas": [
@@ -1135,7 +1224,8 @@
    "punto": "Porto Salvo",
    "nombre_visible": "Autoestrada da Costa do Estoril - Portagem Porto Salvo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.716353,
@@ -1151,7 +1241,8 @@
      "n": 1,
      "rumbo": 189,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.716431,
@@ -1169,7 +1260,8 @@
    "via_visible": "Autoestrada da Costa do Estoril",
    "punto": "Estoril",
    "nombre_visible": "Autoestrada da Costa do Estoril - Portagem Estoril",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.720102,
@@ -1187,7 +1279,8 @@
      "n": 3,
      "rumbo": 293,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1198,7 +1291,8 @@
    "via_visible": "PVG",
    "punto": "São Francisco",
    "nombre_visible": "PVG - Portagem São Francisco",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.745606,
@@ -1251,7 +1345,8 @@
    "via_visible": "A9",
    "punto": "Barcarena",
    "nombre_visible": "A9 - Portagem Barcarena",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.767738,
@@ -1283,15 +1378,17 @@
    "via_visible": "Avenida Santos e Castro",
    "punto": "Ameixoeira",
    "nombre_visible": "Avenida Santos e Castro - Portagem Ameixoeira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.771437,
    "lon": -9.274878,
-   "nombre": "Peaje Circular Exterior da Área Metropolitana de Lisboa (A 16) (2)",
+   "nombre": "Peaje Circular Exterior da Área Metropolitana de Lisboa (A 16) km 7",
    "tipo": "cabina",
    "via": "Circular Exterior da Área Metropolitana de Lisboa",
    "ref": "A 16",
+   "km": "7",
    "localidad": "Belas",
    "fuente": "armado",
    "cabinas": [
@@ -1322,15 +1419,17 @@
    "via_visible": "A16",
    "punto": "Belas",
    "nombre_visible": "A16 - Portagem Belas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.778564,
    "lon": -9.364115,
-   "nombre": "Peaje Circular Exterior da Área Metropolitana de Lisboa (A 16)",
+   "nombre": "Peaje Circular Exterior da Área Metropolitana de Lisboa (A 16) km 1",
    "tipo": "cabina",
    "via": "Circular Exterior da Área Metropolitana de Lisboa",
    "ref": "A 16",
+   "km": "1",
    "localidad": "Sintra",
    "fuente": "armado",
    "cabinas": [
@@ -1340,7 +1439,8 @@
      "n": 1,
      "rumbo": 17,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.778658,
@@ -1348,7 +1448,8 @@
      "n": 1,
      "rumbo": 199,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1363,7 +1464,8 @@
    "via_visible": "A16",
    "punto": "Sintra",
    "nombre_visible": "A16 - Portagem Sintra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.788785,
@@ -1398,46 +1500,53 @@
    "via_visible": "A9",
    "punto": "A-da-Beja",
    "nombre_visible": "A9 - Portagem A-da-Beja",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 38.815459,
-   "lon": -7.474348,
-   "nombre": "Peaje cerca de Borba",
+   "lat": 38.815458,
+   "lon": -7.474342,
+   "nombre": "Peaje Autoestrada do Alentejo Central (A 6) (2)",
    "tipo": "cabina",
+   "via": "Autoestrada do Alentejo Central",
+   "ref": "A 6;IP 7",
    "localidad": "Borba",
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 38.81545,
-     "lon": -7.474433,
-     "n": 2,
+     "lat": 38.815449,
+     "lon": -7.474434,
+     "n": 3,
      "rumbo": 171,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
-     "lat": 38.815468,
-     "lon": -7.474264,
-     "n": 2,
+     "lat": 38.815467,
+     "lon": -7.474249,
+     "n": 3,
      "rumbo": 351,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 7.4
+    "distancia_m": 8.0
    },
    "pais": "PT",
+   "via_visible": "Autoestrada do Alentejo Central",
    "punto": "Borba",
-   "nombre_visible": "Portagem Borba",
-   "confianza": "media"
+   "nombre_visible": "Autoestrada do Alentejo Central - Portagem Borba",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.818013,
    "lon": -9.331704,
-   "nombre": "Peaje Circular Exterior da Área Metropolitana de Lisboa (A 16) (3)",
+   "nombre": "Peaje Circular Exterior da Área Metropolitana de Lisboa (A 16)",
    "tipo": "cabina",
    "via": "Circular Exterior da Área Metropolitana de Lisboa",
    "ref": "A 16",
@@ -1450,7 +1559,8 @@
      "n": 1,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.818115,
@@ -1458,7 +1568,8 @@
      "n": 1,
      "rumbo": 258,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1469,7 +1580,8 @@
    "via_visible": "A16",
    "punto": "Algueirão-Mem Martins",
    "nombre_visible": "A16 - Portagem Algueirão-Mem Martins",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.819854,
@@ -1495,7 +1607,8 @@
      "n": 1,
      "rumbo": 328,
      "tipo": "ENTRADA",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1506,7 +1619,8 @@
    "via_visible": "A40",
    "punto": "Ramada",
    "nombre_visible": "A40 - Portagem Ramada",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.823631,
@@ -1522,7 +1636,8 @@
      "n": 2,
      "rumbo": 153,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.823654,
@@ -1530,7 +1645,8 @@
      "n": 2,
      "rumbo": 333,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1541,7 +1657,8 @@
    "via_visible": "IP2",
    "punto": "Portagem de Estremoz",
    "nombre_visible": "IP2 - Portagem de Estremoz",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.84079,
@@ -1556,7 +1673,8 @@
      "n": 2,
      "rumbo": 143,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.840823,
@@ -1564,7 +1682,8 @@
      "n": 3,
      "rumbo": 322,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1574,7 +1693,8 @@
    "pais": "PT",
    "punto": "Santo Estevão (A13)",
    "nombre_visible": "Portagem Santo Estevão (A13)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 38.843185,
@@ -1591,7 +1711,8 @@
      "n": 2,
      "rumbo": 147,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.84323,
@@ -1604,7 +1725,8 @@
      "n": 1,
      "rumbo": 331,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1615,7 +1737,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Loures (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Loures (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 38.86409,
@@ -1638,7 +1761,8 @@
    "pais": "PT",
    "punto": "São Julião do Tojal",
    "nombre_visible": "Portagem São Julião do Tojal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.866222,
@@ -1657,7 +1781,8 @@
      "n": 1,
      "rumbo": 91,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.866298,
@@ -1665,7 +1790,8 @@
      "n": 1,
      "rumbo": 269,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1676,7 +1802,8 @@
    "via_visible": "A9",
    "punto": "São Julião do Tojal",
    "nombre_visible": "A9 - Portagem São Julião do Tojal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.878459,
@@ -1694,7 +1821,8 @@
      "n": 5,
      "rumbo": 73,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.87846,
@@ -1707,7 +1835,8 @@
      "n": 4,
      "rumbo": 253,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1718,7 +1847,8 @@
    "via_visible": "Autoestrada do Alentejo Central",
    "punto": "Vila Boim",
    "nombre_visible": "Autoestrada do Alentejo Central - Portagem Vila Boim",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.887499,
@@ -1736,7 +1866,8 @@
      "n": 3,
      "rumbo": 50,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.887836,
@@ -1744,7 +1875,8 @@
      "n": 3,
      "rumbo": 227,
      "tipo": "CENTRAL",
-     "ancho": 35.0
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1759,7 +1891,8 @@
    "via_visible": "Autoestrada do Norte",
    "punto": "Alverca do Ribatejo",
    "nombre_visible": "Autoestrada do Norte - Portagem Alverca do Ribatejo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.892194,
@@ -1785,7 +1918,8 @@
      "n": 4,
      "rumbo": 355,
      "tipo": "ENTRADA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1800,7 +1934,8 @@
    "via_visible": "A9",
    "punto": "Alverca do Ribatejo",
    "nombre_visible": "A9 - Portagem Alverca do Ribatejo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.904118,
@@ -1832,7 +1967,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Lousa (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Lousa (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 38.928414,
@@ -1847,7 +1983,8 @@
      "n": 2,
      "rumbo": 154,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.928443,
@@ -1855,7 +1992,8 @@
      "n": 2,
      "rumbo": 332,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1866,7 +2004,8 @@
    "via_visible": "Autoestrada de Mafra",
    "punto": "Nó de Venda do Pinheiro (A21)",
    "nombre_visible": "Autoestrada de Mafra - Portagem Nó de Venda do Pinheiro (A21)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.93664,
@@ -1882,7 +2021,8 @@
      "n": 2,
      "rumbo": 160,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.936657,
@@ -1890,7 +2030,8 @@
      "n": 2,
      "rumbo": 339,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1901,7 +2042,8 @@
    "via_visible": "A21",
    "punto": "Mafra Nascente",
    "nombre_visible": "A21 - Portagem Mafra Nascente",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.938787,
@@ -1920,7 +2062,8 @@
      "n": 1,
      "rumbo": 28,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1931,7 +2074,8 @@
    "via_visible": "Autoestrada do Norte",
    "punto": "Alhandra",
    "nombre_visible": "Autoestrada do Norte - Portagem Alhandra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.942632,
@@ -1949,7 +2093,8 @@
      "n": 2,
      "rumbo": 65,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.942685,
@@ -1957,7 +2102,8 @@
      "n": 2,
      "rumbo": 245,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1968,7 +2114,8 @@
    "via_visible": "CRIMA",
    "punto": "Mafra",
    "nombre_visible": "CRIMA - Portagem Mafra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.943261,
@@ -1986,7 +2133,8 @@
      "n": 2,
      "rumbo": 98,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.94332,
@@ -1994,7 +2142,8 @@
      "n": 2,
      "rumbo": 278,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2005,7 +2154,8 @@
    "via_visible": "Autoestrada de Mafra",
    "punto": "Malveira",
    "nombre_visible": "Autoestrada de Mafra - Portagem Malveira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.944911,
@@ -2024,7 +2174,8 @@
      "n": 2,
      "rumbo": 47,
      "tipo": "SALIDA",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.944946,
@@ -2032,7 +2183,8 @@
      "n": 3,
      "rumbo": 228,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2044,7 +2196,8 @@
    "punto": "Vila Franca de Xira",
    "nombre_visible": "Autoestrada do Norte - Portagem Vila Franca de Xira",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.958542,
@@ -2066,7 +2219,8 @@
      "n": 2,
      "rumbo": 209,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2076,7 +2230,8 @@
    "pais": "PT",
    "punto": "Benavente No (A10)",
    "nombre_visible": "Portagem Benavente No (A10)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.962434,
@@ -2106,7 +2261,8 @@
    "punto": "Vila Franca de Xira",
    "nombre_visible": "Autoestrada do Norte - Portagem Vila Franca de Xira",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.96295,
@@ -2123,7 +2279,8 @@
      "n": 1,
      "rumbo": 148,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.963009,
@@ -2131,7 +2288,8 @@
      "n": 1,
      "rumbo": 329,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2142,13 +2300,17 @@
    "via_visible": "Autoestrada de Mafra",
    "punto": "Ericeira",
    "nombre_visible": "Autoestrada de Mafra - Portagem Ericeira",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.964695,
    "lon": -9.060668,
-   "nombre": "Peaje cerca de Cardosas",
+   "nombre": "Peaje Autoestrada do Ribatejo (A 10) km 5,8",
    "tipo": "cabina",
+   "via": "Autoestrada do Ribatejo",
+   "ref": "A 10;IC 2",
+   "km": "5,8",
    "localidad": "Cardosas",
    "fuente": "armado",
    "cabinas": [
@@ -2158,7 +2320,8 @@
      "n": 2,
      "rumbo": 22,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.96472,
@@ -2166,7 +2329,8 @@
      "n": 2,
      "rumbo": 202,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2177,7 +2341,8 @@
    "via_visible": "Autoestrada do Ribatejo",
    "punto": "Cardosas",
    "nombre_visible": "Autoestrada do Ribatejo - Portagem Cardosas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.969817,
@@ -2214,7 +2379,8 @@
    "punto": "Vila Franca de Xira",
    "nombre_visible": "Autoestrada do Norte - Portagem Vila Franca de Xira",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.988242,
@@ -2246,7 +2412,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Enxara (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Enxara (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 38.995448,
@@ -2280,7 +2447,8 @@
    "via_visible": "EN 114-3",
    "punto": "Foros de Salvaterra",
    "nombre_visible": "EN 114-3 - Portagem Foros de Salvaterra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.004549,
@@ -2317,12 +2485,13 @@
    "pais": "PT",
    "punto": "Castanheira do Ribatejo",
    "nombre_visible": "Portagem Castanheira do Ribatejo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.02546,
    "lon": -8.967176,
-   "nombre": "Peaje Brisa (5)",
+   "nombre": "Peaje Brisa (4)",
    "tipo": "cabina",
    "localidad": "Carregado",
    "fuente": "armado",
@@ -2350,7 +2519,8 @@
    "via_visible": "IC 2",
    "punto": "Carregado",
    "nombre_visible": "IC 2 - Portagem Carregado",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.061685,
@@ -2382,7 +2552,8 @@
    "via_visible": "EN 8",
    "punto": "Torres Vedras S (A8)",
    "nombre_visible": "EN 8 - Portagem Torres Vedras S (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.107873,
@@ -2413,7 +2584,8 @@
    "pais": "PT",
    "punto": "Torres Vedras N (A8)",
    "nombre_visible": "Portagem Torres Vedras N (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.128077,
@@ -2445,13 +2617,15 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Ramalhal (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Ramalhal (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.134051,
    "lon": -9.374809,
-   "nombre": "Peaje ER 247",
+   "nombre": "Peaje Avenida António Carlos Nunes Carneiro (ER 247)",
    "tipo": "cabina",
+   "via": "Avenida António Carlos Nunes Carneiro",
    "ref": "ER 247",
    "localidad": "Silveira",
    "fuente": "armado",
@@ -2470,7 +2644,8 @@
    "via_visible": "ER247",
    "punto": "Silveira",
    "nombre_visible": "ER247 - Portagem Silveira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.143156,
@@ -2487,7 +2662,8 @@
      "n": 2,
      "rumbo": 115,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.14326,
@@ -2495,7 +2671,8 @@
      "n": 2,
      "rumbo": 294,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2505,7 +2682,8 @@
    "pais": "PT",
    "punto": "Aveiras de Cima",
    "nombre_visible": "Portagem Aveiras de Cima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.169044,
@@ -2522,7 +2700,8 @@
      "n": 1,
      "rumbo": 181,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.169044,
@@ -2530,7 +2709,8 @@
      "n": 1,
      "rumbo": 351,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2545,7 +2725,8 @@
    "via_visible": "A13",
    "punto": "Fazendas de Almeirim",
    "nombre_visible": "A13 - Portagem Fazendas de Almeirim",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.197353,
@@ -2577,7 +2758,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Campelos (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Campelos (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.202034,
@@ -2593,7 +2775,8 @@
      "n": 2,
      "rumbo": 58,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.202086,
@@ -2601,7 +2784,8 @@
      "n": 2,
      "rumbo": 238,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2612,7 +2796,8 @@
    "via_visible": "Autoestrada do Norte",
    "punto": "Vila Chã de Ourique",
    "nombre_visible": "Autoestrada do Norte - Portagem Vila Chã de Ourique",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.22096,
@@ -2631,7 +2816,8 @@
      "n": 2,
      "rumbo": 4,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.22097,
@@ -2639,7 +2825,8 @@
      "n": 2,
      "rumbo": 186,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2650,13 +2837,16 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Outeiro da Cabeça",
    "nombre_visible": "Autoestrada do Oeste - Portagem Outeiro da Cabeça",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.260587,
    "lon": -8.730836,
-   "nombre": "Peaje Brisa",
+   "nombre": "Peaje Autoestrada do Norte (A 1) (2)",
    "tipo": "cabina",
+   "via": "Autoestrada do Norte",
+   "ref": "A 1",
    "localidad": "Várzea",
    "fuente": "armado",
    "cabinas": [
@@ -2683,7 +2873,8 @@
    "via_visible": "Autoestrada do Norte",
    "punto": "Várzea",
    "nombre_visible": "Autoestrada do Norte - Portagem Várzea",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.29754,
@@ -2699,7 +2890,8 @@
      "n": 2,
      "rumbo": 58,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.297585,
@@ -2707,7 +2899,8 @@
      "n": 2,
      "rumbo": 238,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2717,13 +2910,15 @@
    "pais": "PT",
    "punto": "Malaqueijo",
    "nombre_visible": "Portagem Malaqueijo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.307425,
    "lon": -8.913413,
-   "nombre": "Peaje cerca de Anteporta",
+   "nombre": "Peaje EN 114",
    "tipo": "cabina",
+   "ref": "EN 114",
    "localidad": "Anteporta",
    "fuente": "armado",
    "cabinas": [
@@ -2733,7 +2928,8 @@
      "n": 2,
      "rumbo": 85,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.307477,
@@ -2741,7 +2937,8 @@
      "n": 2,
      "rumbo": 266,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2749,16 +2946,19 @@
     "distancia_m": 5.8
    },
    "pais": "PT",
-   "via_visible": "Autoestrada do Atlântico",
+   "via_visible": "EN114",
    "punto": "Anteporta",
-   "nombre_visible": "Autoestrada do Atlântico - Portagem Anteporta",
-   "confianza": "media"
+   "nombre_visible": "EN114 - Portagem Anteporta",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.309349,
    "lon": -8.943732,
-   "nombre": "Peaje cerca de Asseiceira",
+   "nombre": "Peaje Autoestrada do Atlântico (A 15) (2)",
    "tipo": "cabina",
+   "via": "Autoestrada do Atlântico",
+   "ref": "A 15;IP 6",
    "localidad": "Asseiceira",
    "fuente": "armado",
    "cabinas": [
@@ -2775,7 +2975,8 @@
      "n": 2,
      "rumbo": 298,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2783,15 +2984,20 @@
     "distancia_m": 5.2
    },
    "pais": "PT",
+   "via_visible": "Autoestrada do Atlântico",
    "punto": "Asseiceira",
-   "nombre_visible": "Portagem Asseiceira",
-   "confianza": "media"
+   "nombre_visible": "Autoestrada do Atlântico - Portagem Asseiceira",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.332644,
    "lon": -9.001757,
-   "nombre": "Peaje cerca de Landal",
+   "nombre": "Peaje Autoestrada do Atlântico (A 15) km 32",
    "tipo": "cabina",
+   "via": "Autoestrada do Atlântico",
+   "ref": "A 15;IP 6",
+   "km": "32",
    "localidad": "Landal",
    "fuente": "armado",
    "cabinas": [
@@ -2801,7 +3007,8 @@
      "n": 2,
      "rumbo": 117,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 39.332688,
@@ -2809,7 +3016,8 @@
      "n": 2,
      "rumbo": 297,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2820,7 +3028,8 @@
    "via_visible": "Autoestrada do Atlântico",
    "punto": "Landal",
    "nombre_visible": "Autoestrada do Atlântico - Portagem Landal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.365409,
@@ -2859,7 +3068,8 @@
    "via_visible": "Autoestrada do Atlântico",
    "punto": "A-dos-Negros",
    "nombre_visible": "Autoestrada do Atlântico - Portagem A-dos-Negros",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.443889,
@@ -2898,7 +3108,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Tornada",
    "nombre_visible": "Autoestrada do Oeste - Portagem Tornada",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.478768,
@@ -2915,7 +3126,8 @@
      "n": 1,
      "rumbo": 60,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.47887,
@@ -2923,7 +3135,8 @@
      "n": 1,
      "rumbo": 235,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2934,7 +3147,8 @@
    "via_visible": "Autoestrada da Beira Interior",
    "punto": "Torres Novas",
    "nombre_visible": "Autoestrada da Beira Interior - Portagem Torres Novas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 39.50058,
@@ -2957,7 +3171,8 @@
      "n": 1,
      "rumbo": 354,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2968,7 +3183,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Alfeizerão",
    "nombre_visible": "Autoestrada do Oeste - Portagem Alfeizerão",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.584341,
@@ -3002,7 +3218,8 @@
    "via_visible": "IC9",
    "punto": "Valado dos Frades",
    "nombre_visible": "IC9 - Portagem Valado dos Frades",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.62774,
@@ -3033,7 +3250,8 @@
    "pais": "PT",
    "punto": "Fátima",
    "nombre_visible": "Portagem Fátima",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.640606,
@@ -3065,7 +3283,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Pataias (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Pataias (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.657821,
@@ -3082,7 +3301,8 @@
      "n": 1,
      "rumbo": 175,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.657826,
@@ -3090,7 +3310,8 @@
      "n": 1,
      "rumbo": 355,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3101,7 +3322,8 @@
    "via_visible": "A19",
    "punto": "São Jorge",
    "nombre_visible": "A19 - Pórtico São Jorge",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 39.691341,
@@ -3118,7 +3340,8 @@
      "n": 1,
      "rumbo": 2,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.691343,
@@ -3126,7 +3349,8 @@
      "n": 1,
      "rumbo": 183,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3137,13 +3361,16 @@
    "via_visible": "A19",
    "punto": "Batalha",
    "nombre_visible": "A19 - Pórtico Batalha",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 39.714252,
    "lon": -8.918445,
-   "nombre": "Peaje cerca de Moita",
+   "nombre": "Peaje Autoestrada do Oeste (A 8) (2)",
    "tipo": "cabina",
+   "via": "Autoestrada do Oeste",
+   "ref": "A 8",
    "localidad": "Moita",
    "fuente": "armado",
    "cabinas": [
@@ -3167,17 +3394,20 @@
     "distancia_m": 5.6
    },
    "pais": "PT",
+   "via_visible": "Autoestrada do Oeste",
    "punto": "Moita",
-   "nombre_visible": "Portagem Moita",
-   "confianza": "media"
+   "nombre_visible": "Autoestrada do Oeste - Portagem Moita",
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.723964,
    "lon": -8.816507,
-   "nombre": "Pórtico Circular Sul de Leiria (A 8)",
+   "nombre": "Pórtico Circular Sul de Leiria (A 8) km 1",
    "tipo": "portico",
    "via": "Circular Sul de Leiria",
    "ref": "A 8",
+   "km": "1",
    "localidad": "Parceiros",
    "fuente": "armado",
    "cabinas": [
@@ -3187,7 +3417,8 @@
      "n": 1,
      "rumbo": 138,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.724,
@@ -3195,7 +3426,8 @@
      "n": 1,
      "rumbo": 317,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3206,12 +3438,13 @@
    "via_visible": "A8",
    "punto": "Parceiros",
    "nombre_visible": "A8 - Pórtico Parceiros",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 39.72759,
    "lon": -8.783057,
-   "nombre": "Pórtico Circular Sul de Leiria (A 8) (2)",
+   "nombre": "Pórtico Circular Sul de Leiria (A 8)",
    "tipo": "portico",
    "via": "Circular Sul de Leiria",
    "ref": "A 8",
@@ -3224,7 +3457,8 @@
      "n": 1,
      "rumbo": 72,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.727633,
@@ -3232,7 +3466,8 @@
      "n": 1,
      "rumbo": 252,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3243,7 +3478,8 @@
    "via_visible": "A8",
    "punto": "Pousos",
    "nombre_visible": "A8 - Pórtico Pousos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 39.737949,
@@ -3261,7 +3497,8 @@
      "n": 1,
      "rumbo": 67,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.738009,
@@ -3269,7 +3506,8 @@
      "n": 1,
      "rumbo": 249,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3280,12 +3518,13 @@
    "via_visible": "IC36",
    "punto": "Santa Eufémia",
    "nombre_visible": "IC36 - Portagem Santa Eufémia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.73807,
    "lon": -8.857475,
-   "nombre": "Peaje Autoestrada do Oeste (A 8) (2)",
+   "nombre": "Peaje Autoestrada do Oeste (A 8) (3)",
    "tipo": "cabina",
    "via": "Autoestrada do Oeste",
    "ref": "A 8",
@@ -3298,7 +3537,8 @@
      "n": 2,
      "rumbo": 141,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.738151,
@@ -3306,7 +3546,8 @@
      "n": 2,
      "rumbo": 320,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3317,7 +3558,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Parceiros",
    "nombre_visible": "Autoestrada do Oeste - Portagem Parceiros",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.744357,
@@ -3332,7 +3574,8 @@
      "n": 1,
      "rumbo": 100,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.744422,
@@ -3340,7 +3583,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3351,7 +3595,8 @@
    "via_visible": "Autoestrada do Oeste",
    "punto": "Marinha Grande Este (A8)",
    "nombre_visible": "Autoestrada do Oeste - Portagem Marinha Grande Este (A8)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 39.81163,
@@ -3373,7 +3618,8 @@
      "n": 1,
      "rumbo": 198,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3384,7 +3630,8 @@
    "via_visible": "Autoestrada do Litoral Centro",
    "punto": "Leiria Norte (A17)",
    "nombre_visible": "Autoestrada do Litoral Centro - Portagem Leiria Norte (A17)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 39.853001,
@@ -3415,7 +3662,8 @@
    "pais": "PT",
    "punto": "Monte Real (A17)",
    "nombre_visible": "Portagem Monte Real (A17)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.893232,
@@ -3430,7 +3678,8 @@
      "n": 1,
      "rumbo": 21,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.893258,
@@ -3438,7 +3687,8 @@
      "n": 1,
      "rumbo": 201,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3448,7 +3698,8 @@
    "pais": "PT",
    "punto": "Monte Redondo (A17)",
    "nombre_visible": "Portagem Monte Redondo (A17)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.940079,
@@ -3464,7 +3715,8 @@
      "n": 2,
      "rumbo": 48,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 39.940118,
@@ -3472,7 +3724,8 @@
      "n": 2,
      "rumbo": 226,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3483,7 +3736,8 @@
    "via_visible": "IC 8",
    "punto": "Pombal",
    "nombre_visible": "IC 8 - Portagem Pombal",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.942777,
@@ -3499,7 +3753,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.942811,
@@ -3507,7 +3762,8 @@
      "n": 1,
      "rumbo": 215,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3517,7 +3773,8 @@
    "pais": "PT",
    "punto": "Guia",
    "nombre_visible": "Portagem Guia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.989375,
@@ -3534,7 +3791,8 @@
      "n": 2,
      "rumbo": 115,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.989429,
@@ -3552,7 +3810,8 @@
    "via_visible": "IC8",
    "punto": "Carriço",
    "nombre_visible": "IC8 - Portagem Carriço",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.039137,
@@ -3575,7 +3834,8 @@
      "n": 2,
      "rumbo": 227,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3586,13 +3846,15 @@
    "via_visible": "Autoestrada do Norte",
    "punto": "Tapéus",
    "nombre_visible": "Autoestrada do Norte - Portagem Tapéus",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.047457,
    "lon": -8.814535,
-   "nombre": "Peaje cerca de Marinha das Ondas",
+   "nombre": "Peaje Rua dos Alentejeiros",
    "tipo": "cabina",
+   "via": "Rua dos Alentejeiros",
    "localidad": "Marinha das Ondas",
    "fuente": "armado",
    "cabinas": [
@@ -3602,7 +3864,8 @@
      "n": 2,
      "rumbo": 2,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.047458,
@@ -3617,9 +3880,11 @@
     "distancia_m": 6.2
    },
    "pais": "PT",
+   "via_visible": "Rua dos Alentejeiros",
    "punto": "Marinha das Ondas",
-   "nombre_visible": "Portagem Marinha das Ondas",
-   "confianza": "media"
+   "nombre_visible": "Rua dos Alentejeiros - Portagem Marinha das Ondas",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.131156,
@@ -3653,7 +3918,8 @@
    "via_visible": "A 13-1",
    "punto": "Condeixa (A1)",
    "nombre_visible": "A 13-1 - Portagem Condeixa (A1)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.156449,
@@ -3685,7 +3951,8 @@
    "pais": "PT",
    "punto": "Vila Verde",
    "nombre_visible": "Portagem Vila Verde",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.191428,
@@ -3703,7 +3970,8 @@
      "n": 1,
      "rumbo": 56,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.191476,
@@ -3711,7 +3979,8 @@
      "n": 1,
      "rumbo": 243,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3722,7 +3991,8 @@
    "via_visible": "Autoestrada do Baixo Mondego",
    "punto": "Montemor-o-Velho",
    "nombre_visible": "Autoestrada do Baixo Mondego - Portagem Montemor-o-Velho",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.200548,
@@ -3738,7 +4008,8 @@
      "n": 2,
      "rumbo": 147,
      "tipo": "SALIDA",
-     "ancho": 15.0
+     "ancho": 15.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.200575,
@@ -3746,7 +4017,8 @@
      "n": 2,
      "rumbo": 328,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3756,13 +4028,15 @@
    "pais": "PT",
    "punto": "Carapinheira",
    "nombre_visible": "Portagem Carapinheira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.200307,
    "lon": -8.489654,
-   "nombre": "Peaje cerca de Ribeira de Frades",
+   "nombre": "Peaje EN 341",
    "tipo": "cabina",
+   "ref": "EN 341",
    "localidad": "Ribeira de Frades",
    "fuente": "armado",
    "cabinas": [
@@ -3786,7 +4060,8 @@
      "n": 2,
      "rumbo": 354,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3798,16 +4073,18 @@
     ]
    },
    "pais": "PT",
-   "via_visible": "Autoestrada do Norte",
+   "via_visible": "EN341",
    "punto": "Ribeira de Frades",
-   "nombre_visible": "Autoestrada do Norte - Portagem Ribeira de Frades",
-   "confianza": "media"
+   "nombre_visible": "EN341 - Portagem Ribeira de Frades",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.220809,
    "lon": -8.805024,
-   "nombre": "Peaje cerca de Moinhos da Gândara",
+   "nombre": "Peaje EN 109",
    "tipo": "cabina",
+   "ref": "EN 109",
    "localidad": "Moinhos da Gândara",
    "fuente": "armado",
    "cabinas": [
@@ -3824,7 +4101,8 @@
      "n": 1,
      "rumbo": 244,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3832,15 +4110,18 @@
     "distancia_m": 3.3
    },
    "pais": "PT",
+   "via_visible": "EN109",
    "punto": "Moinhos da Gândara",
-   "nombre_visible": "Portagem Moinhos da Gândara",
-   "confianza": "media"
+   "nombre_visible": "EN109 - Portagem Moinhos da Gândara",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.261024,
    "lon": -8.633207,
-   "nombre": "Peaje cerca de Arazede",
+   "nombre": "Peaje EN 335",
    "tipo": "cabina",
+   "ref": "EN 335",
    "localidad": "Arazede",
    "fuente": "armado",
    "cabinas": [
@@ -3850,7 +4131,8 @@
      "n": 2,
      "rumbo": 76,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.26108,
@@ -3858,7 +4140,8 @@
      "n": 2,
      "rumbo": 256,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3866,9 +4149,11 @@
     "distancia_m": 6.5
    },
    "pais": "PT",
+   "via_visible": "EN335",
    "punto": "Arazede",
-   "nombre_visible": "Portagem Arazede",
-   "confianza": "media"
+   "nombre_visible": "EN335 - Portagem Arazede",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.270987,
@@ -3885,7 +4170,8 @@
      "n": 4,
      "rumbo": 105,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.271148,
@@ -3893,7 +4179,8 @@
      "n": 2,
      "rumbo": 287,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3904,13 +4191,15 @@
    "via_visible": "Autoestrada do Baixo Mondego",
    "punto": "Coimbra Norte",
    "nombre_visible": "Autoestrada do Baixo Mondego - Portagem Coimbra Norte",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.282596,
    "lon": -8.525509,
-   "nombre": "Peaje cerca de Ançã",
+   "nombre": "Peaje EN 234-1",
    "tipo": "cabina",
+   "ref": "EN 234-1",
    "localidad": "Ançã",
    "fuente": "armado",
    "cabinas": [
@@ -3920,7 +4209,8 @@
      "n": 1,
      "rumbo": 183,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.282599,
@@ -3928,7 +4218,8 @@
      "n": 1,
      "rumbo": 359,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3936,9 +4227,11 @@
     "distancia_m": 5.6
    },
    "pais": "PT",
+   "via_visible": "EN 234-1",
    "punto": "Ançã",
-   "nombre_visible": "Portagem Ançã",
-   "confianza": "media"
+   "nombre_visible": "EN 234-1 - Portagem Ançã",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.329304,
@@ -3957,7 +4250,8 @@
      "n": 2,
      "rumbo": 173,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.329319,
@@ -3965,7 +4259,8 @@
      "n": 2,
      "rumbo": 349,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3976,7 +4271,8 @@
    "via_visible": "Autoestrada do Litoral Centro",
    "punto": "Sanguinheira",
    "nombre_visible": "Autoestrada do Litoral Centro - Portagem Sanguinheira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.373821,
@@ -3992,7 +4288,8 @@
      "n": 2,
      "rumbo": 93,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.37388,
@@ -4000,7 +4297,8 @@
      "n": 2,
      "rumbo": 275,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4010,7 +4308,8 @@
    "pais": "PT",
    "punto": "Antes",
    "nombre_visible": "Portagem Antes",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.377686,
@@ -4029,7 +4328,8 @@
      "rumbo": 178,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4040,7 +4340,8 @@
    "via_visible": "EN234",
    "punto": "Luso",
    "nombre_visible": "EN234 - Portagem Luso",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.380412,
@@ -4059,7 +4360,8 @@
      "rumbo": 18,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.380412,
@@ -4068,7 +4370,8 @@
      "rumbo": 217,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4083,7 +4386,8 @@
    "via_visible": "EM 234-3",
    "punto": "Luso",
    "nombre_visible": "EM 234-3 - Portagem Luso",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.413948,
@@ -4100,7 +4404,8 @@
      "n": 1,
      "rumbo": 28,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.413985,
@@ -4108,7 +4413,8 @@
      "n": 1,
      "rumbo": 210,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4119,7 +4425,8 @@
    "via_visible": "EN234",
    "punto": "Corticeiro de Cima",
    "nombre_visible": "EN234 - Portagem Corticeiro de Cima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.442026,
@@ -4137,7 +4444,8 @@
      "n": 2,
      "rumbo": 191,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.442176,
@@ -4145,7 +4453,8 @@
      "n": 2,
      "rumbo": 11,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4160,7 +4469,8 @@
    "via_visible": "Autoestrada do Litoral Centro",
    "punto": "Carapelhos",
    "nombre_visible": "Autoestrada do Litoral Centro - Portagem Carapelhos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.461228,
@@ -4179,7 +4489,8 @@
      "n": 1,
      "rumbo": 39,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.461228,
@@ -4187,7 +4498,8 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4202,7 +4514,8 @@
    "via_visible": "Autoestrada do Litoral Centro",
    "punto": "Calvão",
    "nombre_visible": "Autoestrada do Litoral Centro - Pórtico Calvão",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.562057,
@@ -4220,7 +4533,8 @@
      "n": 1,
      "rumbo": 13,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.562364,
@@ -4228,7 +4542,8 @@
      "n": 1,
      "rumbo": 193,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4243,7 +4558,8 @@
    "via_visible": "Autoestrada do Litoral Centro",
    "punto": "Nariz",
    "nombre_visible": "Autoestrada do Litoral Centro - Pórtico Nariz",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.570451,
@@ -4259,7 +4575,8 @@
      "n": 2,
      "rumbo": 86,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.570507,
@@ -4267,7 +4584,8 @@
      "n": 2,
      "rumbo": 266,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -4277,7 +4595,8 @@
    "pais": "PT",
    "punto": "Nossa Senhora de Fátima",
    "nombre_visible": "Portagem Nossa Senhora de Fátima",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.604667,
@@ -4292,7 +4611,8 @@
      "n": 1,
      "rumbo": 269,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4303,7 +4623,8 @@
    "via_visible": "Autoestrada das Beiras Litoral e Alta",
    "punto": "Serviço Easytoll - Electronic Toll",
    "nombre_visible": "Autoestrada das Beiras Litoral e Alta - Portagem Serviço Easytoll - Electronic Toll",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.619433,
@@ -4321,7 +4642,8 @@
      "n": 1,
      "rumbo": 310,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.619433,
@@ -4329,7 +4651,8 @@
      "n": 1,
      "rumbo": 130,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4344,7 +4667,8 @@
    "via_visible": "Autoestrada do Litoral Centro",
    "punto": "Oliveirinha",
    "nombre_visible": "Autoestrada do Litoral Centro - Pórtico Oliveirinha",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.645921,
@@ -4363,7 +4687,8 @@
      "n": 1,
      "rumbo": 313,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.646025,
@@ -4371,7 +4696,8 @@
      "n": 1,
      "rumbo": 134,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4386,7 +4712,8 @@
    "via_visible": "Autoestrada das Beiras Litoral e Alta",
    "punto": "Esgueira",
    "nombre_visible": "Autoestrada das Beiras Litoral e Alta - Pórtico Esgueira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.684661,
@@ -4405,7 +4732,8 @@
      "n": 1,
      "rumbo": 308,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.684661,
@@ -4413,7 +4741,8 @@
      "n": 1,
      "rumbo": 128,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4429,7 +4758,8 @@
    "punto": "Angeja",
    "nombre_visible": "Autoestrada das Beiras Litoral e Alta - Pórtico Angeja",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.684596,
@@ -4448,7 +4778,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.68491,
@@ -4456,7 +4787,8 @@
      "n": 1,
      "rumbo": 214,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4472,7 +4804,8 @@
    "punto": "Angeja",
    "nombre_visible": "Autoestrada das Beiras Litoral e Alta - Pórtico Angeja",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.686713,
@@ -4490,7 +4823,8 @@
      "n": 1,
      "rumbo": 103,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.686713,
@@ -4498,7 +4832,8 @@
      "n": 1,
      "rumbo": 283,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4513,14 +4848,16 @@
    "via_visible": "Autoestrada das Beiras Litoral e Alta",
    "punto": "Albergaria-a-Velha",
    "nombre_visible": "Autoestrada das Beiras Litoral e Alta - Pórtico Albergaria-a-Velha",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.689118,
    "lon": -8.524743,
-   "nombre": "Peaje Via Verde",
+   "nombre": "Peaje Via Verde km 1",
    "tipo": "cabina",
    "via": "Via Verde",
+   "km": "1",
    "localidad": "Fermelã",
    "fuente": "armado",
    "cabinas": [
@@ -4547,7 +4884,8 @@
    "via_visible": "Via Verde",
    "punto": "Fermelã",
    "nombre_visible": "Via Verde - Portagem Fermelã",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.728538,
@@ -4576,7 +4914,8 @@
    "via_visible": "EN328",
    "punto": "Sever do Vouga",
    "nombre_visible": "EN328 - Portagem Sever do Vouga",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.753629,
@@ -4593,7 +4932,8 @@
      "n": 1,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.754219,
@@ -4601,7 +4941,8 @@
      "n": 1,
      "rumbo": 176,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4616,7 +4957,8 @@
    "via_visible": "Autoestrada da Costa de Prata",
    "punto": "de Portagem de Estarreja",
    "nombre_visible": "Autoestrada da Costa de Prata - Pórtico de Portagem de Estarreja",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.782597,
@@ -4651,7 +4993,8 @@
    "via_visible": "A 1 - Estarreja",
    "punto": "Beduído",
    "nombre_visible": "A 1 - Estarreja - Portagem Beduído",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.838499,
@@ -4668,7 +5011,8 @@
      "n": 1,
      "rumbo": 342,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.838499,
@@ -4676,7 +5020,8 @@
      "n": 1,
      "rumbo": 162,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4691,7 +5036,8 @@
    "via_visible": "Autoestrada da Costa de Prata",
    "punto": "de Portagem de Ovar",
    "nombre_visible": "Autoestrada da Costa de Prata - Pórtico de Portagem de Ovar",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.85606,
@@ -4709,7 +5055,8 @@
      "n": 2,
      "rumbo": 16,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.856061,
@@ -4733,7 +5080,8 @@
    "punto": "Pindelo",
    "nombre_visible": "A32 - Portagem Pindelo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.876864,
@@ -4768,7 +5116,8 @@
    "punto": "Pindelo",
    "nombre_visible": "A32 - Portagem Pindelo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.90847,
@@ -4785,7 +5134,8 @@
      "n": 1,
      "rumbo": 341,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.90847,
@@ -4793,7 +5143,8 @@
      "n": 1,
      "rumbo": 161,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4808,7 +5159,8 @@
    "via_visible": "Autoestrada da Costa de Prata",
    "punto": "de Portagem de Arada",
    "nombre_visible": "Autoestrada da Costa de Prata - Pórtico de Portagem de Arada",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 40.92748,
@@ -4848,7 +5200,8 @@
    "via_visible": "EN223",
    "punto": "Espargo",
    "nombre_visible": "EN223 - Portagem Espargo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.940791,
@@ -4866,7 +5219,8 @@
      "n": 3,
      "rumbo": 166,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.940785,
@@ -4879,7 +5233,8 @@
      "n": 2,
      "rumbo": 346,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4890,7 +5245,8 @@
    "via_visible": "A32",
    "punto": "Pigeiros",
    "nombre_visible": "A32 - Portagem Pigeiros",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.96065,
@@ -4918,7 +5274,8 @@
    "via_visible": "Passadiços do Paiva",
    "punto": "Alvarenga",
    "nombre_visible": "Passadiços do Paiva - Portagem Alvarenga",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.989392,
@@ -4936,7 +5293,8 @@
      "n": 2,
      "rumbo": 96,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.989442,
@@ -4954,7 +5312,8 @@
    "via_visible": "A32",
    "punto": "Gião",
    "nombre_visible": "A32 - Portagem Gião",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.99279,
@@ -4983,7 +5342,8 @@
    "via_visible": "EM 505",
    "punto": "Espiunca",
    "nombre_visible": "EM 505 - Portagem Espiunca",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.007601,
@@ -5023,7 +5383,8 @@
    "via_visible": "A1",
    "punto": "Nogueira da Regedoura",
    "nombre_visible": "A1 - Portagem Nogueira da Regedoura",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.014532,
@@ -5040,7 +5401,8 @@
      "n": 2,
      "rumbo": 16,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.014542,
@@ -5048,7 +5410,8 @@
      "n": 3,
      "rumbo": 196,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5059,7 +5422,8 @@
    "via_visible": "A41",
    "punto": "Praça de Portagem de Argoncilhe",
    "nombre_visible": "A41 - Portagem Praça de Portagem de Argoncilhe",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.014709,
@@ -5077,7 +5441,8 @@
      "n": 3,
      "rumbo": 109,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.014775,
@@ -5085,7 +5450,8 @@
      "n": 2,
      "rumbo": 288,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5096,7 +5462,8 @@
    "via_visible": "A32",
    "punto": "Vila Maior",
    "nombre_visible": "A32 - Portagem Vila Maior",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.017151,
@@ -5136,7 +5503,8 @@
    "via_visible": "Autoestrada do Norte",
    "punto": "Nogueira da Regedoura",
    "nombre_visible": "Autoestrada do Norte - Portagem Nogueira da Regedoura",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.029942,
@@ -5154,7 +5522,8 @@
      "n": 2,
      "rumbo": 144,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.029971,
@@ -5172,7 +5541,8 @@
    "via_visible": "Via Verde",
    "punto": "Sandim",
    "nombre_visible": "Via Verde - Portagem Sandim",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.047759,
@@ -5191,7 +5561,8 @@
      "n": 2,
      "rumbo": 105,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.047806,
@@ -5199,7 +5570,8 @@
      "n": 3,
      "rumbo": 284,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5210,7 +5582,8 @@
    "via_visible": "Autoestrada de Entre Douro-e-Vouga",
    "punto": "Sandim",
    "nombre_visible": "Autoestrada de Entre Douro-e-Vouga - Portagem Sandim",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.057651,
@@ -5245,7 +5618,8 @@
    "via_visible": "A32",
    "punto": "Olival",
    "nombre_visible": "A32 - Portagem Olival",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.070976,
@@ -5263,7 +5637,8 @@
      "n": 2,
      "rumbo": 181,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.070979,
@@ -5271,7 +5646,8 @@
      "n": 2,
      "rumbo": 2,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5282,7 +5658,8 @@
    "via_visible": "A41",
    "punto": "Lever",
    "nombre_visible": "A41 - Portagem Lever",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.079362,
@@ -5299,7 +5676,8 @@
      "n": 1,
      "rumbo": 67,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.079362,
@@ -5307,7 +5685,8 @@
      "n": 1,
      "rumbo": 247,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5322,7 +5701,8 @@
    "via_visible": "Autoestrada da Costa de Prata",
    "punto": "de Portagem de Gulpilhares",
    "nombre_visible": "Autoestrada da Costa de Prata - Pórtico de Portagem de Gulpilhares",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.098275,
@@ -5340,7 +5720,8 @@
      "n": 2,
      "rumbo": 149,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.0983,
@@ -5348,7 +5729,8 @@
      "n": 3,
      "rumbo": 329,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5359,7 +5741,8 @@
    "via_visible": "A43",
    "punto": "Covelo",
    "nombre_visible": "A43 - Portagem Covelo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.13601,
@@ -5375,7 +5758,8 @@
      "n": 2,
      "rumbo": 151,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.136032,
@@ -5383,7 +5767,8 @@
      "n": 2,
      "rumbo": 333,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5394,7 +5779,8 @@
    "via_visible": "A41",
    "punto": "Portagem de Aguiar de Sousa",
    "nombre_visible": "A41 - Portagem de Aguiar de Sousa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.165284,
@@ -5410,7 +5796,8 @@
      "n": 3,
      "rumbo": 66,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.165346,
@@ -5418,7 +5805,8 @@
      "n": 2,
      "rumbo": 246,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5429,7 +5817,8 @@
    "via_visible": "A41",
    "punto": "Portagem do Nó de Campo / Recarei / Gandra",
    "nombre_visible": "A41 - Portagem do Nó de Campo / Recarei / Gandra",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.171662,
@@ -5451,7 +5840,8 @@
      "n": 2,
      "rumbo": 206,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5462,7 +5852,8 @@
    "via_visible": "Avenida Dom Manuel I",
    "punto": "Nó de acesso Parada/Baltar",
    "nombre_visible": "Avenida Dom Manuel I - Portagem Nó de acesso Parada/Baltar",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.183699,
@@ -5477,7 +5868,8 @@
      "n": 2,
      "rumbo": 175,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.183702,
@@ -5485,7 +5877,8 @@
      "n": 2,
      "rumbo": 356,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5496,7 +5889,8 @@
    "via_visible": "A41",
    "punto": "Portagem do Nó de Campo",
    "nombre_visible": "A41 - Portagem do Nó de Campo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.194799,
@@ -5521,7 +5915,8 @@
      "n": 1,
      "rumbo": 171,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5536,15 +5931,17 @@
    "via_visible": "Rua Doutor Mário Cal Brandão",
    "punto": "Valongo",
    "nombre_visible": "Rua Doutor Mário Cal Brandão - Portagem Valongo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.200939,
    "lon": -8.550631,
-   "nombre": "Peaje Autoestrada de Trás-os-Montes e Alto Douro (A 4) (2)",
+   "nombre": "Peaje Autoestrada de Trás-os-Montes e Alto Douro (A 4) km 13",
    "tipo": "cabina",
    "via": "Autoestrada de Trás-os-Montes e Alto Douro",
    "ref": "A 4",
+   "km": "13",
    "localidad": "Ermesinde",
    "fuente": "armado",
    "cabinas": [
@@ -5561,14 +5958,16 @@
      "n": 2,
      "rumbo": 266,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 41.20146,
      "lon": -8.550403,
      "n": 2,
      "rumbo": 269,
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -5583,7 +5982,8 @@
    "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
    "punto": "Ermesinde",
    "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Portagem Ermesinde",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.201617,
@@ -5600,7 +6000,8 @@
      "n": 2,
      "rumbo": 177,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.201618,
@@ -5608,7 +6009,8 @@
      "n": 3,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5619,13 +6021,16 @@
    "via_visible": "A41",
    "punto": "Portagem de Gandra",
    "nombre_visible": "A41 - Portagem de Gandra",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.201653,
    "lon": -8.337749,
-   "nombre": "Peaje cerca de Paredes",
+   "nombre": "Peaje Autoestrada de Trás-os-Montes e Alto Douro (A 4) (3)",
    "tipo": "cabina",
+   "via": "Autoestrada de Trás-os-Montes e Alto Douro",
+   "ref": "A 4;IP 4",
    "localidad": "Paredes",
    "fuente": "armado",
    "cabinas": [
@@ -5635,7 +6040,8 @@
      "n": 2,
      "rumbo": 17,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.201666,
@@ -5643,7 +6049,8 @@
      "n": 2,
      "rumbo": 197,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5651,17 +6058,20 @@
     "distancia_m": 5.1
    },
    "pais": "PT",
+   "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
    "punto": "Paredes",
-   "nombre_visible": "Portagem Paredes",
-   "confianza": "media"
+   "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Portagem Paredes",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.202381,
    "lon": -8.617506,
-   "nombre": "Pórtico Autoestrada de Trás-os-Montes e Alto Douro (A 4)",
+   "nombre": "Pórtico Autoestrada de Trás-os-Montes e Alto Douro (A 4) km 6",
    "tipo": "portico",
    "via": "Autoestrada de Trás-os-Montes e Alto Douro",
    "ref": "A 4",
+   "km": "6",
    "localidad": "São Mamede de Infesta",
    "fuente": "armado",
    "cabinas": [
@@ -5671,7 +6081,8 @@
      "n": 1,
      "rumbo": 290,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.202381,
@@ -5679,7 +6090,8 @@
      "n": 1,
      "rumbo": 119,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5694,13 +6106,16 @@
    "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
    "punto": "São Mamede de Infesta",
    "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Pórtico São Mamede de Infesta",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.202307,
    "lon": -8.314376,
-   "nombre": "Peaje cerca de Guilhufe",
+   "nombre": "Peaje Autoestrada de Trás-os-Montes e Alto Douro (A 4) (2)",
    "tipo": "cabina",
+   "via": "Autoestrada de Trás-os-Montes e Alto Douro",
+   "ref": "A 4;IP 4",
    "localidad": "Guilhufe",
    "fuente": "armado",
    "cabinas": [
@@ -5710,7 +6125,8 @@
      "n": 2,
      "rumbo": 85,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.202346,
@@ -5728,15 +6144,17 @@
    "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
    "punto": "Guilhufe",
    "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Portagem Guilhufe",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.207113,
    "lon": -8.62871,
-   "nombre": "Pórtico Autoestrada de Trás-os-Montes e Alto Douro (A 4) (2)",
+   "nombre": "Pórtico Autoestrada de Trás-os-Montes e Alto Douro (A 4) km 6 (2)",
    "tipo": "portico",
    "via": "Autoestrada de Trás-os-Montes e Alto Douro",
    "ref": "A 4",
+   "km": "6",
    "localidad": "Leça do Balio",
    "fuente": "armado",
    "cabinas": [
@@ -5746,7 +6164,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.207113,
@@ -5754,7 +6173,8 @@
      "n": 1,
      "rumbo": 284,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5769,13 +6189,15 @@
    "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
    "punto": "Leça do Balio",
    "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Pórtico Leça do Balio",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.214021,
    "lon": -8.287598,
-   "nombre": "Peaje cerca de Penafiel",
+   "nombre": "Peaje EN 106",
    "tipo": "cabina",
+   "ref": "EN 106",
    "localidad": "Penafiel",
    "fuente": "armado",
    "cabinas": [
@@ -5785,7 +6207,8 @@
      "n": 2,
      "rumbo": 33,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.214029,
@@ -5798,7 +6221,8 @@
      "n": 1,
      "rumbo": 213,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5806,10 +6230,11 @@
     "distancia_m": 1.2
    },
    "pais": "PT",
-   "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
+   "via_visible": "EN106",
    "punto": "Penafiel",
-   "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Portagem Penafiel",
-   "confianza": "media"
+   "nombre_visible": "EN106 - Portagem Penafiel",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.224604,
@@ -5827,7 +6252,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.224705,
@@ -5835,7 +6261,8 @@
      "n": 1,
      "rumbo": 281,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5846,7 +6273,8 @@
    "via_visible": "Autoestrada de Trás-os-Montes e Alto Douro",
    "punto": "Toutosa",
    "nombre_visible": "Autoestrada de Trás-os-Montes e Alto Douro - Portagem Toutosa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.231788,
@@ -5863,7 +6291,8 @@
      "n": 1,
      "rumbo": 95,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.231892,
@@ -5871,7 +6300,8 @@
      "n": 1,
      "rumbo": 276,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5886,7 +6316,8 @@
    "via_visible": "A41",
    "punto": "de Portagem da Freixieiro",
    "nombre_visible": "A41 - Pórtico de Portagem da Freixieiro",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.232132,
@@ -5903,7 +6334,8 @@
      "n": 1,
      "rumbo": 286,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.232132,
@@ -5911,7 +6343,8 @@
      "n": 1,
      "rumbo": 107,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5926,7 +6359,8 @@
    "via_visible": "A41",
    "punto": "de Portagem de Sobrado",
    "nombre_visible": "A41 - Pórtico de Portagem de Sobrado",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.236218,
@@ -5943,7 +6377,8 @@
      "n": 1,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.236218,
@@ -5951,7 +6386,8 @@
      "n": 1,
      "rumbo": 181,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5966,13 +6402,17 @@
    "via_visible": "A41",
    "punto": "de Portagem de Alfena Este",
    "nombre_visible": "A41 - Pórtico de Portagem de Alfena Este",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.237095,
    "lon": -8.203004,
-   "nombre": "Peaje cerca de Recezinhos (São Mamede)",
+   "nombre": "Peaje Variante à EN 211 km 1",
    "tipo": "cabina",
+   "via": "Variante à EN 211",
+   "ref": "EN 211",
+   "km": "1",
    "localidad": "Recezinhos (São Mamede)",
    "fuente": "armado",
    "cabinas": [
@@ -5982,7 +6422,8 @@
      "n": 2,
      "rumbo": 107,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.237153,
@@ -5990,7 +6431,8 @@
      "n": 2,
      "rumbo": 287,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5998,9 +6440,11 @@
     "distancia_m": 6.7
    },
    "pais": "PT",
+   "via_visible": "EN211",
    "punto": "Recezinhos (São Mamede)",
-   "nombre_visible": "Portagem Recezinhos (São Mamede)",
-   "confianza": "media"
+   "nombre_visible": "EN211 - Portagem Recezinhos (São Mamede)",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.238141,
@@ -6017,7 +6461,8 @@
      "n": 1,
      "rumbo": 45,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.238495,
@@ -6025,7 +6470,8 @@
      "n": 1,
      "rumbo": 225,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6040,7 +6486,8 @@
    "via_visible": "A41",
    "punto": "de Portagem de Gandra",
    "nombre_visible": "A41 - Pórtico de Portagem de Gandra",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.239233,
@@ -6057,7 +6504,8 @@
      "n": 1,
      "rumbo": 103,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.239233,
@@ -6065,7 +6513,8 @@
      "n": 1,
      "rumbo": 283,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6080,7 +6529,8 @@
    "via_visible": "A41",
    "punto": "de Portagem de Alfena Oeste",
    "nombre_visible": "A41 - Pórtico de Portagem de Alfena Oeste",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.239373,
@@ -6097,7 +6547,8 @@
      "n": 1,
      "rumbo": 89,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.23957,
@@ -6105,7 +6556,8 @@
      "n": 1,
      "rumbo": 265,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6120,7 +6572,8 @@
    "via_visible": "A41",
    "punto": "de Portagem da Maia",
    "nombre_visible": "A41 - Pórtico de Portagem da Maia",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.239666,
@@ -6137,7 +6590,8 @@
      "n": 1,
      "rumbo": 111,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6149,7 +6603,8 @@
    "punto": "de Portagem de Vermoim",
    "nombre_visible": "A41 - Pórtico de Portagem de Vermoim",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.239804,
@@ -6166,7 +6621,8 @@
      "n": 1,
      "rumbo": 263,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6178,7 +6634,8 @@
    "punto": "de Portagem de Vermoim",
    "nombre_visible": "A41 - Pórtico de Portagem de Vermoim",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.244129,
@@ -6196,7 +6653,8 @@
      "n": 1,
      "rumbo": 0,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.244489,
@@ -6204,7 +6662,8 @@
      "n": 1,
      "rumbo": 180,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6219,7 +6678,8 @@
    "via_visible": "Autoestrada do Douro Litoral",
    "punto": "Lordelo",
    "nombre_visible": "Autoestrada do Douro Litoral - Pórtico Lordelo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.244982,
@@ -6257,15 +6717,17 @@
    "via_visible": "Autoestrada de Entre-Douro-e-Minho (Via Verde)",
    "punto": "Maia",
    "nombre_visible": "Autoestrada de Entre-Douro-e-Minho (Via Verde) - Portagem Maia",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.256967,
    "lon": -8.214126,
-   "nombre": "Peaje Avenida das Árvores (EN 15)",
+   "nombre": "Peaje Avenida das Árvores (EN 15) km 42",
    "tipo": "cabina",
    "via": "Avenida das Árvores",
    "ref": "EN 15",
+   "km": "42",
    "localidad": "Oliveira",
    "fuente": "armado",
    "cabinas": [
@@ -6275,7 +6737,8 @@
      "n": 2,
      "rumbo": 46,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.257002,
@@ -6283,7 +6746,8 @@
      "n": 2,
      "rumbo": 225,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6294,7 +6758,8 @@
    "via_visible": "EN15",
    "punto": "Oliveira",
    "nombre_visible": "EN15 - Portagem Oliveira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.259586,
@@ -6312,7 +6777,8 @@
      "n": 1,
      "rumbo": 100,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.259687,
@@ -6320,7 +6786,8 @@
      "n": 1,
      "rumbo": 280,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6335,7 +6802,8 @@
    "via_visible": "Autoestrada do Douro Litoral",
    "punto": "Ferreira",
    "nombre_visible": "Autoestrada do Douro Litoral - Pórtico Ferreira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.266283,
@@ -6353,7 +6821,8 @@
      "n": 1,
      "rumbo": 355,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.266371,
@@ -6361,7 +6830,8 @@
      "n": 1,
      "rumbo": 175,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6372,7 +6842,8 @@
    "via_visible": "Autoestrada do Litoral Norte",
    "punto": "Aveleda",
    "nombre_visible": "Autoestrada do Litoral Norte - Pórtico Aveleda",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.288721,
@@ -6390,7 +6861,8 @@
      "n": 1,
      "rumbo": 30,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.289028,
@@ -6398,7 +6870,8 @@
      "n": 1,
      "rumbo": 211,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6413,7 +6886,8 @@
    "via_visible": "Autoestrada do Douro Litoral",
    "punto": "Covas",
    "nombre_visible": "Autoestrada do Douro Litoral - Pórtico Covas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.292418,
@@ -6431,7 +6905,8 @@
      "n": 1,
      "rumbo": 83,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.292517,
@@ -6439,7 +6914,8 @@
      "n": 1,
      "rumbo": 263,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6450,7 +6926,8 @@
    "via_visible": "Autoestrada do Douro Litoral",
    "punto": "Alvarenga",
    "nombre_visible": "Autoestrada do Douro Litoral - Portagem Alvarenga",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.334771,
@@ -6475,7 +6952,8 @@
      "n": 1,
      "rumbo": 192,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6486,13 +6964,17 @@
    "via_visible": "Autoestrada do Douro Litoral",
    "punto": "Rande",
    "nombre_visible": "Autoestrada do Douro Litoral - Portagem Rande",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.337648,
    "lon": -8.506549,
-   "nombre": "Peaje cerca de Santo Tirso",
+   "nombre": "Peaje Autoestrada de Entre-Douro-e-Minho (A 3) km 22",
    "tipo": "cabina",
+   "via": "Autoestrada de Entre-Douro-e-Minho",
+   "ref": "A 3;IP 1",
+   "km": "22",
    "localidad": "Santo Tirso",
    "fuente": "armado",
    "cabinas": [
@@ -6502,7 +6984,8 @@
      "n": 2,
      "rumbo": 8,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.337656,
@@ -6510,7 +6993,8 @@
      "n": 2,
      "rumbo": 189,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6521,7 +7005,8 @@
    "via_visible": "Autoestrada de Entre-Douro-e-Minho",
    "punto": "Santo Tirso",
    "nombre_visible": "Autoestrada de Entre-Douro-e-Minho - Portagem Santo Tirso",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.351045,
@@ -6538,7 +7023,8 @@
      "n": 1,
      "rumbo": 45,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.351079,
@@ -6546,7 +7032,8 @@
      "n": 1,
      "rumbo": 225,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6557,7 +7044,8 @@
    "via_visible": "A11",
    "punto": "Revinhade",
    "nombre_visible": "A11 - Portagem Revinhade",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.388085,
@@ -6593,14 +7081,16 @@
    "pais": "PT",
    "punto": "Esmeriz",
    "nombre_visible": "Portagem Esmeriz",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.389702,
    "lon": -8.698548,
-   "nombre": "Peaje A 7 (5)",
+   "nombre": "Peaje A 7 km 3",
    "tipo": "cabina",
    "ref": "A 7",
+   "km": "3",
    "localidad": "Touguinhó",
    "fuente": "armado",
    "cabinas": [
@@ -6610,7 +7100,8 @@
      "n": 1,
      "rumbo": 68,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.386682,
@@ -6618,7 +7109,8 @@
      "n": 1,
      "rumbo": 248,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.389702,
@@ -6647,7 +7139,8 @@
    "via_visible": "A7",
    "punto": "Touguinhó",
    "nombre_visible": "A7 - Portagem Touguinhó",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.400317,
@@ -6664,7 +7157,8 @@
      "n": 1,
      "rumbo": 92,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.400374,
@@ -6672,7 +7166,8 @@
      "n": 1,
      "rumbo": 271,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6683,7 +7178,8 @@
    "via_visible": "A7",
    "punto": "Seide (São Miguel)",
    "nombre_visible": "A7 - Portagem Seide (São Miguel)",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.406588,
@@ -6700,7 +7196,8 @@
      "n": 1,
      "rumbo": 151,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.406617,
@@ -6708,7 +7205,8 @@
      "n": 1,
      "rumbo": 332,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6719,13 +7217,15 @@
    "via_visible": "A7",
    "punto": "Serzedelo",
    "nombre_visible": "A7 - Portagem Serzedelo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.417667,
    "lon": -8.294966,
-   "nombre": "Peaje cerca de Pinheiro",
+   "nombre": "Peaje Rua da Breia",
    "tipo": "cabina",
+   "via": "Rua da Breia",
    "localidad": "Pinheiro",
    "fuente": "armado",
    "cabinas": [
@@ -6749,9 +7249,11 @@
     "distancia_m": 7.4
    },
    "pais": "PT",
+   "via_visible": "Rua da Breia",
    "punto": "Pinheiro",
-   "nombre_visible": "Portagem Pinheiro",
-   "confianza": "media"
+   "nombre_visible": "Rua da Breia - Portagem Pinheiro",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.430569,
@@ -6769,7 +7271,8 @@
      "n": 1,
      "rumbo": 21,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.430688,
@@ -6777,7 +7280,8 @@
      "n": 1,
      "rumbo": 201,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6788,7 +7292,8 @@
    "via_visible": "Autoestrada do Litoral Norte",
    "punto": "Navais",
    "nombre_visible": "Autoestrada do Litoral Norte - Pórtico Navais",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.441641,
@@ -6822,7 +7327,8 @@
    "via_visible": "A7",
    "punto": "Antime",
    "nombre_visible": "A7 - Portagem Antime",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.444108,
@@ -6856,7 +7362,8 @@
    "via_visible": "A11",
    "punto": "Silvares",
    "nombre_visible": "A11 - Portagem Silvares",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.447469,
@@ -6872,7 +7379,8 @@
      "n": 2,
      "rumbo": 63,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -6883,7 +7391,8 @@
    "via_visible": "Rua 25 de Abril",
    "punto": "Silvares",
    "nombre_visible": "Rua 25 de Abril - Portagem Silvares",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.456461,
@@ -6898,7 +7407,8 @@
      "n": 1,
      "rumbo": 123,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.456507,
@@ -6906,7 +7416,8 @@
      "n": 1,
      "rumbo": 302,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -6916,7 +7427,8 @@
    "pais": "PT",
    "punto": "Cruz (A3)",
    "nombre_visible": "Portagem Cruz (A3)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.476082,
@@ -6933,7 +7445,8 @@
      "n": 1,
      "rumbo": 137,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.476123,
@@ -6941,7 +7454,8 @@
      "n": 1,
      "rumbo": 317,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -6952,7 +7466,8 @@
    "via_visible": "A7",
    "punto": "Arco de Baúlhe",
    "nombre_visible": "A7 - Portagem Arco de Baúlhe",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.492205,
@@ -6970,7 +7485,8 @@
      "n": 1,
      "rumbo": 49,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.492253,
@@ -6978,7 +7494,8 @@
      "n": 1,
      "rumbo": 228,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6989,13 +7506,15 @@
    "via_visible": "Autoestrada do Baixo Minho",
    "punto": "Fonte Boa",
    "nombre_visible": "Autoestrada do Baixo Minho - Portagem Fonte Boa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.492616,
    "lon": -8.701907,
-   "nombre": "Peaje cerca de Rio Tinto",
+   "nombre": "Peaje EN 205",
    "tipo": "cabina",
+   "ref": "EN 205",
    "localidad": "Rio Tinto",
    "fuente": "armado",
    "cabinas": [
@@ -7005,7 +7524,8 @@
      "n": 1,
      "rumbo": 146,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.492641,
@@ -7013,7 +7533,8 @@
      "n": 1,
      "rumbo": 327,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7021,15 +7542,16 @@
     "distancia_m": 4.1
    },
    "pais": "PT",
-   "via_visible": "EN 205",
+   "via_visible": "EN205",
    "punto": "Rio Tinto",
-   "nombre_visible": "EN 205 - Portagem Rio Tinto",
-   "confianza": "media"
+   "nombre_visible": "EN205 - Portagem Rio Tinto",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.497,
    "lon": -7.79906,
-   "nombre": "Peaje A 7 (6)",
+   "nombre": "Peaje A 7 (5)",
    "tipo": "cabina",
    "ref": "A 7",
    "localidad": "Ribeira de Pena",
@@ -7041,7 +7563,8 @@
      "n": 1,
      "rumbo": 83,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.497,
@@ -7049,7 +7572,8 @@
      "n": 1,
      "rumbo": 259,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.500261,
@@ -7057,7 +7581,8 @@
      "n": 1,
      "rumbo": 175,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.500271,
@@ -7065,7 +7590,8 @@
      "n": 1,
      "rumbo": 357,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -7080,7 +7606,8 @@
    "via_visible": "A7",
    "punto": "Ribeira de Pena",
    "nombre_visible": "A7 - Portagem Ribeira de Pena",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.503197,
@@ -7105,7 +7632,8 @@
      "n": 4,
      "rumbo": 308,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7116,7 +7644,8 @@
    "via_visible": "Autoestrada do Baixo Minho",
    "punto": "Figueiredo",
    "nombre_visible": "Autoestrada do Baixo Minho - Portagem Figueiredo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.507894,
@@ -7147,13 +7676,15 @@
    "pais": "PT",
    "punto": "Braga Sul (A3)",
    "nombre_visible": "Portagem Braga Sul (A3)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.515808,
    "lon": -8.612704,
-   "nombre": "Peaje cerca de Alvelos",
+   "nombre": "Peaje EN 103",
    "tipo": "cabina",
+   "ref": "EN 103",
    "localidad": "Alvelos",
    "fuente": "armado",
    "cabinas": [
@@ -7177,10 +7708,11 @@
     "distancia_m": 14.0
    },
    "pais": "PT",
-   "via_visible": "Autoestrada do Baixo Minho",
+   "via_visible": "EN103",
    "punto": "Alvelos",
-   "nombre_visible": "Autoestrada do Baixo Minho - Portagem Alvelos",
-   "confianza": "media"
+   "nombre_visible": "EN103 - Portagem Alvelos",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.531563,
@@ -7197,7 +7729,8 @@
      "n": 2,
      "rumbo": 74,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.531641,
@@ -7205,7 +7738,8 @@
      "n": 3,
      "rumbo": 254,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7216,7 +7750,8 @@
    "via_visible": "Autoestrada do Baixo Minho",
    "punto": "Ferreiros (A11)",
    "nombre_visible": "Autoestrada do Baixo Minho - Portagem Ferreiros (A11)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.537581,
@@ -7248,7 +7783,8 @@
    "via_visible": "Autoestrada do Baixo Minho",
    "punto": "Braga Oeste (A3)",
    "nombre_visible": "Autoestrada do Baixo Minho - Portagem Braga Oeste (A3)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.566052,
@@ -7274,7 +7810,8 @@
    "via_visible": "EN 205-4",
    "punto": "Dume",
    "nombre_visible": "EN 205-4 - Portagem Dume",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.579412,
@@ -7292,7 +7829,8 @@
      "n": 1,
      "rumbo": 12,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.579756,
@@ -7300,7 +7838,8 @@
      "n": 1,
      "rumbo": 193,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7315,7 +7854,8 @@
    "via_visible": "Autoestrada do Interior Norte",
    "punto": "Bragado",
    "nombre_visible": "Autoestrada do Interior Norte - Pórtico Bragado",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.690674,
@@ -7330,7 +7870,8 @@
      "n": 2,
      "rumbo": 7,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.69068,
@@ -7338,7 +7879,8 @@
      "n": 2,
      "rumbo": 187,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7349,7 +7891,8 @@
    "via_visible": "Autoestrada de Entre-Douro-e-Minho",
    "punto": "Anais - Vila Verde (A3)",
    "nombre_visible": "Autoestrada de Entre-Douro-e-Minho - Portagem Anais - Vila Verde (A3)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.767212,
@@ -7367,7 +7910,8 @@
      "rumbo": 14,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7379,7 +7923,8 @@
    "punto": "Portagem de acesso à Mata de Albergaria",
    "nombre_visible": "EM 308-1 - Portagem de acesso à Mata de Albergaria",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.769742,
@@ -7394,7 +7939,8 @@
      "n": 2,
      "rumbo": 146,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.769742,
@@ -7402,7 +7948,8 @@
      "n": 2,
      "rumbo": 326,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.771707,
@@ -7410,7 +7957,8 @@
      "n": 2,
      "rumbo": 107,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.771807,
@@ -7418,7 +7966,8 @@
      "n": 2,
      "rumbo": 287,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7433,14 +7982,15 @@
    "via_visible": "EN 203",
    "punto": "Ponte de Lima S. Norte (A3)",
    "nombre_visible": "EN 203 - Portagem Ponte de Lima S. Norte (A3)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.775874,
    "lon": -8.171641,
-   "nombre": "Peaje Estradão da Mata da Albergaria",
+   "nombre": "Peaje Estrada Florestal de Bouça da Mó",
    "tipo": "cabina",
-   "via": "Estradão da Mata da Albergaria",
+   "via": "Estrada Florestal de Bouça da Mó",
    "localidad": "Campo do Gerês",
    "fuente": "armado",
    "cabinas": [
@@ -7448,10 +7998,11 @@
      "lat": 41.775874,
      "lon": -8.171641,
      "n": 1,
-     "rumbo": 26,
+     "rumbo": 31,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7459,10 +8010,11 @@
     "distancia_m": 0.0
    },
    "pais": "PT",
-   "via_visible": "Estradão da Mata da Albergaria",
+   "via_visible": "Estrada Florestal de Bouça da Mó",
    "punto": "Campo do Gerês",
-   "nombre_visible": "Estradão da Mata da Albergaria - Portagem Campo do Gerês",
-   "confianza": "media"
+   "nombre_visible": "Estrada Florestal de Bouça da Mó - Portagem Campo do Gerês",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.779426,
@@ -7495,7 +8047,8 @@
    "via_visible": "A3",
    "punto": "Ponte de Lima Norte (A3)",
    "nombre_visible": "A3 - Portagem Ponte de Lima Norte (A3)",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.795161,
@@ -7518,7 +8071,8 @@
    "via_visible": "Autoestrada do Interior Norte",
    "punto": "Serviço Easytoll - Electronic Toll",
    "nombre_visible": "Autoestrada do Interior Norte - Pórtico Serviço Easytoll - Electronic Toll",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 41.807852,
@@ -7536,7 +8090,8 @@
      "rumbo": 2,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7548,12 +8103,13 @@
    "punto": "Portagem de acesso à Mata de Albergaria",
    "nombre_visible": "EM 308-1 - Portagem de acesso à Mata de Albergaria",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.924671,
    "lon": -8.654875,
-   "nombre": "Peaje Via Verde (2)",
+   "nombre": "Peaje Via Verde",
    "tipo": "cabina",
    "via": "Via Verde",
    "localidad": "Sapardos",
@@ -7565,7 +8121,8 @@
      "n": 3,
      "rumbo": 179,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.924673,
@@ -7573,7 +8130,8 @@
      "n": 2,
      "rumbo": 359,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7584,7 +8142,8 @@
    "via_visible": "Via Verde",
    "punto": "Sapardos",
    "nombre_visible": "Via Verde - Portagem Sapardos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 41.978758,
@@ -7602,7 +8161,8 @@
      "n": 2,
      "rumbo": 46,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.978791,
@@ -7610,7 +8170,8 @@
      "n": 2,
      "rumbo": 227,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7621,14 +8182,13 @@
    "via_visible": "Autoestrada de Entre-Douro-e-Minho",
    "punto": "São Pedro da Torre",
    "nombre_visible": "Autoestrada de Entre-Douro-e-Minho - Portagem São Pedro da Torre",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [],
- "generado": "2026-11-08T03:51Z",
+ "generado": "2026-12-07T13:33Z",
  "alertas": [
-  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
-  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
   "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
  ]
 }
