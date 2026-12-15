@@ -1516,9 +1516,9 @@
   {
    "lat": -0.19225,
    "lon": -78.460392,
-   "nombre": "Peaje Vía Interoceánica (E28C)",
+   "nombre": "Peaje Avenida Oswaldo Guayasamín (E28C)",
    "tipo": "cabina",
-   "via": "Vía Interoceánica",
+   "via": "Avenida Oswaldo Guayasamín",
    "ref": "E28C",
    "localidad": "Miravalle",
    "fuente": "armado",
@@ -1539,9 +1539,9 @@
     "distancia_m": 0.0
    },
    "pais": "EC",
-   "via_visible": "Vía Interoceánica",
+   "via_visible": "Avenida Oswaldo Guayasamín",
    "punto": "Miravalle",
-   "nombre_visible": "Vía Interoceánica - Peaje Miravalle",
+   "nombre_visible": "Avenida Oswaldo Guayasamín - Peaje Miravalle",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2131,6 +2131,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-01T01:12Z",
+ "generado": "2026-12-15T00:36Z",
  "alertas": []
 }
