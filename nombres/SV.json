@@ -5,39 +5,68 @@
  "resumen": {
   "oficial": 0,
   "osm": 0,
-  "armado": 4,
+  "armado": 5,
   "geoceldas6": {
    "modalidad": {
-    "UNKNOWN": 4
+    "UNKNOWN": 5
    },
    "funcion": {
-    "sin_funcion": 4
+    "sin_funcion": 5
    },
    "compuestas": 0
   },
-  "total": 4,
+  "total": 5,
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
    "CENTRAL": 0,
    "SALIDA": 0,
    "ENTRADA": 0,
-   "sin_tipo": 4
+   "sin_tipo": 5
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 4,
+   "ok": 5,
    "corregidas": 0,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 3,
+    "ok": 4,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 3
+    "total": 4
    }
   }
  },
  "estaciones": [
+  {
+   "lat": 13.666689,
+   "lon": -89.255514,
+   "nombre": "Peaje Calle Conchagua Oriente",
+   "tipo": "cabina",
+   "via": "Calle Conchagua Oriente",
+   "localidad": "Antiguo Cuscatlán",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 13.666689,
+     "lon": -89.255514,
+     "n": 1,
+     "rumbo": 26,
+     "doble": true,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "SV",
+   "via_visible": "Calle Conchagua Oriente",
+   "punto": "Antiguo Cuscatlán",
+   "nombre_visible": "Calle Conchagua Oriente - Peaje Antiguo Cuscatlán",
+   "confianza": "media",
+   "modalidad": "UNKNOWN"
+  },
   {
    "lat": 13.687069,
    "lon": -89.739864,
@@ -156,8 +185,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-01T01:59Z",
- "alertas": [
-  "SV: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-15T00:48Z",
+ "alertas": []
 }
