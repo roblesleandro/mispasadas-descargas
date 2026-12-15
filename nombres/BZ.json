@@ -43,9 +43,10 @@
   {
    "lat": 17.070999,
    "lon": -88.987439,
-   "nombre": "Peaje Caracol Road",
+   "nombre": "Peaje Caracol Road (A10)",
    "tipo": "cabina",
    "via": "Caracol Road",
+   "ref": "A10",
    "localidad": "San Antonio",
    "fuente": "armado",
    "cabinas": [
@@ -65,9 +66,9 @@
     "distancia_m": 0.0
    },
    "pais": "BZ",
-   "via_visible": "Caracol Road",
+   "via_visible": "A10",
    "punto": "San Antonio",
-   "nombre_visible": "Caracol Road - Toll San Antonio",
+   "nombre_visible": "A10 - Toll San Antonio",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -126,6 +127,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-01T02:39Z",
+ "generado": "2026-12-15T01:06Z",
  "alertas": []
 }
