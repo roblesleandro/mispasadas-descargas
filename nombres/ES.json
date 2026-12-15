@@ -4,27 +4,42 @@
  "moneda": "EUR",
  "resumen": {
   "oficial": 0,
-  "osm": 42,
-  "armado": 131,
-  "total": 173,
-  "confianza_baja": 8,
-  "excluidas": 3,
+  "osm": 69,
+  "armado": 155,
+  "geoceldas6": {
+   "modalidad": {
+    "TRADITIONAL_BARRIER": 189,
+    "MIXED": 5,
+    "FREE_FLOW": 30
+   },
+   "funcion": {
+    "sin_funcion": 182,
+    "TRONCAL": 131,
+    "TRONCAL_COMPUESTA": 33,
+    "ENTRADA": 54,
+    "SALIDA": 49
+   },
+   "compuestas": 10
+  },
+  "total": 224,
+  "confianza_baja": 0,
+  "excluidas": 4,
   "tipos_filas": {
-   "CENTRAL": 116,
-   "SALIDA": 46,
-   "ENTRADA": 54,
-   "sin_tipo": 138
+   "CENTRAL": 149,
+   "SALIDA": 54,
+   "ENTRADA": 58,
+   "sin_tipo": 188
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 130,
-   "corregidas": 46,
+   "ok": 163,
+   "corregidas": 65,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 170,
-    "a_mas_de_15_m": 2,
-    "sin_referencia": 60,
-    "total": 232
+    "ok": 223,
+    "a_mas_de_15_m": 0,
+    "sin_referencia": 0,
+    "total": 223
    }
   }
  },
@@ -52,7 +67,8 @@
    "pais": "ES",
    "punto": "La Mareta",
    "nombre_visible": "Peaje La Mareta",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 28.076727,
@@ -91,7 +107,8 @@
    "via_visible": "TF-481",
    "punto": "Miraverde",
    "nombre_visible": "TF-481 - Peaje Miraverde",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 28.486934,
@@ -100,7 +117,7 @@
    "tipo": "cabina",
    "via": "Calle Los Volcanes",
    "ref": "LP-209",
-   "localidad": "Mazo",
+   "localidad": "Los Canarios",
    "fuente": "armado",
    "cabinas": [
     {
@@ -109,7 +126,8 @@
      "n": 1,
      "rumbo": 225,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -118,9 +136,10 @@
    },
    "pais": "ES",
    "via_visible": "LP-209",
-   "punto": "Mazo",
-   "nombre_visible": "LP-209 - Peaje Mazo",
-   "confianza": "media"
+   "punto": "Los Canarios",
+   "nombre_visible": "LP-209 - Peaje Los Canarios",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 28.488011,
@@ -148,7 +167,8 @@
    "via_visible": "Autopista del Norte",
    "punto": "El Portezuelo Alto",
    "nombre_visible": "Autopista del Norte - Peaje El Portezuelo Alto",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 28.86948,
@@ -165,7 +185,8 @@
      "n": 1,
      "rumbo": 121,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -176,7 +197,8 @@
    "via_visible": "M-3404",
    "punto": "Yaiza",
    "nombre_visible": "M-3404 - Peaje Yaiza",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 29.010106,
@@ -192,7 +214,8 @@
      "n": 1,
      "rumbo": 115,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 29.010155,
@@ -200,7 +223,8 @@
      "n": 1,
      "rumbo": 262,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -211,7 +235,8 @@
    "via_visible": "LZ-602",
    "punto": "Control de Acceso al Parque Nacional Timanfaya",
    "nombre_visible": "LZ-602 - Peaje Control de Acceso al Parque Nacional Timanfaya",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.376547,
@@ -229,7 +254,8 @@
      "n": 1,
      "rumbo": 42,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.376041,
@@ -242,7 +268,8 @@
      "n": 5,
      "rumbo": 35,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.376547,
@@ -250,7 +277,8 @@
      "n": 5,
      "rumbo": 214,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.377014,
@@ -263,7 +291,8 @@
      "n": 1,
      "rumbo": 216,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.380075,
@@ -283,7 +312,8 @@
      "n": 4,
      "rumbo": 212,
      "tipo": "ENTRADA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -298,7 +328,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "Manilva",
    "nombre_visible": "Autopista del Mediterráneo - Peaje Manilva",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.498872,
@@ -317,7 +348,8 @@
      "n": 3,
      "rumbo": 258,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -329,7 +361,8 @@
    "punto": "San Pedro Alcántara",
    "nombre_visible": "Autopista del Mediterráneo - Peaje San Pedro Alcántara",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.498485,
@@ -354,7 +387,8 @@
      "n": 1,
      "rumbo": 92,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.49925,
@@ -362,7 +396,8 @@
      "n": 2,
      "rumbo": 90,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.499519,
@@ -370,7 +405,8 @@
      "n": 2,
      "rumbo": 270,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 36.499605,
@@ -378,7 +414,8 @@
      "n": 1,
      "rumbo": 275,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -394,11 +431,12 @@
    "punto": "San Pedro Alcántara",
    "nombre_visible": "Autopista del Mediterráneo - Peaje San Pedro Alcántara",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «Autopista del Mediterráneo - Peaje San Pedro Alcántara»."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «Autopista del Mediterráneo - Peaje San Pedro Alcántara».",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 36.505648,
-   "lon": -4.717882,
+   "lat": 36.502579,
+   "lon": -4.719557,
    "nombre": "Peaje AP7",
    "tipo": "cabina",
    "via": "Autopista del Mediterráneo",
@@ -411,12 +449,20 @@
      "n": 1
     },
     {
+     "lat": 36.502579,
+     "lon": -4.719557,
+     "n": 1,
+     "rumbo": 183,
+     "ancho": 7.0
+    },
+    {
      "lat": 36.505648,
      "lon": -4.717882,
      "n": 1,
      "rumbo": 108,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 36.505817,
@@ -424,28 +470,32 @@
      "n": 1,
      "rumbo": 288,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 130,
+    "antes_m": 181,
     "centro_plaza": [
-     36.504543,
-     -4.718384
+     36.504052,
+     -4.718677
     ]
    },
    "pais": "ES",
    "via_visible": "Autopista del Mediterráneo",
    "punto": "AP7",
    "nombre_visible": "Autopista del Mediterráneo - Peaje AP7",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.534545,
    "lon": -6.306793,
-   "nombre": "Peaje en España (5)",
+   "nombre": "Peaje Avenida Doctor Gómez Ulla",
    "tipo": "cabina",
+   "via": "Avenida Doctor Gómez Ulla",
+   "localidad": "Cádiz",
    "fuente": "armado",
    "cabinas": [
     {
@@ -459,10 +509,11 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "punto": "(sin nombre)",
-   "nombre_visible": "(sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano."
+   "via_visible": "Avenida Doctor Gómez Ulla",
+   "punto": "Cádiz",
+   "nombre_visible": "Avenida Doctor Gómez Ulla - Peaje Cádiz",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.822766,
@@ -481,7 +532,8 @@
      "rumbo": 178,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -492,13 +544,16 @@
    "via_visible": "A-4050",
    "punto": "Otívar",
    "nombre_visible": "A-4050 - Peaje Otívar",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.834845,
    "lon": -2.456654,
-   "nombre": "Peaje en España (4)",
+   "nombre": "Peaje Carretera de Ronda",
    "tipo": "cabina",
+   "via": "Carretera de Ronda",
+   "localidad": "Almería",
    "fuente": "armado",
    "cabinas": [
     {
@@ -513,10 +568,10 @@
    },
    "pais": "ES",
    "via_visible": "Carretera de Ronda",
-   "punto": "(sin nombre)",
-   "nombre_visible": "Carretera de Ronda - Peaje (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano."
+   "punto": "Almería",
+   "nombre_visible": "Carretera de Ronda - Peaje Almería",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.899866,
@@ -542,7 +597,8 @@
    "pais": "ES",
    "punto": "Carratraca",
    "nombre_visible": "Peaje Carratraca",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 36.902488,
@@ -568,7 +624,8 @@
      "n": 7,
      "rumbo": 228,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -583,7 +640,8 @@
    "via_visible": "Autopista de las Pedrizas",
    "punto": "Casabermeja",
    "nombre_visible": "Autopista de las Pedrizas - Peaje Casabermeja",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.261672,
@@ -601,15 +659,17 @@
      "n": 1,
      "rumbo": 76,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 37.261766,
      "lon": -1.880415,
      "n": 1,
-     "rumbo": 257,
+     "rumbo": 258,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -620,7 +680,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "Vera",
    "nombre_visible": "Autopista del Mediterráneo - Peaje Vera",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.305576,
@@ -638,7 +699,8 @@
      "n": 1,
      "rumbo": 38,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 37.305606,
@@ -646,7 +708,8 @@
      "n": 1,
      "rumbo": 216,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -657,7 +720,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "Palomares",
    "nombre_visible": "Autopista del Mediterráneo - Peaje Palomares",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.390629,
@@ -682,7 +746,8 @@
      "n": 1,
      "rumbo": 207,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -693,7 +758,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "La Fuente",
    "nombre_visible": "Autopista del Mediterráneo - Peaje La Fuente",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.436282,
@@ -710,7 +776,8 @@
      "n": 1,
      "rumbo": 44,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 37.436322,
@@ -718,7 +785,8 @@
      "n": 1,
      "rumbo": 224,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -729,7 +797,8 @@
    "via_visible": "AP-7",
    "punto": "Águilas",
    "nombre_visible": "AP-7 - Peaje Águilas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.492385,
@@ -747,7 +816,8 @@
      "n": 1,
      "rumbo": 122,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.492434,
@@ -755,7 +825,8 @@
      "n": 1,
      "rumbo": 301,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -766,7 +837,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "Águilas",
    "nombre_visible": "Autopista del Mediterráneo - Peaje Águilas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.546935,
@@ -783,7 +855,8 @@
      "n": 1,
      "rumbo": 81,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.547009,
@@ -791,7 +864,8 @@
      "n": 1,
      "rumbo": 263,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -802,7 +876,8 @@
    "via_visible": "RM-332",
    "punto": "Mazarrón",
    "nombre_visible": "RM-332 - Peaje Mazarrón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.599836,
@@ -820,7 +895,8 @@
      "n": 1,
      "rumbo": 22,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 37.599864,
@@ -828,7 +904,8 @@
      "n": 1,
      "rumbo": 201,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -839,7 +916,8 @@
    "via_visible": "Autovía Totana - Mazarrón",
    "punto": "Mazarrón",
    "nombre_visible": "Autovía Totana - Mazarrón - Peaje Mazarrón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.641967,
@@ -857,7 +935,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 37.642069,
@@ -865,7 +944,8 @@
      "n": 1,
      "rumbo": 283,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -876,7 +956,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "Cartagena",
    "nombre_visible": "Autopista del Mediterráneo - Peaje Cartagena",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.647733,
@@ -893,7 +974,8 @@
      "n": 1,
      "rumbo": 90,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.647793,
@@ -901,7 +983,8 @@
      "n": 1,
      "rumbo": 271,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -912,7 +995,8 @@
    "via_visible": "AP-7",
    "punto": "Fuente Álamo",
    "nombre_visible": "AP-7 - Peaje Fuente Álamo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.920565,
@@ -930,7 +1014,8 @@
      "n": 1,
      "rumbo": 31,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 37.920625,
@@ -938,7 +1023,8 @@
      "n": 1,
      "rumbo": 211,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -949,7 +1035,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "Dehesa de Campoamor",
    "nombre_visible": "Autopista del Mediterráneo - Peaje Dehesa de Campoamor",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 37.925935,
@@ -966,7 +1053,8 @@
      "n": 1,
      "rumbo": 51,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.925983,
@@ -974,7 +1062,8 @@
      "n": 1,
      "rumbo": 228,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -985,7 +1074,8 @@
    "via_visible": "AP-7",
    "punto": "Dehesa de Campoamor",
    "nombre_visible": "AP-7 - Peaje Dehesa de Campoamor",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.008606,
@@ -1003,7 +1093,8 @@
      "n": 1,
      "rumbo": 150,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.008645,
@@ -1011,7 +1102,8 @@
      "n": 1,
      "rumbo": 330,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1022,7 +1114,8 @@
    "via_visible": "Autopista del Mediterráneo",
    "punto": "San Miguel de Salinas",
    "nombre_visible": "Autopista del Mediterráneo - Peaje San Miguel de Salinas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.359878,
@@ -1039,7 +1132,8 @@
      "n": 1,
      "rumbo": 58,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 38.360365,
@@ -1047,7 +1141,8 @@
      "n": 1,
      "rumbo": 239,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1062,7 +1157,8 @@
    "via_visible": "AP-7",
    "punto": "Monforte del Cid",
    "nombre_visible": "AP-7 - Peaje Monforte del Cid",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.427091,
@@ -1078,7 +1174,8 @@
      "rumbo": 280,
      "doble": true,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1088,7 +1185,8 @@
    "pais": "ES",
    "punto": "Sant Vicent del Raspeig / San Vicente del Raspeig",
    "nombre_visible": "Peaje Sant Vicent del Raspeig / San Vicente del Raspeig",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.439789,
@@ -1119,7 +1217,8 @@
    "pais": "ES",
    "punto": "Mutxamel",
    "nombre_visible": "Peaje Mutxamel",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.440661,
@@ -1134,7 +1233,8 @@
      "n": 1,
      "rumbo": 55,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.440714,
@@ -1142,7 +1242,8 @@
      "n": 1,
      "rumbo": 234,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1153,13 +1254,78 @@
    "via_visible": "Circunvalación de Alicante",
    "punto": "El Campello",
    "nombre_visible": "Circunvalación de Alicante - Peaje El Campello",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 38.734341,
+   "lon": 1.442789,
+   "nombre": "Peaje Carretera de San Ferran a la Savina (PMV-820.2)",
+   "tipo": "cabina",
+   "via": "Carretera de San Ferran a la Savina",
+   "ref": "PMV-820.2",
+   "localidad": "Sant Ferran de ses Roques",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 38.734341,
+     "lon": 1.442789,
+     "n": 1,
+     "rumbo": 0,
+     "doble": true,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "PMV-820.2",
+   "punto": "Sant Ferran de ses Roques",
+   "nombre_visible": "PMV-820.2 - Peaje Sant Ferran de ses Roques",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 38.742584,
+   "lon": 1.433599,
+   "nombre": "Peaje Camí de Ses Illetes",
+   "tipo": "cabina",
+   "via": "Camí de Ses Illetes",
+   "localidad": "Sant Francesc de Formentera",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 38.742584,
+     "lon": 1.433599,
+     "n": 1,
+     "rumbo": 338,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "Camí de Ses Illetes",
+   "punto": "Sant Francesc de Formentera",
+   "nombre_visible": "Camí de Ses Illetes - Peaje Sant Francesc de Formentera",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 38.872022,
    "lon": -6.979308,
-   "nombre": "Peaje en España (3)",
+   "nombre": "Peaje Avenida Antonio Masa Campos (BA-20)",
    "tipo": "cabina",
+   "via": "Avenida Antonio Masa Campos",
+   "ref": "BA-20",
+   "localidad": "Badajoz",
    "fuente": "armado",
    "cabinas": [
     {
@@ -1173,11 +1339,11 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "Avenida Antonio Masa Campos",
-   "punto": "(sin nombre)",
-   "nombre_visible": "Avenida Antonio Masa Campos - Peaje (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano."
+   "via_visible": "BA-20",
+   "punto": "Badajoz",
+   "nombre_visible": "BA-20 - Peaje Badajoz",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.362193,
@@ -1195,7 +1361,8 @@
      "n": 1,
      "rumbo": 141,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.362183,
@@ -1208,7 +1375,8 @@
      "n": 1,
      "rumbo": 320,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1219,7 +1387,8 @@
    "via_visible": "Autopista Madrid - Levante",
    "punto": "San Clemente",
    "nombre_visible": "Autopista Madrid - Levante - Peaje San Clemente",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.474425,
@@ -1236,7 +1405,8 @@
      "n": 1,
      "rumbo": 97,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.474469,
@@ -1244,7 +1414,8 @@
      "n": 1,
      "rumbo": 277,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1255,7 +1426,8 @@
    "via_visible": "AP-36",
    "punto": "El Pedernoso",
    "nombre_visible": "AP-36 - Peaje El Pedernoso",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.51967,
@@ -1281,7 +1453,8 @@
    "pais": "ES",
    "punto": "Mota del Cuervo",
    "nombre_visible": "Peaje Mota del Cuervo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.630607,
@@ -1298,7 +1471,8 @@
      "n": 1,
      "rumbo": 143,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 39.630626,
@@ -1306,7 +1480,8 @@
      "n": 1,
      "rumbo": 327,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1317,7 +1492,8 @@
    "via_visible": "AP-36",
    "punto": "Quintanar de la Orden",
    "nombre_visible": "AP-36 - Peaje Quintanar de la Orden",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.795065,
@@ -1334,7 +1510,8 @@
      "n": 1,
      "rumbo": 134,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 39.795106,
@@ -1342,7 +1519,8 @@
      "n": 1,
      "rumbo": 315,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1354,7 +1532,8 @@
    "punto": "Corral de Almaguer",
    "nombre_visible": "AP-36 - Peaje Corral de Almaguer",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.800317,
@@ -1371,7 +1550,8 @@
      "n": 1,
      "rumbo": 138,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 39.800503,
@@ -1379,7 +1559,8 @@
      "n": 1,
      "rumbo": 315,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1395,7 +1576,40 @@
    "punto": "Corral de Almaguer",
    "nombre_visible": "AP-36 - Peaje Corral de Almaguer",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 39.868315,
+   "lon": 4.299561,
+   "nombre": "Peaje Castell de Sant Felip (Cf-2)",
+   "tipo": "cabina",
+   "via": "Castell de Sant Felip",
+   "ref": "Cf-2",
+   "localidad": "es Castell",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 39.868315,
+     "lon": 4.299561,
+     "n": 1,
+     "rumbo": 286,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "Cf-2",
+   "punto": "es Castell",
+   "nombre_visible": "Cf-2 - Peaje es Castell",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.943417,
@@ -1412,7 +1626,8 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1424,7 +1639,8 @@
    "punto": "Villaseca de la Sagra",
    "nombre_visible": "AP-41 - Peaje Villaseca de la Sagra",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.956528,
@@ -1448,7 +1664,8 @@
      "n": 1,
      "rumbo": 308,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1460,7 +1677,8 @@
    "punto": "Villaseca de la Sagra",
    "nombre_visible": "AP-41 - Peaje Villaseca de la Sagra",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.992762,
@@ -1479,7 +1697,8 @@
      "rumbo": 147,
      "doble": true,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1490,7 +1709,8 @@
    "via_visible": "R-4",
    "punto": "Ontígola",
    "nombre_visible": "R-4 - Peaje Ontígola",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.024605,
@@ -1508,7 +1728,8 @@
      "n": 1,
      "rumbo": 137,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.021917,
@@ -1516,7 +1737,8 @@
      "n": 1,
      "rumbo": 319,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.024497,
@@ -1524,7 +1746,8 @@
      "n": 1,
      "rumbo": 150,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.024605,
@@ -1532,7 +1755,8 @@
      "n": 1,
      "rumbo": 329,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1548,7 +1772,8 @@
    "punto": "Aranjuez",
    "nombre_visible": "R-4 - Peaje Aranjuez",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.029351,
@@ -1576,7 +1801,8 @@
    "via_visible": "AP-41",
    "punto": "Yuncler",
    "nombre_visible": "AP-41 - Peaje Yuncler",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.041873,
@@ -1606,7 +1832,8 @@
    "punto": "Aranjuez",
    "nombre_visible": "R-4 - Peaje Aranjuez",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.074826,
@@ -1623,7 +1850,8 @@
      "n": 1,
      "rumbo": 75,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.074864,
@@ -1631,7 +1859,8 @@
      "n": 1,
      "rumbo": 254,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1642,7 +1871,8 @@
    "via_visible": "AP-41",
    "punto": "Numancia de la Sagra",
    "nombre_visible": "AP-41 - Peaje Numancia de la Sagra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.102957,
@@ -1659,7 +1889,8 @@
      "n": 1,
      "rumbo": 120,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.103027,
@@ -1667,7 +1898,8 @@
      "n": 1,
      "rumbo": 300,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1678,7 +1910,8 @@
    "via_visible": "AP-41",
    "punto": "Yuncos",
    "nombre_visible": "AP-41 - Peaje Yuncos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.105799,
@@ -1696,7 +1929,8 @@
      "n": 2,
      "rumbo": 341,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.106314,
@@ -1718,7 +1952,8 @@
    "via_visible": "R-4",
    "punto": "Seseña",
    "nombre_visible": "R-4 - Peaje Seseña",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.157945,
@@ -1746,7 +1981,8 @@
    "via_visible": "AP-41",
    "punto": "Carranque",
    "nombre_visible": "AP-41 - Peaje Carranque",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.212001,
@@ -1763,7 +1999,8 @@
      "n": 1,
      "rumbo": 21,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.21203,
@@ -1771,7 +2008,8 @@
      "n": 1,
      "rumbo": 200,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1782,7 +2020,8 @@
    "via_visible": "AP-41",
    "punto": "Serranillos del Valle",
    "nombre_visible": "AP-41 - Peaje Serranillos del Valle",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.228655,
@@ -1799,7 +2038,8 @@
      "n": 1,
      "rumbo": 21,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1810,7 +2050,8 @@
    "via_visible": "AP-41",
    "punto": "Griñón",
    "nombre_visible": "AP-41 - Peaje Griñón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.234522,
@@ -1837,7 +2078,8 @@
    "via_visible": "Camino de la Warner",
    "punto": "San Martín de la Vega",
    "nombre_visible": "Camino de la Warner - Peaje San Martín de la Vega",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.236852,
@@ -1855,7 +2097,8 @@
      "n": 1,
      "rumbo": 23,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.234363,
@@ -1863,7 +2106,8 @@
      "n": 1,
      "rumbo": 18,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.23446,
@@ -1871,7 +2115,8 @@
      "n": 1,
      "rumbo": 198,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.235245,
@@ -1879,7 +2124,8 @@
      "n": 1,
      "rumbo": 202,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.236852,
@@ -1908,7 +2154,8 @@
    "via_visible": "R-4",
    "punto": "Pinto",
    "nombre_visible": "R-4 - Peaje Pinto",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.257446,
@@ -1925,7 +2172,8 @@
      "n": 1,
      "rumbo": 33,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.256914,
@@ -1933,7 +2181,8 @@
      "n": 1,
      "rumbo": 212,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.257333,
@@ -1941,7 +2190,8 @@
      "n": 9,
      "rumbo": 55,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.257687,
@@ -1949,7 +2199,8 @@
      "n": 9,
      "rumbo": 234,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -1960,7 +2211,8 @@
    "via_visible": "R-5",
    "punto": "Arroyomolinos",
    "nombre_visible": "R-5 - Peaje Arroyomolinos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.3054,
@@ -1976,7 +2228,8 @@
      "rumbo": 263,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1986,7 +2239,8 @@
    "pais": "ES",
    "punto": "Plataforma de Gredos",
    "nombre_visible": "Peaje Plataforma de Gredos",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.328639,
@@ -2024,7 +2278,8 @@
    "via_visible": "R-3",
    "punto": "Arganda del Rey",
    "nombre_visible": "R-3 - Peaje Arganda del Rey",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.349885,
@@ -2041,7 +2296,8 @@
      "n": 11,
      "rumbo": 57,
      "tipo": "CENTRAL",
-     "ancho": 38.5
+     "ancho": 38.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.350321,
@@ -2049,7 +2305,8 @@
      "n": 11,
      "rumbo": 238,
      "tipo": "CENTRAL",
-     "ancho": 38.5
+     "ancho": 38.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2064,7 +2321,8 @@
    "via_visible": "R-5",
    "punto": "Leganés",
    "nombre_visible": "R-5 - Peaje Leganés",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.361301,
@@ -2117,7 +2375,8 @@
    "via_visible": "M-40",
    "punto": "Madrid",
    "nombre_visible": "M-40 - Peaje Madrid",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.365873,
@@ -2178,7 +2437,8 @@
    "via_visible": "M-602",
    "punto": "Madrid",
    "nombre_visible": "M-602 - Peaje Madrid",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.387027,
@@ -2213,12 +2473,13 @@
    "via_visible": "MP-203",
    "punto": "Mejorada del Campo",
    "nombre_visible": "MP-203 - Peaje Mejorada del Campo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.398145,
    "lon": -3.566846,
-   "nombre": "Peaje Radial 3 (R-3)",
+   "nombre": "Peaje Radial 3 (R-3) (2)",
    "tipo": "cabina",
    "via": "Radial 3",
    "ref": "R-3",
@@ -2253,13 +2514,16 @@
    "punto": "Coslada",
    "nombre_visible": "R-3 - Peaje Coslada",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.402678,
    "lon": -3.577085,
-   "nombre": "Peaje cerca de Coslada",
+   "nombre": "Peaje Radial 3 (R-3)",
    "tipo": "cabina",
+   "via": "Radial 3",
+   "ref": "R-3",
    "localidad": "Coslada",
    "fuente": "armado",
    "cabinas": [
@@ -2291,15 +2555,14 @@
    "punto": "Coslada",
    "nombre_visible": "R-3 - Peaje Coslada",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.476661,
    "lon": -3.701477,
-   "nombre": "Peaje Calle de Sinesio Delgado km 29,2",
+   "nombre": "Peaje cerca de Madrid",
    "tipo": "cabina",
-   "via": "Calle de Sinesio Delgado",
-   "km": "29,2",
    "localidad": "Madrid",
    "fuente": "armado",
    "cabinas": [
@@ -2329,10 +2592,10 @@
     ]
    },
    "pais": "ES",
-   "via_visible": "Calle de Sinesio Delgado",
    "punto": "Madrid",
-   "nombre_visible": "Calle de Sinesio Delgado - Peaje Madrid",
-   "confianza": "media"
+   "nombre_visible": "Peaje Madrid",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.474421,
@@ -2349,7 +2612,8 @@
      "n": 1,
      "rumbo": 182,
      "tipo": "CENTRAL",
-     "ancho": 60.0
+     "ancho": 60.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.477451,
@@ -2357,7 +2621,8 @@
      "n": 1,
      "rumbo": 358,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2372,7 +2637,8 @@
    "via_visible": "M-12",
    "punto": "Paracuellos de Jarama",
    "nombre_visible": "M-12 - Peaje Paracuellos de Jarama",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.482554,
@@ -2414,16 +2680,14 @@
    "via_visible": "M-30",
    "punto": "Madrid",
    "nombre_visible": "M-30 - Peaje Madrid",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.488168,
    "lon": -3.695569,
-   "nombre": "Peaje Autovía de Colmenar (M-607) km 29,2",
+   "nombre": "Peaje cerca de Alcobendas",
    "tipo": "cabina",
-   "via": "Autovía de Colmenar",
-   "ref": "M-607",
-   "km": "29,2",
    "localidad": "Alcobendas",
    "fuente": "armado",
    "cabinas": [
@@ -2444,13 +2708,16 @@
    "via_visible": "Autovía de Colmenar",
    "punto": "Alcobendas",
    "nombre_visible": "Autovía de Colmenar - Peaje Alcobendas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.494461,
    "lon": -3.595596,
-   "nombre": "Peaje Aena",
+   "nombre": "Peaje Carretera de Alcobendas a Barajas (M-110)",
    "tipo": "cabina",
+   "via": "Carretera de Alcobendas a Barajas",
+   "ref": "M-110",
    "localidad": "Paracuellos de Jarama",
    "fuente": "armado",
    "cabinas": [
@@ -2460,7 +2727,8 @@
      "n": 1,
      "rumbo": 359,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2468,9 +2736,11 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
+   "via_visible": "M-110",
    "punto": "Paracuellos de Jarama",
-   "nombre_visible": "Peaje Paracuellos de Jarama",
-   "confianza": "media"
+   "nombre_visible": "M-110 - Peaje Paracuellos de Jarama",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.503512,
@@ -2487,7 +2757,8 @@
      "n": 1,
      "rumbo": 66,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.503551,
@@ -2500,7 +2771,8 @@
      "n": 1,
      "rumbo": 249,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2511,15 +2783,17 @@
    "via_visible": "Autopista Radial R-2",
    "punto": "R-2",
    "nombre_visible": "Autopista Radial R-2 - Peaje R-2",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.507454,
    "lon": -3.485281,
-   "nombre": "Peaje Autopista Radial R-2",
+   "nombre": "Peaje Autopista Radial R-2 km 5",
    "tipo": "cabina",
    "via": "Autopista Radial R-2",
    "ref": "R-2",
+   "km": "5",
    "localidad": "Ajalvir",
    "fuente": "armado",
    "cabinas": [
@@ -2529,7 +2803,8 @@
      "n": 2,
      "rumbo": 102,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.507921,
@@ -2551,7 +2826,8 @@
    "via_visible": "Autopista Radial R-2",
    "punto": "Ajalvir",
    "nombre_visible": "Autopista Radial R-2 - Peaje Ajalvir",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.509685,
@@ -2568,7 +2844,8 @@
      "n": 1,
      "rumbo": 196,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2579,7 +2856,8 @@
    "via_visible": "M-12",
    "punto": "Alcobendas",
    "nombre_visible": "M-12 - Peaje Alcobendas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.519511,
@@ -2613,7 +2891,8 @@
    "via_visible": "M-100",
    "punto": "Camarma de Esteruelas",
    "nombre_visible": "M-100 - Peaje Camarma de Esteruelas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.521762,
@@ -2648,11 +2927,12 @@
    "via_visible": "A-6",
    "punto": "Las Rozas de Madrid",
    "nombre_visible": "A-6 - Peaje Las Rozas de Madrid",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 40.531355,
-   "lon": -3.586467,
+   "lat": 40.531613,
+   "lon": -3.586702,
    "nombre": "Peaje R-2 (2)",
    "tipo": "cabina",
    "ref": "R-2",
@@ -2665,7 +2945,13 @@
      "n": 1,
      "rumbo": 58,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 40.531664,
+     "lon": -3.58673,
+     "n": 1
     },
     {
      "lat": 40.531821,
@@ -2673,22 +2959,20 @@
      "n": 1,
      "rumbo": 239,
      "tipo": "CENTRAL",
-     "ancho": 42.0
+     "ancho": 42.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "corregida",
-    "antes_m": 32,
-    "centro_plaza": [
-     40.531588,
-     -3.586687
-    ]
+    "estado": "ok",
+    "distancia_m": 6.1
    },
    "pais": "ES",
    "via_visible": "R-2",
    "punto": "San Sebastián de los Reyes",
    "nombre_visible": "R-2 - Peaje San Sebastián de los Reyes",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.538198,
@@ -2712,7 +2996,8 @@
      "n": 1,
      "rumbo": 232,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2727,7 +3012,8 @@
    "via_visible": "R-2",
    "punto": "Meco",
    "nombre_visible": "R-2 - Peaje Meco",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.619491,
@@ -2743,7 +3029,8 @@
      "n": 1,
      "rumbo": 88,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.619818,
@@ -2751,7 +3038,8 @@
      "n": 1,
      "rumbo": 265,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2765,7 +3053,8 @@
    "pais": "ES",
    "punto": "Cabanillas del Campo",
    "nombre_visible": "Peaje Cabanillas del Campo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.650571,
@@ -2782,7 +3071,8 @@
      "n": 1,
      "rumbo": 308,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2793,15 +3083,14 @@
    "via_visible": "M-600",
    "punto": "Guadarrama",
    "nombre_visible": "M-600 - Peaje Guadarrama",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.666154,
    "lon": -2.019552,
-   "nombre": "Peaje Puente de Poveda (CM-210)",
+   "nombre": "Peaje cerca de Poveda de la Sierra",
    "tipo": "cabina",
-   "via": "Puente de Poveda",
-   "ref": "CM-210",
    "localidad": "Poveda de la Sierra",
    "fuente": "armado",
    "cabinas": [
@@ -2819,15 +3108,16 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "CM-210",
+   "via_visible": "Puente de Poveda",
    "punto": "Poveda de la Sierra",
-   "nombre_visible": "CM-210 - Peaje Poveda de la Sierra",
-   "confianza": "media"
+   "nombre_visible": "Puente de Poveda - Peaje Poveda de la Sierra",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.674476,
    "lon": -3.177481,
-   "nombre": "Peaje Autopista Radial R-2 (2)",
+   "nombre": "Peaje Autopista Radial R-2",
    "tipo": "cabina",
    "via": "Autopista Radial R-2",
    "ref": "R-2",
@@ -2840,7 +3130,8 @@
      "n": 1,
      "rumbo": 93,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.674476,
@@ -2848,7 +3139,8 @@
      "n": 2,
      "rumbo": 275,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.675095,
@@ -2856,7 +3148,8 @@
      "n": 1,
      "rumbo": 117,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.675359,
@@ -2864,7 +3157,8 @@
      "n": 1,
      "rumbo": 295,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2879,7 +3173,8 @@
    "via_visible": "Autopista Radial R-2",
    "punto": "Marchamalo",
    "nombre_visible": "Autopista Radial R-2 - Peaje Marchamalo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.725685,
@@ -2896,67 +3191,40 @@
      "n": 23,
      "rumbo": 163,
      "tipo": "CENTRAL",
-     "ancho": 80.5
+     "ancho": 80.5,
+     "funcion": "TRONCAL"
     },
     {
-     "lat": 40.727656,
-     "lon": -4.195876,
-     "n": 2,
-     "rumbo": 57,
-     "tipo": "ENTRADA",
-     "ancho": 7.0
+     "lat": 40.727624,
+     "lon": -4.195853,
+     "n": 4,
+     "rumbo": 59,
+     "ancho": 14.0
     },
     {
-     "lat": 40.727798,
-     "lon": -4.19599,
-     "n": 2,
+     "lat": 40.727781,
+     "lon": -4.195976,
+     "n": 4,
      "rumbo": 238,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 49,
+    "antes_m": 85,
     "centro_plaza": [
-     40.725987,
-     -4.193487
+     40.726206,
+     -4.193798
     ]
    },
    "pais": "ES",
    "via_visible": "Autopista del Noroeste",
    "punto": "de San Rafael",
    "nombre_visible": "Autopista del Noroeste - Peaje de San Rafael",
-   "confianza": "alta"
-  },
-  {
-   "lat": 40.745757,
-   "lon": -4.166168,
-   "nombre": "Peaje Carretera de la Garganta (SG-F-7271)",
-   "tipo": "cabina",
-   "via": "Carretera de la Garganta",
-   "ref": "SG-F-7271",
-   "localidad": "San Rafael",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 40.745757,
-     "lon": -4.166168,
-     "n": 1,
-     "rumbo": 56,
-     "tipo": "CENTRAL",
-     "ancho": 3.5
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "ES",
-   "via_visible": "SG-F-7271",
-   "punto": "San Rafael",
-   "nombre_visible": "SG-F-7271 - Peaje San Rafael",
-   "confianza": "media"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.769328,
@@ -2973,7 +3241,8 @@
      "n": 5,
      "rumbo": 65,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 40.769433,
@@ -2981,7 +3250,8 @@
      "n": 9,
      "rumbo": 245,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2993,14 +3263,14 @@
    "punto": "Villacastín",
    "nombre_visible": "AP-51 - Peaje Villacastín",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.772646,
    "lon": -4.424145,
-   "nombre": "Peaje Carretera Soria a Plasencia (N-110)",
+   "nombre": "Peaje N-110",
    "tipo": "cabina",
-   "via": "Carretera Soria a Plasencia",
    "ref": "N-110",
    "localidad": "Villacastín",
    "fuente": "armado",
@@ -3011,7 +3281,8 @@
      "n": 4,
      "rumbo": 121,
      "tipo": "ENTRADA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.772646,
@@ -3019,7 +3290,8 @@
      "n": 4,
      "rumbo": 300,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.776168,
@@ -3027,7 +3299,8 @@
      "n": 1,
      "rumbo": 292,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3042,7 +3315,8 @@
    "via_visible": "N-110",
    "punto": "Villacastín",
    "nombre_visible": "N-110 - Peaje Villacastín",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.773451,
@@ -3070,7 +3344,8 @@
    "punto": "Villacastín",
    "nombre_visible": "AP-51 - Peaje Villacastín",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «N-110 - Peaje Villacastín»."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «N-110 - Peaje Villacastín».",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.789564,
@@ -3088,7 +3363,8 @@
      "n": 2,
      "rumbo": 160,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.789582,
@@ -3096,7 +3372,8 @@
      "n": 2,
      "rumbo": 342,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3107,7 +3384,8 @@
    "via_visible": "N-603",
    "punto": "Los Ángeles de San Rafael",
    "nombre_visible": "N-603 - Peaje Los Ángeles de San Rafael",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.822446,
@@ -3125,7 +3403,8 @@
      "n": 9,
      "rumbo": 77,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.822757,
@@ -3133,7 +3412,17 @@
      "n": 5,
      "rumbo": 257,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
+    },
+    {
+     "lat": 40.822862,
+     "lon": -4.178185,
+     "n": 1,
+     "rumbo": 258,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.824274,
@@ -3141,7 +3430,8 @@
      "n": 2,
      "rumbo": 61,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 40.824379,
@@ -3149,22 +3439,24 @@
      "n": 2,
      "rumbo": 241,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 22,
+    "antes_m": 23,
     "centro_plaza": [
-     40.82295,
-     -4.177032
+     40.822946,
+     -4.177093
     ]
    },
    "pais": "ES",
    "via_visible": "Autopista Segovia-San Rafael",
    "punto": "Ortigosa del Monte",
    "nombre_visible": "Autopista Segovia-San Rafael - Peaje Ortigosa del Monte",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.869814,
@@ -3186,7 +3478,8 @@
    "pais": "ES",
    "punto": "Oficina de seguridad y peaje de la Puerta de madrid",
    "nombre_visible": "Peaje Oficina de seguridad y peaje de la Puerta de madrid",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.884167,
@@ -3209,7 +3502,8 @@
      "n": 1,
      "rumbo": 334,
      "tipo": "CENTRAL",
-     "ancho": 63.0
+     "ancho": 63.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3220,18 +3514,19 @@
    "via_visible": "Autopista del Noroeste",
    "punto": "Sanchidrián",
    "nombre_visible": "Autopista del Noroeste - Peaje Sanchidrián",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 40.895787,
-   "lon": -4.14098,
+   "lat": 40.895829,
+   "lon": -4.140983,
    "nombre": "Oficina de seguridad y peaje de la Puerta de Honoria",
    "tipo": "cabina",
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 40.895787,
-     "lon": -4.14098,
+     "lat": 40.895829,
+     "lon": -4.140983,
      "n": 1
     }
    ],
@@ -3242,7 +3537,8 @@
    "pais": "ES",
    "punto": "Oficina de seguridad y peaje de la Puerta de Honoria",
    "nombre_visible": "Peaje Oficina de seguridad y peaje de la Puerta de Honoria",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 40.948167,
@@ -3270,143 +3566,189 @@
    "via_visible": "Avenida Padre Claret",
    "punto": "Segovia",
    "nombre_visible": "Avenida Padre Claret - Peaje Segovia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 41.772312,
-   "lon": -1.143356,
-   "nombre": "Peaje cerca de Alagón",
+   "lat": 41.206285,
+   "lon": 1.658844,
+   "nombre": "Peaje Autopista Pau Casals (C-32) km 14",
    "tipo": "cabina",
-   "localidad": "Alagón",
+   "via": "Autopista Pau Casals",
+   "ref": "C-32",
+   "km": "14",
+   "localidad": "Cubelles",
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 41.772299,
-     "lon": -1.14341,
-     "n": 2,
-     "rumbo": 157,
+     "lat": 41.206255,
+     "lon": 1.658765,
+     "n": 3,
+     "rumbo": 153,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
-     "lat": 41.772326,
-     "lon": -1.143303,
-     "n": 2,
-     "rumbo": 336,
+     "lat": 41.206315,
+     "lon": 1.658922,
+     "n": 3,
+     "rumbo": 333,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 4.7
+    "distancia_m": 7.3
    },
    "pais": "ES",
-   "punto": "Alagón",
-   "nombre_visible": "Peaje Alagón",
-   "confianza": "media"
+   "via_visible": "Autopista Pau Casals",
+   "punto": "Cubelles",
+   "nombre_visible": "Autopista Pau Casals - Peaje Cubelles",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 41.777495,
-   "lon": -1.124505,
-   "nombre": "Peaje de Alagon",
+   "lat": 41.207923,
+   "lon": 1.651695,
+   "nombre": "Peaje Peatge de Cubelles (C-32) km 13",
    "tipo": "cabina",
-   "via": "Autopista del Ebro",
-   "ref": "AP-68",
-   "fuente": "osm",
+   "via": "Peatge de Cubelles",
+   "ref": "C-32",
+   "km": "13",
+   "localidad": "Cubelles",
+   "fuente": "armado",
    "cabinas": [
     {
-     "lat": 41.777228,
-     "lon": -1.124528,
-     "n": 1,
-     "rumbo": 97,
+     "lat": 41.207923,
+     "lon": 1.651695,
+     "n": 10,
+     "rumbo": 95,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
     },
     {
-     "lat": 41.777495,
-     "lon": -1.124505,
-     "n": 1,
-     "rumbo": 273,
+     "lat": 41.208352,
+     "lon": 1.651745,
+     "n": 10,
+     "rumbo": 274,
      "tipo": "CENTRAL",
-     "ancho": 7.0
-    },
-    {
-     "lat": 41.778748,
-     "lon": -1.124349,
-     "n": 1,
-     "rumbo": 126,
-     "ancho": 7.0
-    },
-    {
-     "lat": 41.77882,
-     "lon": -1.124274,
-     "n": 1,
-     "rumbo": 301,
-     "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 64,
+    "antes_m": 24,
     "centro_plaza": [
-     41.778073,
-     -1.124414
+     41.208137,
+     1.65172
     ]
    },
    "pais": "ES",
-   "via_visible": "Autopista del Ebro",
-   "punto": "de Alagon",
-   "nombre_visible": "Autopista del Ebro - Peaje de Alagon",
-   "confianza": "alta"
+   "via_visible": "C-32",
+   "punto": "Cubelles",
+   "nombre_visible": "C-32 - Peaje Cubelles",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 41.85035,
-   "lon": -1.378525,
-   "nombre": "Peaje Carretera Zaragoza a Portugal por Zamora (N-122) km 50",
+   "lat": 41.208592,
+   "lon": 1.568902,
+   "nombre": "Peaje Autopista Pau Casals (C-32) km 6",
    "tipo": "cabina",
-   "via": "Carretera Zaragoza a Portugal por Zamora",
-   "ref": "N-122",
-   "km": "50",
-   "localidad": "Gallur",
+   "via": "Autopista Pau Casals",
+   "ref": "C-32",
+   "km": "6",
+   "localidad": "Calafell",
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 41.850281,
-     "lon": -1.378501,
-     "n": 2,
-     "rumbo": 88,
+     "lat": 41.208573,
+     "lon": 1.568967,
+     "n": 1,
+     "rumbo": 28,
      "ancho": 7.0
     },
     {
-     "lat": 41.850396,
-     "lon": -1.37854,
-     "n": 3,
-     "rumbo": 267,
-     "ancho": 10.5
+     "lat": 41.208611,
+     "lon": 1.568836,
+     "n": 1,
+     "rumbo": 209,
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 5.2
+    "distancia_m": 5.8
    },
    "pais": "ES",
-   "via_visible": "N-122",
-   "punto": "Gallur",
-   "nombre_visible": "N-122 - Peaje Gallur",
-   "confianza": "media"
+   "via_visible": "Autopista Pau Casals",
+   "punto": "Calafell",
+   "nombre_visible": "Autopista Pau Casals - Peaje Calafell",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 41.896535,
-   "lon": -8.865979,
-   "nombre": "Castro Santa Trega - 1€ por pessoa",
+   "lat": 41.244794,
+   "lon": 1.851969,
+   "nombre": "Peaje Peatge de Vallcarca (C-32) km 34",
+   "tipo": "cabina",
+   "via": "Peatge de Vallcarca",
+   "ref": "C-32",
+   "km": "34",
+   "localidad": "Sitges",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 41.244794,
+     "lon": 1.851969,
+     "n": 10,
+     "rumbo": 108,
+     "tipo": "CENTRAL",
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 41.245222,
+     "lon": 1.852154,
+     "n": 10,
+     "rumbo": 288,
+     "tipo": "CENTRAL",
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 25,
+    "centro_plaza": [
+     41.245008,
+     1.852061
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "C-32",
+   "punto": "Sitges",
+   "nombre_visible": "C-32 - Peaje Sitges",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 41.328376,
+   "lon": 2.113746,
+   "nombre": "Entrada el Prat",
    "tipo": "cabina",
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 41.896535,
-     "lon": -8.865979,
+     "lat": 41.328376,
+     "lon": 2.113746,
      "n": 1
     }
    ],
@@ -3415,54 +3757,228 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "punto": "Castro Santa Trega - 1€ por pessoa",
-   "nombre_visible": "Peaje Castro Santa Trega - 1€ por pessoa",
-   "confianza": "alta"
+   "punto": "Entrada el Prat",
+   "nombre_visible": "Peaje Entrada el Prat",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.033217,
-   "lon": -1.633156,
-   "nombre": "Peaje Carretera Tudela - Tarazona (N-121-C) km 4",
+   "lat": 41.334563,
+   "lon": 2.117476,
+   "nombre": "Entrada Zona Franca",
    "tipo": "cabina",
-   "via": "Carretera Tudela - Tarazona",
-   "ref": "N-121-C",
-   "km": "4",
-   "localidad": "Murchante",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
-     "lat": 42.033163,
-     "lon": -1.633171,
-     "n": 1,
-     "rumbo": 135,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "lat": 41.33386,
+     "lon": 2.112282,
+     "n": 1
     },
     {
-     "lat": 42.033271,
-     "lon": -1.633141,
+     "lat": 41.334563,
+     "lon": 2.117476,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 221,
+    "centro_plaza": [
+     41.334212,
+     2.114879
+    ]
+   },
+   "pais": "ES",
+   "punto": "Entrada Zona Franca",
+   "nombre_visible": "Peaje Entrada Zona Franca",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 41.437268,
+   "lon": 2.075571,
+   "nombre": "Peatge Túnels de Vallvidrera",
+   "tipo": "cabina",
+   "via": "Eix del Llobregat",
+   "ref": "C-16",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 41.437117,
+     "lon": 2.074924,
+     "n": 2,
+     "rumbo": 163,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 41.437268,
+     "lon": 2.075571,
+     "n": 2,
+     "rumbo": 343,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 28,
+    "centro_plaza": [
+     41.437192,
+     2.075248
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "C-16",
+   "punto": "Peatge Túnels de Vallvidrera",
+   "nombre_visible": "C-16 - Peaje Peatge Túnels de Vallvidrera",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 41.51813,
+   "lon": 2.030299,
+   "nombre": "Peatge de les Fonts",
+   "tipo": "cabina",
+   "via": "Via-T",
+   "ref": "C-16",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 41.517661,
+     "lon": 2.029966,
+     "n": 2,
+     "rumbo": 119,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 41.51813,
+     "lon": 2.030299,
+     "n": 2,
+     "rumbo": 299,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 29,
+    "centro_plaza": [
+     41.517896,
+     2.030133
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "C-16",
+   "punto": "Peatge de les Fonts",
+   "nombre_visible": "C-16 - Peaje Peatge de les Fonts",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 41.65163,
+   "lon": 1.864755,
+   "nombre": "Sant Vicenç",
+   "tipo": "cabina",
+   "via": "Autopista Barcelona-Manresa",
+   "ref": "C-16",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 41.649537,
+     "lon": 1.860424,
+     "n": 5,
+     "rumbo": 108,
+     "tipo": "ENTRADA",
+     "ancho": 17.5,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 41.649617,
+     "lon": 1.860901,
+     "n": 4,
+     "rumbo": 285,
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 41.65163,
+     "lon": 1.864755,
+     "n": 7,
+     "rumbo": 53,
+     "tipo": "CENTRAL",
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 41.65196,
+     "lon": 1.864654,
+     "n": 5,
+     "rumbo": 232,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 173,
+    "centro_plaza": [
+     41.650827,
+     1.862965
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "Autopista Barcelona-Manresa",
+   "punto": "Sant Vicenç",
+   "nombre_visible": "Autopista Barcelona-Manresa - Peaje Sant Vicenç",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 41.896495,
+   "lon": -8.865908,
+   "nombre": "Castro de Santa Trega",
+   "tipo": "cabina",
+   "via": "Estrada ao Monte Trega",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 41.896495,
+     "lon": -8.865908,
      "n": 1,
-     "rumbo": 315,
-     "ancho": 7.0
+     "rumbo": 189,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 6.1
+    "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "N-121-C",
-   "punto": "Murchante",
-   "nombre_visible": "N-121-C - Peaje Murchante",
-   "confianza": "media"
+   "via_visible": "Estrada ao Monte Trega",
+   "punto": "Castro de Santa Trega",
+   "nombre_visible": "Estrada ao Monte Trega - Peaje Castro de Santa Trega",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.099586,
    "lon": -1.720858,
-   "nombre": "Peaje Autopista de Navarra (AP-15)",
+   "nombre": "Peaje Autopista de Navarra (AP-15) km 1",
    "tipo": "cabina",
    "via": "Autopista de Navarra",
    "ref": "AP-15",
+   "km": "1",
    "localidad": "Corella",
    "fuente": "armado",
    "cabinas": [
@@ -3472,7 +3988,8 @@
      "n": 1,
      "rumbo": 6,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.103261,
@@ -3480,7 +3997,8 @@
      "n": 1,
      "rumbo": 205,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3495,12 +4013,13 @@
    "via_visible": "Autopista de Navarra",
    "punto": "Corella",
    "nombre_visible": "Autopista de Navarra - Peaje Corella",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.113136,
    "lon": -8.789342,
-   "nombre": "Peaje Autoestrada do Val Miñor (AG-57) (2)",
+   "nombre": "Peaje Autoestrada do Val Miñor (AG-57)",
    "tipo": "cabina",
    "via": "Autoestrada do Val Miñor",
    "ref": "AG-57",
@@ -3513,14 +4032,16 @@
      "n": 1,
      "rumbo": 215,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.113136,
      "lon": -8.789342,
      "n": 1,
      "rumbo": 0,
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 42.114481,
@@ -3528,7 +4049,8 @@
      "n": 1,
      "rumbo": 0,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 42.114755,
@@ -3550,13 +4072,15 @@
    "via_visible": "AG-57",
    "punto": "A Ramallosa",
    "nombre_visible": "AG-57 - Peaje A Ramallosa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.12238,
    "lon": -8.774143,
-   "nombre": "Peaje en España",
+   "nombre": "Peaje cerca de Gondomar",
    "tipo": "cabina",
+   "localidad": "Gondomar",
    "fuente": "armado",
    "cabinas": [
     {
@@ -3565,7 +4089,8 @@
      "n": 1,
      "rumbo": 284,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3574,16 +4099,19 @@
    },
    "pais": "ES",
    "via_visible": "AG-57N",
-   "punto": "(sin nombre)",
-   "nombre_visible": "AG-57N - Peaje (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano. Mismo nombre que otro punto (¿uno por sentido?)."
+   "punto": "Gondomar",
+   "nombre_visible": "AG-57N - Peaje Gondomar",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.131606,
    "lon": -8.801645,
-   "nombre": "Peaje en España (2)",
+   "nombre": "Peaje Autoestrada do Val Miñor (AG-57N)",
    "tipo": "cabina",
+   "via": "Autoestrada do Val Miñor",
+   "ref": "AG-57N",
+   "localidad": "Nigrán",
    "fuente": "armado",
    "cabinas": [
     {
@@ -3607,43 +4135,10 @@
    },
    "pais": "ES",
    "via_visible": "AG-57N",
-   "punto": "(sin nombre)",
-   "nombre_visible": "AG-57N - Peaje (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano. Mismo nombre que otro punto (¿uno por sentido?)."
-  },
-  {
-   "lat": 42.137833,
-   "lon": -1.770592,
-   "nombre": "Peaje km 202",
-   "tipo": "cabina",
-   "km": "202",
-   "localidad": "Corella",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 42.137816,
-     "lon": -1.77062,
-     "n": 1,
-     "rumbo": 143,
-     "ancho": 7.0
-    },
-    {
-     "lat": 42.13785,
-     "lon": -1.770564,
-     "n": 1,
-     "rumbo": 323,
-     "ancho": 7.0
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 3.0
-   },
-   "pais": "ES",
-   "punto": "Corella",
-   "nombre_visible": "Peaje Corella",
-   "confianza": "media"
+   "punto": "Nigrán",
+   "nombre_visible": "AG-57N - Peaje Nigrán",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.143383,
@@ -3660,7 +4155,8 @@
      "n": 1,
      "rumbo": 173,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.143383,
@@ -3668,7 +4164,8 @@
      "n": 1,
      "rumbo": 351,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.143385,
@@ -3707,15 +4204,17 @@
    "via_visible": "AP-9",
    "punto": "Porriño troncal",
    "nombre_visible": "AP-9 - Peaje Porriño troncal",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.153897,
    "lon": -8.719421,
-   "nombre": "Peaje Autoestrada do Val Miñor (AG-57)",
+   "nombre": "Peaje Autoestrada do Val Miñor (AG-57) km 9",
    "tipo": "cabina",
    "via": "Autoestrada do Val Miñor",
    "ref": "AG-57",
+   "km": "9",
    "localidad": "A Garrida",
    "fuente": "armado",
    "cabinas": [
@@ -3725,7 +4224,8 @@
      "n": 1,
      "rumbo": 79,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.153891,
@@ -3733,7 +4233,8 @@
      "n": 1,
      "rumbo": 348,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 42.153897,
@@ -3741,7 +4242,8 @@
      "n": 1,
      "rumbo": 179,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3756,7 +4258,8 @@
    "via_visible": "AG-57",
    "punto": "A Garrida",
    "nombre_visible": "AG-57 - Peaje A Garrida",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.158314,
@@ -3784,7 +4287,8 @@
    "via_visible": "Estrada de San Cosme",
    "punto": "A Ribeira",
    "nombre_visible": "Estrada de San Cosme - Peaje A Ribeira",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.278993,
@@ -3811,7 +4315,8 @@
      "n": 1,
      "rumbo": 249,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3822,7 +4327,8 @@
    "via_visible": "N-552",
    "punto": "Rande",
    "nombre_visible": "N-552 - Peaje Rande",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.29321,
@@ -3852,41 +4358,8 @@
    "via_visible": "N-554",
    "punto": "Cangas",
    "nombre_visible": "N-554 - Peaje Cangas",
-   "confianza": "alta"
-  },
-  {
-   "lat": 42.302846,
-   "lon": -1.982908,
-   "nombre": "Peaje cerca de Calahorra",
-   "tipo": "cabina",
-   "localidad": "Calahorra",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 42.302796,
-     "lon": -1.982949,
-     "n": 1,
-     "rumbo": 159,
-     "tipo": "SALIDA",
-     "ancho": 3.5
-    },
-    {
-     "lat": 42.302896,
-     "lon": -1.982867,
-     "n": 1,
-     "rumbo": 339,
-     "ancho": 3.5
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 6.5
-   },
-   "pais": "ES",
-   "via_visible": "Autopista del Ebro",
-   "punto": "Calahorra",
-   "nombre_visible": "Autopista del Ebro - Peaje Calahorra",
-   "confianza": "media"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.331204,
@@ -3903,7 +4376,8 @@
      "n": 1,
      "rumbo": 0,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 24.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 42.331205,
@@ -3911,7 +4385,8 @@
      "n": 1,
      "rumbo": 182,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.331207,
@@ -3929,7 +4404,8 @@
      "n": 1,
      "rumbo": 9,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 42.331381,
@@ -3951,65 +4427,39 @@
    "via_visible": "Autopista de Navarra",
    "punto": "Marcilla",
    "nombre_visible": "Autopista de Navarra - Peaje Marcilla",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.369011,
-   "lon": -2.076141,
-   "nombre": "Peaje Autopista del Ebro (AP-68) km 164",
+   "lat": 42.340173,
+   "lon": 1.839159,
+   "nombre": "Peatge Túnel del Cadí",
    "tipo": "cabina",
-   "via": "Autopista del Ebro",
-   "ref": "AP-68",
-   "km": "164",
-   "localidad": "Sartaguda",
-   "fuente": "armado",
+   "via": "Eix del Llobregat",
+   "ref": "C-16",
+   "fuente": "osm",
    "cabinas": [
     {
-     "lat": 42.368452,
-     "lon": -2.076666,
+     "lat": 42.340173,
+     "lon": 1.839159,
      "n": 1,
-     "rumbo": 86,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
-    },
-    {
-     "lat": 42.368872,
-     "lon": -2.079118,
-     "n": 1,
-     "rumbo": 181,
-     "tipo": "SALIDA",
-     "ancho": 3.5
-    },
-    {
-     "lat": 42.369011,
-     "lon": -2.076141,
-     "n": 1,
-     "rumbo": 332,
-     "tipo": "SALIDA",
-     "ancho": 3.5
-    },
-    {
-     "lat": 42.371196,
-     "lon": -2.078346,
-     "n": 1,
-     "rumbo": 258,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "rumbo": 137,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "corregida",
-    "antes_m": 124,
-    "centro_plaza": [
-     42.369382,
-     -2.077567
-    ]
+    "estado": "ok",
+    "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "Autopista del Ebro",
-   "punto": "Sartaguda",
-   "nombre_visible": "Autopista del Ebro - Peaje Sartaguda",
-   "confianza": "media"
+   "via_visible": "C-16",
+   "punto": "Peatge Túnel del Cadí",
+   "nombre_visible": "C-16 - Peaje Peatge Túnel del Cadí",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.370654,
@@ -4048,15 +4498,14 @@
    "via_visible": "AP-9",
    "punto": "Figueirido",
    "nombre_visible": "AP-9 - Peaje Figueirido",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.375937,
    "lon": -3.59098,
-   "nombre": "Peaje Carretera de Madrid a Irún (N-I)",
+   "nombre": "Peaje cerca de Orbaneja Riopico",
    "tipo": "cabina",
-   "via": "Carretera de Madrid a Irún",
-   "ref": "N-I",
    "localidad": "Orbaneja Riopico",
    "fuente": "armado",
    "cabinas": [
@@ -4073,86 +4522,39 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "N-I",
+   "via_visible": "Carretera de Madrid a Irún",
    "punto": "Orbaneja Riopico",
-   "nombre_visible": "N-I - Peaje Orbaneja Riopico",
-   "confianza": "media"
+   "nombre_visible": "Carretera de Madrid a Irún - Peaje Orbaneja Riopico",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.435128,
-   "lon": -2.460921,
-   "nombre": "Peaje cerca de Lardero",
-   "tipo": "cabina",
-   "localidad": "Lardero",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 42.435121,
-     "lon": -2.460865,
-     "n": 1,
-     "rumbo": 6,
-     "ancho": 7.0
-    },
-    {
-     "lat": 42.435135,
-     "lon": -2.460978,
-     "n": 1,
-     "rumbo": 187,
-     "ancho": 7.0
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 4.7
-   },
-   "pais": "ES",
-   "punto": "Lardero",
-   "nombre_visible": "Peaje Lardero",
-   "confianza": "media"
-  },
-  {
-   "lat": 42.436403,
-   "lon": -2.289253,
+   "lat": 42.436397,
+   "lon": -2.28926,
    "nombre": "Agoncillo",
    "tipo": "cabina",
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 42.436379,
-     "lon": -2.289205,
-     "n": 1,
-     "rumbo": 43,
-     "tipo": "SALIDA",
-     "ancho": 3.5
-    },
-    {
      "lat": 42.436397,
      "lon": -2.28926,
      "n": 1
-    },
-    {
-     "lat": 42.436431,
-     "lon": -2.289296,
-     "n": 1,
-     "rumbo": 221,
-     "tipo": "ENTRADA",
-     "ancho": 7.0
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.9
+    "distancia_m": 0.0
    },
    "pais": "ES",
    "via_visible": "N-232",
    "punto": "Agoncillo",
    "nombre_visible": "N-232 - Peaje Agoncillo",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.445533,
-   "lon": -2.565735,
+   "lat": 42.445517,
+   "lon": -2.565748,
    "nombre": "Peaje Autopista del Ebro (AP-68)",
    "tipo": "cabina",
    "via": "Autopista del Ebro",
@@ -4161,36 +4563,21 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 42.445513,
-     "lon": -2.565744,
-     "n": 1,
-     "rumbo": 125,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
-    },
-    {
      "lat": 42.445517,
      "lon": -2.565748,
      "n": 1
-    },
-    {
-     "lat": 42.445569,
-     "lon": -2.565712,
-     "n": 1,
-     "rumbo": 304,
-     "tipo": "SALIDA",
-     "ancho": 3.5
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 2.1
+    "distancia_m": 0.0
    },
    "pais": "ES",
    "via_visible": "Autopista del Ebro",
    "punto": "Navarrete",
    "nombre_visible": "Autopista del Ebro - Peaje Navarrete",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 42.446668,
@@ -4207,7 +4594,8 @@
      "n": 1,
      "rumbo": 158,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.446668,
@@ -4227,54 +4615,17 @@
    "via_visible": "AP-9",
    "punto": "Alba",
    "nombre_visible": "AP-9 - Peaje Alba",
-   "confianza": "alta"
-  },
-  {
-   "lat": 42.448795,
-   "lon": -2.347204,
-   "nombre": "Peaje Vinaròs a Santander (N-232) km 0",
-   "tipo": "cabina",
-   "via": "Vinaròs a Santander",
-   "ref": "N-232",
-   "km": "0",
-   "localidad": "Agoncillo",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 42.448742,
-     "lon": -2.347254,
-     "n": 1,
-     "rumbo": 125,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
-    },
-    {
-     "lat": 42.448848,
-     "lon": -2.347155,
-     "n": 1,
-     "rumbo": 304,
-     "tipo": "SALIDA",
-     "ancho": 3.5
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 7.1
-   },
-   "pais": "ES",
-   "via_visible": "N-232",
-   "punto": "Agoncillo",
-   "nombre_visible": "N-232 - Peaje Agoncillo",
-   "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.451901,
    "lon": -5.888011,
-   "nombre": "Peaje Autopista León - Astorga (AP-71)",
+   "nombre": "Peaje Autopista León - Astorga (AP-71) km 335",
    "tipo": "cabina",
    "via": "Autopista León - Astorga",
    "ref": "AP-71",
+   "km": "335",
    "localidad": "Hospital de Órbigo",
    "fuente": "armado",
    "cabinas": [
@@ -4292,7 +4643,8 @@
      "n": 1,
      "rumbo": 262,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4307,44 +4659,69 @@
    "via_visible": "Autopista León - Astorga",
    "punto": "Hospital de Órbigo",
    "nombre_visible": "Autopista León - Astorga - Peaje Hospital de Órbigo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.469227,
-   "lon": -2.642255,
-   "nombre": "Peaje Carretera Huércanos-Nájera (LR-321)",
+   "lat": 42.453092,
+   "lon": 1.882532,
+   "nombre": "Peaje Carretera de la Feixa km 25",
    "tipo": "cabina",
-   "via": "Carretera Huércanos-Nájera",
-   "ref": "LR-321",
-   "localidad": "Cenicero",
+   "via": "Carretera de la Feixa",
+   "km": "25",
+   "localidad": "Guils de Cerdanya",
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 42.469209,
-     "lon": -2.642222,
+     "lat": 42.453092,
+     "lon": 1.882532,
      "n": 1,
-     "rumbo": 39,
-     "tipo": "SALIDA",
-     "ancho": 3.5
-    },
-    {
-     "lat": 42.469244,
-     "lon": -2.642288,
-     "n": 1,
-     "rumbo": 221,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "rumbo": 164,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 3.3
+    "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "LR-321",
-   "punto": "Cenicero",
-   "nombre_visible": "LR-321 - Peaje Cenicero",
-   "confianza": "media"
+   "via_visible": "Carretera de la Feixa",
+   "punto": "Guils de Cerdanya",
+   "nombre_visible": "Carretera de la Feixa - Peaje Guils de Cerdanya",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 42.503944,
+   "lon": 0.155205,
+   "nombre": "Peaje HU-V-6401",
+   "tipo": "cabina",
+   "ref": "HU-V-6401",
+   "localidad": "Laspuña",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 42.503944,
+     "lon": 0.155205,
+     "n": 1,
+     "rumbo": 132,
+     "doble": true,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "HU-V-6401",
+   "punto": "Laspuña",
+   "nombre_visible": "HU-V-6401 - Peaje Laspuña",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.518686,
@@ -4362,7 +4739,8 @@
      "n": 3,
      "rumbo": 98,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.518754,
@@ -4370,7 +4748,8 @@
      "n": 5,
      "rumbo": 279,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4381,7 +4760,8 @@
    "via_visible": "Autovía do Salnés",
    "punto": "Santo Antoniño",
    "nombre_visible": "Autovía do Salnés - Peaje Santo Antoniño",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.525053,
@@ -4406,7 +4786,8 @@
      "n": 2,
      "rumbo": 47,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4421,40 +4802,8 @@
    "via_visible": "Autopista León - Astorga",
    "punto": "AP-71 Astorga-León",
    "nombre_visible": "Autopista León - Astorga - Peaje AP-71 Astorga-León",
-   "confianza": "alta"
-  },
-  {
-   "lat": 42.561687,
-   "lon": -2.875675,
-   "nombre": "Peaje cerca de Anguciana",
-   "tipo": "cabina",
-   "localidad": "Anguciana",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 42.561635,
-     "lon": -2.875734,
-     "n": 2,
-     "rumbo": 138,
-     "ancho": 7.0
-    },
-    {
-     "lat": 42.561722,
-     "lon": -2.875636,
-     "n": 3,
-     "rumbo": 317,
-     "ancho": 10.5
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 5.0
-   },
-   "pais": "ES",
-   "via_visible": "Autopista del Ebro",
-   "punto": "Anguciana",
-   "nombre_visible": "Autopista del Ebro - Peaje Anguciana",
-   "confianza": "media"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.598733,
@@ -4484,7 +4833,8 @@
    "via_visible": "AP-9",
    "punto": "Caldas",
    "nombre_visible": "AP-9 - Peaje Caldas",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.645753,
@@ -4499,7 +4849,8 @@
      "n": 1,
      "rumbo": 11,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 42.645762,
@@ -4507,7 +4858,8 @@
      "n": 1,
      "rumbo": 195,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4518,40 +4870,59 @@
    "via_visible": "AP-9",
    "punto": "Carracedo",
    "nombre_visible": "AP-9 - Peaje Carracedo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.673179,
-   "lon": -2.886586,
+   "lat": 42.67319,
+   "lon": -2.886636,
    "nombre": "Peaje de Zambrana",
    "tipo": "cabina",
+   "ref": "AP-68",
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 42.673175,
-     "lon": -2.886521,
-     "n": 2,
-     "rumbo": 8,
+     "lat": 42.673181,
+     "lon": -2.886519,
+     "n": 1,
+     "rumbo": 7,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
-     "lat": 42.673183,
-     "lon": -2.886651,
-     "n": 2,
-     "rumbo": 188,
-     "ancho": 7.0
+     "lat": 42.67319,
+     "lon": -2.886636,
+     "n": 1,
+     "rumbo": 187,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 42.677115,
+     "lon": -2.889764,
+     "n": 1,
+     "rumbo": 193,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 5.3
+    "estado": "corregida",
+    "antes_m": 166,
+    "centro_plaza": [
+     42.674495,
+     -2.88764
+    ]
    },
    "pais": "ES",
-   "via_visible": "N-124",
+   "via_visible": "AP-68",
    "punto": "de Zambrana",
-   "nombre_visible": "N-124 - Peaje de Zambrana",
-   "confianza": "alta"
+   "nombre_visible": "AP-68 - Peaje de Zambrana",
+   "confianza": "alta",
+   "modalidad": "MIXED"
   },
   {
    "lat": 42.707474,
@@ -4585,17 +4956,17 @@
    "via_visible": "A-1",
    "punto": "Ribabellosa",
    "nombre_visible": "A-1 - Peaje Ribabellosa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.708063,
-   "lon": -8.229893,
-   "nombre": "Peaje Autoestrada Central Galega (AP-53) (2)",
+   "lat": 42.708097,
+   "lon": -8.229901,
+   "nombre": "Silleda",
    "tipo": "cabina",
    "via": "Autoestrada Central Galega",
    "ref": "AP-53",
-   "localidad": "Silleda",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": 42.708063,
@@ -4603,19 +4974,26 @@
      "n": 1,
      "rumbo": 151,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 42.708131,
+     "lon": -8.229908,
+     "n": 1
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 3.8
    },
    "pais": "ES",
    "via_visible": "AP-53",
    "punto": "Silleda",
    "nombre_visible": "AP-53 - Peaje Silleda",
-   "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "confianza": "alta",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.709978,
@@ -4632,7 +5010,8 @@
      "n": 9,
      "rumbo": 43,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.710258,
@@ -4640,7 +5019,8 @@
      "n": 9,
      "rumbo": 224,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4655,12 +5035,13 @@
    "via_visible": "AP-15",
    "punto": "Imárcoain",
    "nombre_visible": "AP-15 - Peaje Imárcoain",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.711483,
-   "lon": -8.23675,
-   "nombre": "Peaxe de Silleda",
+   "lat": 42.711497,
+   "lon": -8.236754,
+   "nombre": "Silleda",
    "tipo": "cabina",
    "fuente": "osm",
    "cabinas": [
@@ -4670,7 +5051,8 @@
      "n": 1,
      "rumbo": 154,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 42.711511,
@@ -4678,25 +5060,33 @@
      "n": 1,
      "rumbo": 334,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 42.711525,
+     "lon": -8.236764,
+     "n": 1
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 6.3
+    "distancia_m": 3.2
    },
    "pais": "ES",
    "via_visible": "AP-53",
-   "punto": "Peaxe de Silleda",
-   "nombre_visible": "AP-53 - Peaje Peaxe de Silleda",
-   "confianza": "alta"
+   "punto": "Silleda",
+   "nombre_visible": "AP-53 - Peaje Silleda",
+   "confianza": "alta",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.722621,
    "lon": -0.278389,
-   "nombre": "Peaje camino pasarelas",
+   "nombre": "Peaje Pasarelas de Panticosa",
    "tipo": "cabina",
-   "via": "camino pasarelas",
+   "via": "Pasarelas de Panticosa",
    "localidad": "Panticosa",
    "fuente": "armado",
    "cabinas": [
@@ -4714,20 +5104,18 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "camino pasarelas",
+   "via_visible": "Pasarelas de Panticosa",
    "punto": "Panticosa",
-   "nombre_visible": "camino pasarelas - Peaje Panticosa",
-   "confianza": "media"
+   "nombre_visible": "Pasarelas de Panticosa - Peaje Panticosa",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 42.731896,
-   "lon": -8.337834,
-   "nombre": "Peaje Autoestrada Central Galega (AP-53) (3)",
+   "lat": 42.731912,
+   "lon": -8.337849,
+   "nombre": "Silleda",
    "tipo": "cabina",
-   "via": "Autoestrada Central Galega",
-   "ref": "AP-53",
-   "localidad": "Silleda",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": 42.731862,
@@ -4735,7 +5123,8 @@
      "n": 2,
      "rumbo": 34,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 42.73193,
@@ -4743,19 +5132,24 @@
      "n": 2,
      "rumbo": 215,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 42.731978,
+     "lon": -8.337908,
+     "n": 1
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 5.7
+    "distancia_m": 3.8
    },
    "pais": "ES",
-   "via_visible": "AP-53",
    "punto": "Silleda",
-   "nombre_visible": "AP-53 - Peaje Silleda",
-   "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nombre_visible": "Peaje Silleda",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.732478,
@@ -4770,7 +5164,8 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 42.732491,
@@ -4785,7 +5180,8 @@
    "pais": "ES",
    "punto": "Padrón",
    "nombre_visible": "Peaje Padrón",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.757532,
@@ -4800,7 +5196,8 @@
      "n": 1,
      "rumbo": 153,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 42.757555,
@@ -4808,7 +5205,8 @@
      "n": 1,
      "rumbo": 334,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4819,7 +5217,8 @@
    "via_visible": "Autopista Central Galega",
    "punto": "Peaxe de Ribadulla",
    "nombre_visible": "Autopista Central Galega - Peaje Peaxe de Ribadulla",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.779923,
@@ -4837,7 +5236,8 @@
      "n": 2,
      "rumbo": 355,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4848,7 +5248,8 @@
    "via_visible": "AP-53",
    "punto": "Avenida do Mestre Manuel Gómez Lorenzo",
    "nombre_visible": "AP-53 - Peaje Avenida do Mestre Manuel Gómez Lorenzo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.783128,
@@ -4877,7 +5278,8 @@
      "n": 1,
      "rumbo": 247,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 42.782955,
@@ -4885,7 +5287,8 @@
      "n": 7,
      "rumbo": 145,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.782996,
@@ -4898,7 +5301,8 @@
      "n": 7,
      "rumbo": 325,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4913,7 +5317,8 @@
    "via_visible": "AP-66",
    "punto": "de La Magdalena",
    "nombre_visible": "AP-66 - Peaje de La Magdalena",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.817457,
@@ -4941,7 +5346,8 @@
    "via_visible": "A-2622",
    "punto": "Pobes",
    "nombre_visible": "A-2622 - Peaje Pobes",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.81779,
@@ -4963,7 +5369,8 @@
      "n": 6,
      "rumbo": 22,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4974,7 +5381,8 @@
    "via_visible": "AP-9",
    "punto": "Teo",
    "nombre_visible": "AP-9 - Peaje Teo",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.867626,
@@ -4991,7 +5399,8 @@
      "n": 1,
      "rumbo": 159,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.867751,
@@ -4999,7 +5408,8 @@
      "n": 1,
      "rumbo": 342,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5014,7 +5424,8 @@
    "via_visible": "AP-15",
    "punto": "Sarasa",
    "nombre_visible": "AP-15 - Peaje Sarasa",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.907349,
@@ -5046,7 +5457,8 @@
    "via_visible": "Autopista Ruta de la Plata",
    "punto": "A-66 Salida 93 Villablino",
    "nombre_visible": "Autopista Ruta de la Plata - Peaje A-66 Salida 93 Villablino",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.9153,
@@ -5063,7 +5475,8 @@
      "n": 1,
      "rumbo": 54,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.91539,
@@ -5071,7 +5484,8 @@
      "n": 1,
      "rumbo": 234,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5082,7 +5496,8 @@
    "via_visible": "AP-1",
    "punto": "Durana",
    "nombre_visible": "AP-1 - Peaje Durana",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.928584,
@@ -5110,7 +5525,8 @@
    "via_visible": "N-240",
    "punto": "Durana",
    "nombre_visible": "N-240 - Peaje Durana",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.943979,
@@ -5119,6 +5535,7 @@
    "tipo": "portico",
    "via": "Iparraldeko autobia",
    "ref": "N-I",
+   "localidad": "Ataun",
    "fuente": "armado",
    "cabinas": [
     {
@@ -5127,7 +5544,8 @@
      "n": 1,
      "rumbo": 171,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.943987,
@@ -5135,7 +5553,8 @@
      "n": 1,
      "rumbo": 352,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5144,10 +5563,10 @@
    },
    "pais": "ES",
    "via_visible": "N-I",
-   "punto": "(sin nombre)",
-   "nombre_visible": "N-I - Pórtico (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano. Mismo nombre que otro punto (¿uno por sentido?)."
+   "punto": "Ataun",
+   "nombre_visible": "N-I - Pórtico Ataun",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 42.964456,
@@ -5164,7 +5583,8 @@
      "n": 1,
      "rumbo": 102,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 42.964527,
@@ -5182,7 +5602,8 @@
    "via_visible": "N-622",
    "punto": "Izarra",
    "nombre_visible": "N-622 - Peaje Izarra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 42.977975,
@@ -5214,7 +5635,8 @@
    "via_visible": "AP-9",
    "punto": "Sigüeiro",
    "nombre_visible": "AP-9 - Peaje Sigüeiro",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.01578,
@@ -5242,7 +5664,8 @@
    "via_visible": "A-624",
    "punto": "Izarra",
    "nombre_visible": "A-624 - Peaje Izarra",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.024163,
@@ -5276,7 +5699,8 @@
    "via_visible": "AP-1",
    "punto": "Eskoriatza",
    "nombre_visible": "AP-1 - Peaje Eskoriatza",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.047667,
@@ -5293,7 +5717,8 @@
      "n": 1,
      "rumbo": 39,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.047693,
@@ -5301,7 +5726,8 @@
      "n": 1,
      "rumbo": 220,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5312,7 +5738,8 @@
    "via_visible": "AP-636",
    "punto": "Beasain",
    "nombre_visible": "AP-636 - Pórtico Beasain",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.051587,
@@ -5321,6 +5748,7 @@
    "tipo": "portico",
    "via": "Altzusta auzoa",
    "ref": "BI-3542",
+   "localidad": "San Juan",
    "fuente": "armado",
    "cabinas": [
     {
@@ -5330,7 +5758,8 @@
      "rumbo": 123,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5339,10 +5768,10 @@
    },
    "pais": "ES",
    "via_visible": "BI-3542",
-   "punto": "(sin nombre)",
-   "nombre_visible": "BI-3542 - Pórtico (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano."
+   "punto": "San Juan",
+   "nombre_visible": "BI-3542 - Pórtico San Juan",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.064244,
@@ -5361,7 +5790,8 @@
      "rumbo": 146,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5372,13 +5802,16 @@
    "via_visible": "N-240",
    "punto": "San Juan",
    "nombre_visible": "N-240 - Pórtico San Juan",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.073907,
    "lon": -2.464015,
-   "nombre": "Peaje cerca de Arrasate / Mondragón",
+   "nombre": "Peaje Eibar-Gasteiz autobidea (AP-1)",
    "tipo": "cabina",
+   "via": "Eibar-Gasteiz autobidea",
+   "ref": "AP-1",
    "localidad": "Arrasate / Mondragón",
    "fuente": "armado",
    "cabinas": [
@@ -5388,7 +5821,8 @@
      "n": 1,
      "rumbo": 58,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 43.073956,
@@ -5396,7 +5830,8 @@
      "n": 1,
      "rumbo": 237,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5407,7 +5842,8 @@
    "via_visible": "AP-1",
    "punto": "Arrasate / Mondragón",
    "nombre_visible": "AP-1 - Peaje Arrasate / Mondragón",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.077171,
@@ -5424,7 +5860,8 @@
      "n": 1,
      "rumbo": 131,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.077204,
@@ -5432,7 +5869,8 @@
      "n": 1,
      "rumbo": 313,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5443,7 +5881,8 @@
    "via_visible": "AP-636",
    "punto": "Ezkio",
    "nombre_visible": "AP-636 - Pórtico Ezkio",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.081526,
@@ -5480,7 +5919,8 @@
    "via_visible": "AC-524",
    "punto": "Ordes",
    "nombre_visible": "AC-524 - Peaje Ordes",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.084813,
@@ -5497,7 +5937,8 @@
      "n": 1,
      "rumbo": 118,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.084858,
@@ -5505,7 +5946,8 @@
      "n": 1,
      "rumbo": 298,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5516,7 +5958,8 @@
    "via_visible": "AP-636",
    "punto": "Deskarga",
    "nombre_visible": "AP-636 - Pórtico Deskarga",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.089293,
@@ -5531,7 +5974,8 @@
      "n": 1,
      "rumbo": 61,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 43.089293,
@@ -5539,7 +5983,8 @@
      "n": 1,
      "rumbo": 268,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5554,7 +5999,8 @@
    "via_visible": "AP-636",
    "punto": "Antzuola",
    "nombre_visible": "AP-636 - Pórtico Antzuola",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.093544,
@@ -5571,7 +6017,8 @@
      "n": 1,
      "rumbo": 48,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 43.093564,
@@ -5584,7 +6031,8 @@
      "n": 1,
      "rumbo": 226,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5595,7 +6043,8 @@
    "via_visible": "AP-636",
    "punto": "Bergara",
    "nombre_visible": "AP-636 - Peaje Bergara",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.111066,
@@ -5614,7 +6063,8 @@
      "rumbo": 133,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5626,15 +6076,17 @@
    "punto": "Areatza",
    "nombre_visible": "N-240 - Pórtico Areatza",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.123134,
    "lon": -2.766714,
-   "nombre": "Pórtico Ugarte auzoa (N-240)",
+   "nombre": "Pórtico Ugarte auzoa (N-240) km 26",
    "tipo": "portico",
    "via": "Ugarte auzoa",
    "ref": "N-240",
+   "km": "26",
    "localidad": "Areatza",
    "fuente": "armado",
    "cabinas": [
@@ -5645,7 +6097,8 @@
      "rumbo": 125,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5657,12 +6110,13 @@
    "punto": "Areatza",
    "nombre_visible": "N-240 - Pórtico Areatza",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.125114,
    "lon": -2.426782,
-   "nombre": "Peaje Eibar-Gasteiz autobidea (AP-1)",
+   "nombre": "Peaje Eibar-Gasteiz autobidea (AP-1) (2)",
    "tipo": "cabina",
    "via": "Eibar-Gasteiz autobidea",
    "ref": "AP-1",
@@ -5691,7 +6145,8 @@
    "via_visible": "AP-1",
    "punto": "Bergara",
    "nombre_visible": "AP-1 - Peaje Bergara",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.12796,
@@ -5700,6 +6155,7 @@
    "tipo": "portico",
    "via": "Iparraldeko autobia",
    "ref": "N-I",
+   "localidad": "Tolosa",
    "fuente": "armado",
    "cabinas": [
     {
@@ -5708,7 +6164,8 @@
      "n": 1,
      "rumbo": 80,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.128011,
@@ -5716,7 +6173,8 @@
      "n": 1,
      "rumbo": 258,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5725,10 +6183,10 @@
    },
    "pais": "ES",
    "via_visible": "N-I",
-   "punto": "(sin nombre)",
-   "nombre_visible": "N-I - Pórtico (sin nombre)",
-   "confianza": "baja",
-   "nota": "El robot no encontró ruta ni localidad: completar a mano. Mismo nombre que otro punto (¿uno por sentido?)."
+   "punto": "Tolosa",
+   "nombre_visible": "N-I - Pórtico Tolosa",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.139,
@@ -5752,7 +6210,8 @@
      "n": 1,
      "rumbo": 340,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.139455,
@@ -5767,7 +6226,8 @@
      "n": 1,
      "rumbo": 219,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5782,16 +6242,16 @@
    "via_visible": "AP-68",
    "punto": "Arakaldo",
    "nombre_visible": "AP-68 - Peaje Arakaldo",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 43.147025,
    "lon": -2.788546,
-   "nombre": "Pórtico Bildosola auzoa (N-240) km 26",
+   "nombre": "Pórtico Bildosola auzoa (N-240)",
    "tipo": "portico",
    "via": "Bildosola auzoa",
    "ref": "N-240",
-   "km": "26",
    "localidad": "Artea",
    "fuente": "armado",
    "cabinas": [
@@ -5802,7 +6262,8 @@
      "rumbo": 162,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5813,7 +6274,36 @@
    "via_visible": "N-240",
    "punto": "Artea",
    "nombre_visible": "N-240 - Pórtico Artea",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.14786,
+   "lon": -2.071405,
+   "nombre": "Pórtico cerca de Tolosa",
+   "tipo": "portico",
+   "localidad": "Tolosa",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.14786,
+     "lon": -2.071405,
+     "n": 1,
+     "rumbo": 198,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "punto": "Tolosa",
+   "nombre_visible": "Pórtico Tolosa",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.15774,
@@ -5822,7 +6312,7 @@
    "tipo": "cabina",
    "via": "Carretera Orduña-Bilbao",
    "ref": "BI-625",
-   "localidad": "Arrankudiaga",
+   "localidad": "Arakaldo",
    "fuente": "armado",
    "cabinas": [
     {
@@ -5831,7 +6321,8 @@
      "n": 1,
      "rumbo": 96,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 43.157806,
@@ -5839,7 +6330,8 @@
      "n": 1,
      "rumbo": 275,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5848,9 +6340,10 @@
    },
    "pais": "ES",
    "via_visible": "BI-625",
-   "punto": "Arrankudiaga",
-   "nombre_visible": "BI-625 - Peaje Arrankudiaga",
-   "confianza": "media"
+   "punto": "Arakaldo",
+   "nombre_visible": "BI-625 - Peaje Arakaldo",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.158316,
@@ -5869,7 +6362,8 @@
      "rumbo": 84,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5881,14 +6375,14 @@
    "punto": "Igorre",
    "nombre_visible": "N-240 - Pórtico Igorre",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.158803,
    "lon": -2.771628,
-   "nombre": "Pórtico Tarragona-Bilbo errepidea (BI-3543)",
+   "nombre": "Pórtico BI-3543",
    "tipo": "portico",
-   "via": "Tarragona-Bilbo errepidea",
    "ref": "BI-3543",
    "localidad": "Igorre",
    "fuente": "armado",
@@ -5900,7 +6394,8 @@
      "rumbo": 1,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5911,7 +6406,8 @@
    "via_visible": "BI-3543",
    "punto": "Igorre",
    "nombre_visible": "BI-3543 - Pórtico Igorre",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.167533,
@@ -5930,7 +6426,8 @@
      "n": 1,
      "rumbo": 85,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5941,7 +6438,44 @@
    "via_visible": "AP-8",
    "punto": "Berriz",
    "nombre_visible": "AP-8 - Peaje Berriz",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.168595,
+   "lon": -2.065483,
+   "nombre": "Pórtico cerca de Irura",
+   "tipo": "portico",
+   "localidad": "Irura",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.168561,
+     "lon": -2.065644,
+     "n": 1,
+     "rumbo": 69,
+     "ancho": 3.5
+    },
+    {
+     "lat": 43.168629,
+     "lon": -2.065322,
+     "n": 1,
+     "rumbo": 310,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 13.6
+   },
+   "pais": "ES",
+   "via_visible": "Iparraldeko autobia",
+   "punto": "Irura",
+   "nombre_visible": "Iparraldeko autobia - Pórtico Irura",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.168552,
@@ -5964,7 +6498,8 @@
      "n": 1,
      "rumbo": 288,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 43.168947,
@@ -5972,7 +6507,8 @@
      "n": 1,
      "rumbo": 311,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5987,7 +6523,8 @@
    "via_visible": "AP-8",
    "punto": "Matiena",
    "nombre_visible": "AP-8 - Peaje Matiena",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.171145,
@@ -6006,7 +6543,8 @@
      "rumbo": 342,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6018,12 +6556,13 @@
    "punto": "Igorre",
    "nombre_visible": "N-240 - Pórtico Igorre",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.176258,
    "lon": -2.514121,
-   "nombre": "Peaje Bizkaiko Golkoko Autobidea (AP-8)",
+   "nombre": "Peaje Bizkaiko Golkoko Autobidea (AP-8) (2)",
    "tipo": "cabina",
    "via": "Bizkaiko Golkoko Autobidea",
    "ref": "AP-8",
@@ -6052,7 +6591,35 @@
    "via_visible": "AP-8",
    "punto": "Ermua",
    "nombre_visible": "AP-8 - Peaje Ermua",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.176566,
+   "lon": -2.05578,
+   "nombre": "Pórtico cerca de Villabona",
+   "tipo": "portico",
+   "localidad": "Villabona",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.176566,
+     "lon": -2.05578,
+     "n": 1,
+     "rumbo": 43,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "Iparraldeko autobia",
+   "punto": "Villabona",
+   "nombre_visible": "Iparraldeko autobia - Pórtico Villabona",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.17833,
@@ -6068,7 +6635,8 @@
      "lon": -2.642988,
      "n": 5,
      "rumbo": 346,
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 43.178411,
@@ -6076,14 +6644,16 @@
      "n": 3,
      "rumbo": 7,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 43.17842,
      "lon": -2.642003,
      "n": 5,
      "rumbo": 188,
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 43.178698,
@@ -6091,7 +6661,8 @@
      "n": 5,
      "rumbo": 166,
      "tipo": "SALIDA",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": 43.17969,
@@ -6099,7 +6670,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.179858,
@@ -6107,7 +6679,8 @@
      "n": 1,
      "rumbo": 282,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6122,7 +6695,8 @@
    "via_visible": "AP-8",
    "punto": "Durango",
    "nombre_visible": "AP-8 - Peaje Durango",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 43.186557,
@@ -6141,7 +6715,8 @@
      "rumbo": 178,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6153,7 +6728,8 @@
    "punto": "Igorre",
    "nombre_visible": "N-240 - Pórtico Igorre",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.190275,
@@ -6180,7 +6756,8 @@
    "via_visible": "AP-68",
    "punto": "Ugao-Miraballes",
    "nombre_visible": "AP-68 - Peaje Ugao-Miraballes",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 43.190558,
@@ -6206,7 +6783,37 @@
    "via_visible": "AP-8",
    "punto": "Eibar-Soraluze",
    "nombre_visible": "AP-8 - Peaje Eibar-Soraluze",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.19624,
+   "lon": -2.048208,
+   "nombre": "Pórtico cerca de Aduna",
+   "tipo": "portico",
+   "localidad": "Aduna",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.19624,
+     "lon": -2.048208,
+     "n": 1,
+     "rumbo": 275,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "Iparraldeko autobia",
+   "punto": "Aduna",
+   "nombre_visible": "Iparraldeko autobia - Pórtico Aduna",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.201118,
@@ -6234,7 +6841,8 @@
    "via_visible": "AP-68",
    "punto": "Arrigorriaga",
    "nombre_visible": "AP-68 - Peaje Arrigorriaga",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "MIXED"
   },
   {
    "lat": 43.20672,
@@ -6252,7 +6860,8 @@
      "rumbo": 266,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6263,7 +6872,8 @@
    "via_visible": "BI-3526",
    "punto": "Lemoa",
    "nombre_visible": "BI-3526 - Pórtico Lemoa",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.209447,
@@ -6288,7 +6898,8 @@
    "via_visible": "Iparraldeko autobia",
    "punto": "Vehiculos pesados",
    "nombre_visible": "Iparraldeko autobia - Pórtico Vehiculos pesados",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": 43.210684,
@@ -6307,7 +6918,8 @@
      "rumbo": 153,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6318,17 +6930,17 @@
    "via_visible": "N-240",
    "punto": "Bedia",
    "nombre_visible": "N-240 - Pórtico Bedia",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
-   "lat": 43.216313,
-   "lon": -2.024641,
-   "nombre": "Pórtico Nafarroa-Gipuzkoa autobidea (N-I)",
+   "lat": 43.216329,
+   "lon": -2.024574,
+   "nombre": "Peaje Vehiculos pesados",
    "tipo": "portico",
    "via": "Nafarroa-Gipuzkoa autobidea",
    "ref": "N-I",
-   "localidad": "Andoain",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": 43.216296,
@@ -6336,7 +6948,8 @@
      "n": 1,
      "rumbo": 160,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 43.216329,
@@ -6344,7 +6957,1495 @@
      "n": 1,
      "rumbo": 340,
      "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.220186,
+     "lon": -2.024479,
+     "n": 1,
+     "rumbo": 311,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 141,
+    "centro_plaza": [
+     43.217604,
+     -2.024587
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "N-I",
+   "punto": "Vehiculos pesados",
+   "nombre_visible": "N-I - Pórtico Vehiculos pesados",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.220746,
+   "lon": -2.815635,
+   "nombre": "Pórtico Bidezabal kalea (N-240)",
+   "tipo": "portico",
+   "via": "Bidezabal kalea",
+   "ref": "N-240",
+   "localidad": "Usansolo",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.220746,
+     "lon": -2.815635,
+     "n": 1,
+     "rumbo": 155,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "N-240",
+   "punto": "Usansolo",
+   "nombre_visible": "N-240 - Pórtico Usansolo",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.22474,
+   "lon": -2.02469,
+   "nombre": "Peaje Vehiculos pesados",
+   "tipo": "portico",
+   "via": "Buruntza auzoa",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.22474,
+     "lon": -2.02469,
+     "n": 1,
+     "rumbo": 243,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.226395,
+     "lon": -2.024027,
+     "n": 1,
+     "rumbo": 299,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 95,
+    "centro_plaza": [
+     43.225567,
+     -2.024359
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "Buruntza auzoa",
+   "punto": "Vehiculos pesados",
+   "nombre_visible": "Buruntza auzoa - Pórtico Vehiculos pesados",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.230564,
+   "lon": -2.402135,
+   "nombre": "Peaje Kantauriko autobidea (AP-1)",
+   "tipo": "cabina",
+   "via": "Kantauriko autobidea",
+   "ref": "AP-1;AP-8",
+   "localidad": "Elgoibar",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.230558,
+     "lon": -2.402195,
+     "n": 3,
+     "rumbo": 173,
+     "ancho": 10.5
+    },
+    {
+     "lat": 43.230574,
+     "lon": -2.402045,
+     "n": 2,
+     "rumbo": 353,
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 4.9
+   },
+   "pais": "ES",
+   "via_visible": "AP-1",
+   "punto": "Elgoibar",
+   "nombre_visible": "AP-1 - Peaje Elgoibar",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.231394,
+   "lon": -2.752966,
+   "nombre": "Peaje Bizkaiko Golkoko Autobidea (AP-8)",
+   "tipo": "cabina",
+   "via": "Bizkaiko Golkoko Autobidea",
+   "ref": "AP-8",
+   "localidad": "Amorebieta",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.231394,
+     "lon": -2.752966,
+     "n": 4,
+     "rumbo": 114,
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 43.231451,
+     "lon": -2.752571,
+     "n": 4,
+     "rumbo": 293,
+     "tipo": "ENTRADA",
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 16,
+    "centro_plaza": [
+     43.231423,
+     -2.752769
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AP-8",
+   "punto": "Amorebieta",
+   "nombre_visible": "AP-8 - Peaje Amorebieta",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.236999,
+   "lon": -2.943815,
+   "nombre": "Larraskitu",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.236999,
+     "lon": -2.943815,
+     "n": 1,
+     "rumbo": 84,
      "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "AP-8",
+   "punto": "Larraskitu",
+   "nombre_visible": "AP-8 - Peaje Larraskitu",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.244857,
+   "lon": -8.669576,
+   "nombre": "Peaxe AG-55 Saída 29 Carballo (Leste)",
+   "tipo": "cabina",
+   "via": "Autoestrada da Costa da Morte",
+   "ref": "AG-55",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.244857,
+     "lon": -8.669576,
+     "n": 5,
+     "rumbo": 282,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "AG-55",
+   "punto": "Peaxe AG-55 Saída 29 Carballo (Leste)",
+   "nombre_visible": "AG-55 - Peaje Peaxe AG-55 Saída 29 Carballo (Leste)",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.24748,
+   "lon": -2.02061,
+   "nombre": "Pórtico cerca de Lasarte-Oria",
+   "tipo": "portico",
+   "localidad": "Lasarte-Oria",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.24748,
+     "lon": -2.02061,
+     "n": 1,
+     "rumbo": 17,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "punto": "Lasarte-Oria",
+   "nombre_visible": "Pórtico Lasarte-Oria",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.253209,
+   "lon": -8.609454,
+   "nombre": "Peaxe da Laracha Saída 22",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.253181,
+     "lon": -8.609527,
+     "n": 2,
+     "rumbo": 191,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.253237,
+     "lon": -8.609382,
+     "n": 2,
+     "rumbo": 9,
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 6.6
+   },
+   "pais": "ES",
+   "punto": "Peaxe da Laracha Saída 22",
+   "nombre_visible": "Peaje Peaxe da Laracha Saída 22",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.253526,
+   "lon": -2.971676,
+   "nombre": "Peaje del Kadagua",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.253468,
+     "lon": -2.971577,
+     "n": 1,
+     "rumbo": 41,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.253533,
+     "lon": -2.971676,
+     "n": 1
+    },
+    {
+     "lat": 43.253577,
+     "lon": -2.971775,
+     "n": 1,
+     "rumbo": 218,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.8
+   },
+   "pais": "ES",
+   "via_visible": "BI-636",
+   "punto": "del Kadagua",
+   "nombre_visible": "BI-636 - Peaje del Kadagua",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.257933,
+   "lon": -2.928821,
+   "nombre": "Peaje Mesedeetako kaia",
+   "tipo": "cabina",
+   "via": "Mesedeetako kaia",
+   "localidad": "Bilbao",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.257933,
+     "lon": -2.928821,
+     "n": 1,
+     "rumbo": 42,
+     "doble": true,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "Mesedeetako kaia",
+   "punto": "Bilbao",
+   "nombre_visible": "Mesedeetako kaia - Peaje Bilbao",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.263838,
+   "lon": -2.01768,
+   "nombre": "Pórtico Iparraldeko autobia (N-I) (3)",
+   "tipo": "portico",
+   "via": "Iparraldeko autobia",
+   "ref": "N-I",
+   "localidad": "Lasarte-Oria",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.263826,
+     "lon": -2.01761,
+     "n": 1,
+     "rumbo": 12,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.26385,
+     "lon": -2.017751,
+     "n": 1,
+     "rumbo": 191,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 5.8
+   },
+   "pais": "ES",
+   "via_visible": "N-I",
+   "punto": "Lasarte-Oria",
+   "nombre_visible": "N-I - Pórtico Lasarte-Oria",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.265362,
+   "lon": -8.539589,
+   "nombre": "Peaje Paiosaco Salida 17",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.265332,
+     "lon": -8.539545,
+     "n": 1,
+     "rumbo": 92,
+     "ancho": 3.5
+    },
+    {
+     "lat": 43.265391,
+     "lon": -8.539634,
+     "n": 1,
+     "rumbo": 269,
+     "ancho": 3.5
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 4.9
+   },
+   "pais": "ES",
+   "via_visible": "AG-55",
+   "punto": "Paiosaco Salida 17",
+   "nombre_visible": "AG-55 - Peaje Paiosaco Salida 17",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.267525,
+   "lon": -2.272731,
+   "nombre": "Peaje Kantauriko autobidea (AP-1) (2)",
+   "tipo": "cabina",
+   "via": "Kantauriko autobidea",
+   "ref": "AP-1;AP-8",
+   "localidad": "Aizarnazabal",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.267509,
+     "lon": -2.272675,
+     "n": 1,
+     "rumbo": 21,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 43.267541,
+     "lon": -2.272788,
+     "n": 1,
+     "rumbo": 201,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 4.9
+   },
+   "pais": "ES",
+   "via_visible": "AP-1",
+   "punto": "Aizarnazabal",
+   "nombre_visible": "AP-1 - Peaje Aizarnazabal",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.269427,
+   "lon": -5.800263,
+   "nombre": "Peaje Carretera Gijón a Puerto de Sevilla (N-630) km 45",
+   "tipo": "cabina",
+   "via": "Carretera Gijón a Puerto de Sevilla",
+   "ref": "N-630",
+   "km": "45",
+   "localidad": "Mieres del Camín",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.269427,
+     "lon": -5.800263,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "N-630",
+   "punto": "Mieres del Camín",
+   "nombre_visible": "N-630 - Peaje Mieres del Camín",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.274504,
+   "lon": -8.254498,
+   "nombre": "Macenda",
+   "tipo": "cabina",
+   "via": "AP-9M Autoestrada do Atlántico",
+   "ref": "AP-9M",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.274463,
+     "lon": -8.254563,
+     "n": 1,
+     "rumbo": 111,
+     "ancho": 17.5
+    },
+    {
+     "lat": 43.274475,
+     "lon": -8.254431,
+     "n": 1
+    },
+    {
+     "lat": 43.274576,
+     "lon": -8.254501,
+     "n": 1,
+     "rumbo": 290,
+     "ancho": 17.5
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 6.3
+   },
+   "pais": "ES",
+   "via_visible": "AP-9M",
+   "punto": "Macenda",
+   "nombre_visible": "AP-9M - Peaje Macenda",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.276228,
+   "lon": -8.52743,
+   "nombre": "Peaxe Paiosaco-Arteixo",
+   "tipo": "cabina",
+   "via": "Autoestrada da Costa da Morte",
+   "ref": "AG-55",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.276228,
+     "lon": -8.52743,
+     "n": 5,
+     "rumbo": 34,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "AG-55",
+   "punto": "Peaxe Paiosaco-Arteixo",
+   "nombre_visible": "AG-55 - Peaje Peaxe Paiosaco-Arteixo",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.279792,
+   "lon": -2.159027,
+   "nombre": "Zarautz",
+   "tipo": "cabina",
+   "via": "Kantauriko autobidea",
+   "ref": "AP-1",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.279324,
+     "lon": -2.159141,
+     "n": 2,
+     "rumbo": 101,
+     "ancho": 21.0
+    },
+    {
+     "lat": 43.279792,
+     "lon": -2.159027,
+     "n": 2,
+     "rumbo": 281,
+     "ancho": 21.0
+    },
+    {
+     "lat": 43.280685,
+     "lon": -2.156717,
+     "n": 1,
+     "rumbo": 181,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.280685,
+     "lon": -2.156636,
+     "n": 1,
+     "rumbo": 3,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 62,
+    "centro_plaza": [
+     43.279934,
+     -2.158282
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AP-1",
+   "punto": "Zarautz",
+   "nombre_visible": "AP-1 - Peaje Zarautz",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.282105,
+   "lon": -2.110765,
+   "nombre": "Peaje Kantauriko autobidea (DO) km 13",
+   "tipo": "cabina",
+   "via": "Kantauriko autobidea",
+   "ref": "DO",
+   "km": "13",
+   "localidad": "Orio",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.282063,
+     "lon": -2.110743,
+     "n": 2,
+     "rumbo": 70,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.282148,
+     "lon": -2.110787,
+     "n": 2,
+     "rumbo": 251,
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 5.0
+   },
+   "pais": "ES",
+   "via_visible": "DO",
+   "punto": "Orio",
+   "nombre_visible": "DO - Peaje Orio",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.283242,
+   "lon": -8.27376,
+   "nombre": "Cecebre",
+   "tipo": "cabina",
+   "via": "Autoestrada do Atlántico",
+   "ref": "AP-9SF",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.283002,
+     "lon": -8.273237,
+     "n": 1
+    },
+    {
+     "lat": 43.283242,
+     "lon": -8.27376,
+     "n": 2,
+     "rumbo": 314,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 17,
+    "centro_plaza": [
+     43.283162,
+     -8.273586
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AP-9SF",
+   "punto": "Cecebre",
+   "nombre_visible": "AP-9SF - Peaje Cecebre",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.284038,
+   "lon": -2.328448,
+   "nombre": "Peaje N-634-D",
+   "tipo": "cabina",
+   "ref": "N-634-D",
+   "localidad": "Deba",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.284008,
+     "lon": -2.328445,
+     "n": 1,
+     "rumbo": 93,
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 43.284068,
+     "lon": -2.32845,
+     "n": 1,
+     "rumbo": 270,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 3.3
+   },
+   "pais": "ES",
+   "via_visible": "N-634-D",
+   "punto": "Deba",
+   "nombre_visible": "N-634-D - Peaje Deba",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.285344,
+   "lon": -2.936127,
+   "nombre": "Peaje BI-626",
+   "tipo": "cabina",
+   "ref": "BI-626",
+   "localidad": "Sondika",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.285344,
+     "lon": -2.936127,
+     "n": 2,
+     "rumbo": 128,
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 43.285615,
+     "lon": -2.93602,
+     "n": 2,
+     "rumbo": 308,
+     "ancho": 10.5
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 16,
+    "centro_plaza": [
+     43.285479,
+     -2.936073
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "BI-626",
+   "punto": "Sondika",
+   "nombre_visible": "BI-626 - Peaje Sondika",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.292417,
+   "lon": -3.020517,
+   "nombre": "Peaje de Ugarte",
+   "tipo": "cabina",
+   "via": "Supersur",
+   "ref": "AP-8",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.292417,
+     "lon": -3.020517,
+     "n": 2,
+     "rumbo": 335,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "AP-8",
+   "punto": "de Ugarte",
+   "nombre_visible": "AP-8 - Peaje de Ugarte",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.294005,
+   "lon": -8.257413,
+   "nombre": "Guísamo",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.293978,
+     "lon": -8.25754,
+     "n": 1
+    },
+    {
+     "lat": 43.293986,
+     "lon": -8.257278,
+     "n": 1,
+     "rumbo": 34,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 43.294052,
+     "lon": -8.257421,
+     "n": 1,
+     "rumbo": 213,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 5.2
+   },
+   "pais": "ES",
+   "punto": "Guísamo",
+   "nombre_visible": "Peaje Guísamo",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.294473,
+   "lon": -8.280222,
+   "nombre": "Guísamo Semi-Troncal",
+   "tipo": "cabina",
+   "via": "Autoestrada do Atlántico",
+   "ref": "AP-9F",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.294423,
+     "lon": -8.280023,
+     "n": 1
+    },
+    {
+     "lat": 43.294497,
+     "lon": -8.280322,
+     "n": 2,
+     "rumbo": 231,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 8.5
+   },
+   "pais": "ES",
+   "via_visible": "AP-9F",
+   "punto": "Guísamo Semi-Troncal",
+   "nombre_visible": "AP-9F - Peaje Guísamo Semi-Troncal",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.302431,
+   "lon": -3.024535,
+   "nombre": "Peaje de Trapagaran",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.302431,
+     "lon": -3.024535,
+     "n": 1,
+     "rumbo": 157,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "A-8",
+   "punto": "de Trapagaran",
+   "nombre_visible": "A-8 - Peaje de Trapagaran",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.302713,
+   "lon": -8.254814,
+   "nombre": "Santa Marta",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.302666,
+     "lon": -8.254851,
+     "n": 1,
+     "rumbo": 159,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 43.302698,
+     "lon": -8.254746,
+     "n": 1,
+     "rumbo": 340,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.302775,
+     "lon": -8.254845,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 5.8
+   },
+   "pais": "ES",
+   "punto": "Santa Marta",
+   "nombre_visible": "Peaje Santa Marta",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.303492,
+   "lon": -8.314726,
+   "nombre": "Pórtico Vía Ártabra (AG-13)",
+   "tipo": "portico",
+   "via": "Vía Ártabra",
+   "ref": "AG-13",
+   "localidad": "Cambre",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.303492,
+     "lon": -8.314726,
+     "n": 5,
+     "rumbo": 80,
+     "ancho": 17.5
+    },
+    {
+     "lat": 43.303781,
+     "lon": -8.314834,
+     "n": 5,
+     "rumbo": 266,
+     "ancho": 17.5
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 17,
+    "centro_plaza": [
+     43.303636,
+     -8.31478
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AG-13",
+   "punto": "Cambre",
+   "nombre_visible": "AG-13 - Pórtico Cambre",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.304857,
+   "lon": -2.904089,
+   "nombre": "Peaje Irteerak",
+   "tipo": "cabina",
+   "via": "Irteerak",
+   "localidad": "Sondika",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.304857,
+     "lon": -2.904089,
+     "n": 1,
+     "rumbo": 117,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.306241,
+     "lon": -2.907778,
+     "n": 1,
+     "rumbo": 127,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 168,
+    "centro_plaza": [
+     43.305549,
+     -2.905933
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "Irteerak",
+   "punto": "Sondika",
+   "nombre_visible": "Irteerak - Peaje Sondika",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.306596,
+   "lon": -1.883715,
+   "nombre": "Peaje AP-1 / AP-8 km 5",
+   "tipo": "cabina",
+   "via": "AP-1 / AP-8",
+   "ref": "AP-1;AP-8",
+   "km": "5",
+   "localidad": "Errenteria",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.306327,
+     "lon": -1.8836,
+     "n": 3,
+     "rumbo": 7,
+     "ancho": 10.5
+    },
+    {
+     "lat": 43.306596,
+     "lon": -1.883715,
+     "n": 3,
+     "rumbo": 190,
+     "ancho": 10.5
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 16,
+    "centro_plaza": [
+     43.306462,
+     -1.883657
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AP-1",
+   "punto": "Errenteria",
+   "nombre_visible": "AP-1 - Peaje Errenteria",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.314043,
+   "lon": -3.045249,
+   "nombre": "Peaje de Santurtzi",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.314043,
+     "lon": -3.045249,
+     "n": 1,
+     "rumbo": 89,
+     "ancho": 3.5
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "punto": "de Santurtzi",
+   "nombre_visible": "Peaje de Santurtzi",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.318355,
+   "lon": -2.011726,
+   "nombre": "Peaje Itsasargiko pasealekua",
+   "tipo": "cabina",
+   "via": "Itsasargiko pasealekua",
+   "localidad": "Donostia / San Sebastián",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.318355,
+     "lon": -2.011726,
+     "n": 1,
+     "rumbo": 54,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.321328,
+     "lon": -2.008355,
+     "n": 1,
+     "rumbo": 215,
+     "doble": true,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 214,
+    "centro_plaza": [
+     43.319841,
+     -2.01004
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "Itsasargiko pasealekua",
+   "punto": "Donostia / San Sebastián",
+   "nombre_visible": "Itsasargiko pasealekua - Peaje Donostia / San Sebastián",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.318579,
+   "lon": -1.833243,
+   "nombre": "Peaje Bizkaiko Golkoko Autobidea (AP-1) km 8",
+   "tipo": "cabina",
+   "via": "Bizkaiko Golkoko Autobidea",
+   "ref": "AP-1",
+   "km": "8",
+   "localidad": "Oiartzun",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.318491,
+     "lon": -1.836409,
+     "n": 1,
+     "rumbo": 77,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.318579,
+     "lon": -1.833243,
+     "n": 1,
+     "rumbo": 101,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.318657,
+     "lon": -1.836458,
+     "n": 1,
+     "rumbo": 259,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.321157,
+     "lon": -1.832318,
+     "n": 1,
+     "rumbo": 178,
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
+    },
+    {
+     "lat": 43.321169,
+     "lon": -1.832188,
+     "n": 1,
+     "rumbo": 358,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 43.321917,
+     "lon": -1.831661,
+     "n": 1,
+     "rumbo": 193,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 161,
+    "centro_plaza": [
+     43.319995,
+     -1.833713
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AP-1",
+   "punto": "Oiartzun",
+   "nombre_visible": "AP-1 - Peaje Oiartzun",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.326654,
+   "lon": -8.461742,
+   "nombre": "Peaje Autoestrada da Costa da Morte (AG-55)",
+   "tipo": "cabina",
+   "via": "Autoestrada da Costa da Morte",
+   "ref": "AG-55",
+   "localidad": "Pastoriza",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.326605,
+     "lon": -8.461584,
+     "n": 5,
+     "rumbo": 42,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.326703,
+     "lon": -8.461901,
+     "n": 5,
+     "rumbo": 222,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 13.9
+   },
+   "pais": "ES",
+   "via_visible": "AG-55",
+   "punto": "Pastoriza",
+   "nombre_visible": "AG-55 - Peaje Pastoriza",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.342981,
+   "lon": -3.141566,
+   "nombre": "Pórtico Kantauriko autobia (A-8)",
+   "tipo": "portico",
+   "via": "Kantauriko autobia",
+   "ref": "A-8",
+   "localidad": "Muskiz",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.34292,
+     "lon": -3.141569,
+     "n": 1,
+     "rumbo": 96,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 43.343042,
+     "lon": -3.141563,
+     "n": 1,
+     "rumbo": 276,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 6.7
+   },
+   "pais": "ES",
+   "via_visible": "A-8",
+   "punto": "Muskiz",
+   "nombre_visible": "A-8 - Pórtico Muskiz",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": 43.349566,
+   "lon": -3.855972,
+   "nombre": "Peaje cerca de Villanueva de Villaescusa",
+   "tipo": "cabina",
+   "localidad": "Villanueva de Villaescusa",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.349566,
+     "lon": -3.855972,
+     "n": 4,
+     "rumbo": 99,
+     "ancho": 14.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "punto": "Villanueva de Villaescusa",
+   "nombre_visible": "Peaje Villanueva de Villaescusa",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.351228,
+   "lon": -8.204456,
+   "nombre": "Miño",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.350563,
+     "lon": -8.202691,
+     "n": 1
+    },
+    {
+     "lat": 43.350564,
+     "lon": -8.202694,
+     "n": 1,
+     "rumbo": 42,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 43.351053,
+     "lon": -8.204432,
+     "n": 1
+    },
+    {
+     "lat": 43.351104,
+     "lon": -8.204487,
+     "n": 1,
+     "rumbo": 100,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.351228,
+     "lon": -8.204456,
+     "n": 2,
+     "rumbo": 279,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 47,
+    "centro_plaza": [
+     43.350957,
+     -8.20387
+    ]
+   },
+   "pais": "ES",
+   "punto": "Miño",
+   "nombre_visible": "Peaje Miño",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.358768,
+   "lon": -3.819915,
+   "nombre": "Peaje Calle Vía (CA-408)",
+   "tipo": "cabina",
+   "via": "Calle Vía",
+   "ref": "CA-408",
+   "localidad": "La Helguera",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.358582,
+     "lon": -3.821988,
+     "n": 2,
+     "rumbo": 15,
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
+    },
+    {
+     "lat": 43.358768,
+     "lon": -3.819915,
+     "n": 3,
+     "rumbo": 354,
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 68,
+    "centro_plaza": [
+     43.358694,
+     -3.820744
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "CA-408",
+   "punto": "La Helguera",
+   "nombre_visible": "CA-408 - Peaje La Helguera",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.358744,
+   "lon": -8.396719,
+   "nombre": "Peaje cerca de A Coruña",
+   "tipo": "cabina",
+   "localidad": "A Coruña",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.358744,
+     "lon": -8.396719,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "punto": "A Coruña",
+   "nombre_visible": "Peaje A Coruña",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.414436,
+   "lon": -8.157509,
+   "nombre": "Cabanas",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.41437,
+     "lon": -8.157492,
+     "n": 1,
+     "rumbo": 39,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": 43.414419,
+     "lon": -8.157576,
+     "n": 1,
+     "rumbo": 218,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": 43.41452,
+     "lon": -8.157459,
+     "n": 1
     }
    ],
    "posicion": {
@@ -6352,10 +8453,174 @@
     "distancia_m": 5.7
    },
    "pais": "ES",
-   "via_visible": "N-I",
-   "punto": "Andoain",
-   "nombre_visible": "N-I - Pórtico Andoain",
-   "confianza": "media"
+   "via_visible": "AP-9F",
+   "punto": "Cabanas",
+   "nombre_visible": "AP-9F - Peaje Cabanas",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.432597,
+   "lon": -3.830219,
+   "nombre": "Peaje cerca de Maliaño",
+   "tipo": "cabina",
+   "localidad": "Maliaño",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.432597,
+     "lon": -3.830219,
+     "n": 2
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "punto": "Maliaño",
+   "nombre_visible": "Peaje Maliaño",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.440796,
+   "lon": -3.865448,
+   "nombre": "Peaje Calle de Joaquín Salas (CA-306)",
+   "tipo": "cabina",
+   "via": "Calle de Joaquín Salas",
+   "ref": "CA-306",
+   "localidad": "Peñacastillo",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.440759,
+     "lon": -3.865386,
+     "n": 1,
+     "rumbo": 49,
+     "ancho": 7.0
+    },
+    {
+     "lat": 43.440833,
+     "lon": -3.865509,
+     "n": 1,
+     "rumbo": 223,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 6.4
+   },
+   "pais": "ES",
+   "via_visible": "CA-306",
+   "punto": "Peñacastillo",
+   "nombre_visible": "CA-306 - Peaje Peñacastillo",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.441539,
+   "lon": -3.831741,
+   "nombre": "Peaje Autovía Cantabria - Meseta (A-67) km 208",
+   "tipo": "cabina",
+   "via": "Autovía Cantabria - Meseta",
+   "ref": "A-67",
+   "km": "208",
+   "localidad": "Maliaño",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.441528,
+     "lon": -3.831679,
+     "n": 1,
+     "rumbo": 18,
+     "ancho": 10.5
+    },
+    {
+     "lat": 43.441549,
+     "lon": -3.831803,
+     "n": 1,
+     "rumbo": 197,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 5.1
+   },
+   "pais": "ES",
+   "via_visible": "Autovía Cantabria - Meseta",
+   "punto": "Maliaño",
+   "nombre_visible": "Autovía Cantabria - Meseta - Peaje Maliaño",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.442199,
+   "lon": -8.17166,
+   "nombre": "Vilar do Colo",
+   "tipo": "cabina",
+   "via": "Autoestrada do Atlántico",
+   "ref": "AP-9F",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.442199,
+     "lon": -8.17166,
+     "n": 1
+    },
+    {
+     "lat": 43.442445,
+     "lon": -8.172086,
+     "n": 1,
+     "rumbo": 336,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 22,
+    "centro_plaza": [
+     43.442322,
+     -8.171873
+    ]
+   },
+   "pais": "ES",
+   "via_visible": "AP-9F",
+   "punto": "Vilar do Colo",
+   "nombre_visible": "AP-9F - Peaje Vilar do Colo",
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": 43.454762,
+   "lon": -3.811477,
+   "nombre": "Peaje Calle del Marqués de la Hermida km 9",
+   "tipo": "cabina",
+   "via": "Calle del Marqués de la Hermida",
+   "km": "9",
+   "localidad": "Santander",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 43.454762,
+     "lon": -3.811477,
+     "n": 4
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "ES",
+   "via_visible": "Calle del Marqués de la Hermida",
+   "punto": "Santander",
+   "nombre_visible": "Calle del Marqués de la Hermida - Peaje Santander",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
  "excluidas": [
@@ -6461,12 +8726,43 @@
     "distancia_m": 0.0
    },
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
+  },
+  {
+   "lat": 43.358932,
+   "lon": -5.855308,
+   "nombre": "Acceso peatonal Parking de Llamaquique",
+   "tipo": "cabina",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": 43.357819,
+     "lon": -5.852293,
+     "n": 1
+    },
+    {
+     "lat": 43.358867,
+     "lon": -5.856298,
+     "n": 1
+    },
+    {
+     "lat": 43.358932,
+     "lon": -5.855308,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 70,
+    "centro_plaza": [
+     43.35854,
+     -5.854633
+    ]
+   },
+   "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-11-08T02:42Z",
+ "generado": "2026-12-15T01:25Z",
  "alertas": [
-  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
-  "Alrededores: falló un lote de 8 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
-  "Alrededores: falló un lote de 8 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
+  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
  ]
 }
