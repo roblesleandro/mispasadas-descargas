@@ -12,7 +12,7 @@
     "FREE_FLOW": 1
    },
    "funcion": {
-    "TRONCAL": 288,
+    "TRONCAL": 289,
     "sin_funcion": 14,
     "SALIDA": 1
    },
@@ -22,15 +22,15 @@
   "confianza_baja": 0,
   "excluidas": 1,
   "tipos_filas": {
-   "CENTRAL": 288,
+   "CENTRAL": 289,
    "SALIDA": 1,
    "ENTRADA": 0,
    "sin_tipo": 14
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 185,
-   "corregidas": 23,
+   "ok": 183,
+   "corregidas": 25,
    "sin_referencia": 0,
    "corrida_anterior": {
     "ok": 207,
@@ -1063,8 +1063,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 4.20024,
-   "lon": -73.721114,
+   "lat": 4.200442,
+   "lon": -73.72101,
    "nombre": "Pipiral",
    "tipo": "cabina",
    "via": "Vía Bogotá - Villavicencio",
@@ -1072,19 +1072,31 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 4.20024,
-     "lon": -73.721114,
-     "n": 2,
-     "rumbo": 120,
-     "doble": true,
+     "lat": 4.200037,
+     "lon": -73.721218,
+     "n": 1,
+     "rumbo": 122,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 4.200442,
+     "lon": -73.72101,
+     "n": 1,
+     "rumbo": 299,
      "tipo": "CENTRAL",
      "ancho": 24.5,
      "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
+    "estado": "corregida",
+    "antes_m": 25,
+    "centro_plaza": [
+     4.20024,
+     -73.721114
+    ]
    },
    "pais": "CO",
    "via_visible": "Vía Bogotá - Villavicencio",
@@ -1207,8 +1219,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 4.269362,
-   "lon": -74.500102,
+   "lat": 4.269297,
+   "lon": -74.500072,
    "nombre": "Peaje Chinauta",
    "tipo": "cabina",
    "via": "Autopista Bogotá Girardot - Boquerón - Fusagasugá",
@@ -1216,27 +1228,31 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 4.269273,
-     "lon": -74.500061,
-     "n": 1,
+     "lat": 4.269297,
+     "lon": -74.500072,
+     "n": 2,
      "rumbo": 68,
      "tipo": "CENTRAL",
      "ancho": 14.0,
      "funcion": "TRONCAL"
     },
     {
-     "lat": 4.269452,
-     "lon": -74.500142,
-     "n": 1,
-     "rumbo": 247,
+     "lat": 4.269554,
+     "lon": -74.500184,
+     "n": 2,
+     "rumbo": 246,
      "tipo": "CENTRAL",
      "ancho": 14.0,
      "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 10.8
+    "estado": "corregida",
+    "antes_m": 15,
+    "centro_plaza": [
+     4.269425,
+     -74.500128
+    ]
    },
    "pais": "CO",
    "via_visible": "Autopista Bogotá Girardot - Boquerón - Fusagasugá",
@@ -7315,6 +7331,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-01T00:42Z",
+ "generado": "2026-12-15T00:11Z",
  "alertas": []
 }
