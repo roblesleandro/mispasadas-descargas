@@ -1,7 +1,7 @@
 {
- "version": "pe-2026-12-10",
+ "version": "pe-2026-12-15",
  "pais": "PE",
- "generado": "2026-12-10T00:44:06+00:00",
+ "generado": "2026-12-15T12:45:52+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "SUTRAN – «Excesos de velocidad detectados por cinemómetros» (datosabiertos.gob.pe): lat/lon de cada detección, no de equipos fijos; desactualizado (2023).",
@@ -51,11 +51,14 @@
    }
   }
  },
- "alertas": [],
+ "alertas": [
+  "PE: no se pudieron leer radares/cámaras de OpenStreetMap (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
+  "PE: Salieron 0 y antes había 58: se mantiene lo anterior."
+ ],
  "radars": [
   {
    "radar_id": "osm-pe-n14330237167",
-   "name": "Carretera Panamericana Sur - Radar",
+   "name": "Carretera Panamericana Sur - Radar (Carretera Panamericana Sur - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.489884,
    "longitude": -76.744753,
@@ -76,12 +79,12 @@
     "reference": "node/14330237167"
    },
    "road_label": "Carretera Panamericana Sur",
-   "display_name": "Carretera Panamericana Sur - Radar",
+   "display_name": "Carretera Panamericana Sur - Radar (Carretera Panamericana Sur - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n3708582634",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.13394,
    "longitude": -77.020379,
@@ -104,12 +107,12 @@
     "reference": "node/3708582634"
    },
    "road_label": "Vía Expresa Luis Fernán Bedoya Reyes",
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n263631700",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.12982,
    "longitude": -77.022567,
@@ -132,12 +135,12 @@
     "reference": "node/263631700"
    },
    "road_label": "Vía Expresa Luis Fernán Bedoya Reyes",
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5873991561",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.116934,
    "longitude": -77.025996,
@@ -160,12 +163,12 @@
     "reference": "node/5873991561"
    },
    "road_label": "Vía Expresa Luis Fernán Bedoya Reyes",
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872093965",
-   "name": "Avenida Del Ejército - Radar",
+   "name": "Avenida Del Ejército - Radar (Avenida Del Ejército - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.115053,
    "longitude": -77.046583,
@@ -188,12 +191,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Del Ejército - Radar",
+   "display_name": "Avenida Del Ejército - Radar (Avenida Del Ejército - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n257943385",
-   "name": "Circuito de Playas - Radar",
+   "name": "Circuito de Playas - Radar (Circuito de Playas - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.104236,
    "longitude": -77.063582,
@@ -218,12 +221,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Circuito de Playas - Radar",
+   "display_name": "Circuito de Playas - Radar (Circuito de Playas - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n9368008281",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.103743,
    "longitude": -77.02759,
@@ -246,12 +249,12 @@
     "reference": "node/9368008281"
    },
    "road_label": "Vía Expresa Luis Fernán Bedoya Reyes",
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872013158",
-   "name": "Avenida General Juan Antonio Pezet - Radar",
+   "name": "Avenida General Juan Antonio Pezet - Radar (Avenida General Juan Antonio Pezet - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.102602,
    "longitude": -77.053331,
@@ -276,12 +279,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida General Juan Antonio Pezet - Radar",
+   "display_name": "Avenida General Juan Antonio Pezet - Radar (Avenida General Juan Antonio Pezet - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872013160",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.100137,
    "longitude": -77.026468,
@@ -302,12 +305,12 @@
     "reference": "node/5872013160"
    },
    "road_label": "Vía Expresa Luis Fernán Bedoya Reyes",
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5873968064",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.094637,
    "longitude": -77.024227,
@@ -330,12 +333,12 @@
     "reference": "node/5873968064"
    },
    "road_label": "Vía Expresa Luis Fernán Bedoya Reyes",
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5873968059",
-   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.092201,
    "longitude": -77.023101,
@@ -360,12 +363,12 @@
    "speed_limit_checked": "2026-11-01",
    "speed_limit_road_class": "motorway",
    "speed_limit_road_kmh": 80,
-   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar",
+   "display_name": "Vía Expresa Luis Fernán Bedoya Reyes - Radar (Vía Expresa Luis Fernán Bedoya Reyes - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872013143",
-   "name": "Avenida Javier Prado Este - Radar",
+   "name": "Avenida Javier Prado Este - Radar (Avenida Javier Prado Este - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.090606,
    "longitude": -77.02089,
@@ -388,12 +391,12 @@
     "reference": "node/5872013143"
    },
    "road_label": "Avenida Javier Prado Este",
-   "display_name": "Avenida Javier Prado Este - Radar",
+   "display_name": "Avenida Javier Prado Este - Radar (Avenida Javier Prado Este - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872438409",
-   "name": "Avenida Javier Prado Este - Radar",
+   "name": "Avenida Javier Prado Este - Radar (Avenida Javier Prado Este - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.088716,
    "longitude": -77.00761,
@@ -414,12 +417,12 @@
     "reference": "node/5872438409"
    },
    "road_label": "Avenida Javier Prado Este",
-   "display_name": "Avenida Javier Prado Este - Radar",
+   "display_name": "Avenida Javier Prado Este - Radar (Avenida Javier Prado Este - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n1727347001",
-   "name": "Avenida Raúl Ferrero - Radar",
+   "name": "Avenida Raúl Ferrero - Radar (Avenida Raúl Ferrero - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.087796,
    "longitude": -76.943993,
@@ -444,12 +447,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Raúl Ferrero - Radar",
+   "display_name": "Avenida Raúl Ferrero - Radar (Avenida Raúl Ferrero - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5873943241",
-   "name": "Avenida Javier Prado Este - Radar",
+   "name": "Avenida Javier Prado Este - Radar (Avenida Javier Prado Este - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.086493,
    "longitude": -76.99271,
@@ -474,12 +477,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Javier Prado Este - Radar",
+   "display_name": "Avenida Javier Prado Este - Radar (Avenida Javier Prado Este - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n2058517409",
-   "name": "Avenida de La Marina - Radar",
+   "name": "Avenida de La Marina - Radar (Avenida de La Marina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.084241,
    "longitude": -77.064837,
@@ -504,12 +507,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida de La Marina - Radar",
+   "display_name": "Avenida de La Marina - Radar (Avenida de La Marina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n411672422",
-   "name": "Alameda del Corregidor - Radar",
+   "name": "Alameda del Corregidor - Radar (Alameda del Corregidor - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.082038,
    "longitude": -76.956929,
@@ -534,12 +537,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Alameda del Corregidor - Radar",
+   "display_name": "Alameda del Corregidor - Radar (Alameda del Corregidor - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n13481095297",
-   "name": "Avenida Paseo de la República - Radar",
+   "name": "Avenida Paseo de la República - Radar (Avenida Paseo de la República - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.071113,
    "longitude": -77.031416,
@@ -562,12 +565,12 @@
     "reference": "node/13481095297"
    },
    "road_label": "Avenida Paseo de la República",
-   "display_name": "Avenida Paseo de la República - Radar",
+   "display_name": "Avenida Paseo de la República - Radar (Avenida Paseo de la República - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n6110043470",
-   "name": "Avenida de La Marina - Radar",
+   "name": "Avenida de La Marina - Radar (Avenida de La Marina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.070996,
    "longitude": -77.107578,
@@ -592,12 +595,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida de La Marina - Radar",
+   "display_name": "Avenida de La Marina - Radar (Avenida de La Marina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n6110037268",
-   "name": "Avenida de La Marina - Radar",
+   "name": "Avenida de La Marina - Radar (Avenida de La Marina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.068028,
    "longitude": -77.115194,
@@ -622,12 +625,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida de La Marina - Radar",
+   "display_name": "Avenida de La Marina - Radar (Avenida de La Marina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872388778",
-   "name": "Avenida República de Venezuela - Radar",
+   "name": "Avenida República de Venezuela - Radar (Avenida República de Venezuela - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.064424,
    "longitude": -77.113678,
@@ -652,12 +655,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Venezuela - Radar",
+   "display_name": "Avenida República de Venezuela - Radar (Avenida República de Venezuela - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872396529",
-   "name": "Avenida República de Venezuela - Radar",
+   "name": "Avenida República de Venezuela - Radar (Avenida República de Venezuela - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.062719,
    "longitude": -77.099794,
@@ -680,12 +683,12 @@
     "reference": "node/5872396529"
    },
    "road_label": "Avenida República de Venezuela",
-   "display_name": "Avenida República de Venezuela - Radar",
+   "display_name": "Avenida República de Venezuela - Radar (Avenida República de Venezuela - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n6110032458",
-   "name": "Avenida Elmer Faucett - Radar",
+   "name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.062074,
    "longitude": -77.097271,
@@ -710,12 +713,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Elmer Faucett - Radar",
+   "display_name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872155399",
-   "name": "Avenida Sáenz Peña - Radar",
+   "name": "Avenida Sáenz Peña - Radar (Avenida Sáenz Peña - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.060585,
    "longitude": -77.140416,
@@ -738,12 +741,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Sáenz Peña - Radar",
+   "display_name": "Avenida Sáenz Peña - Radar (Avenida Sáenz Peña - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872202180",
-   "name": "Avenida Guardia Chalaca - Radar",
+   "name": "Avenida Guardia Chalaca - Radar (Avenida Guardia Chalaca - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.059786,
    "longitude": -77.126824,
@@ -768,12 +771,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Guardia Chalaca - Radar",
+   "display_name": "Avenida Guardia Chalaca - Radar (Avenida Guardia Chalaca - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872285704",
-   "name": "Avenida Óscar Raimundo Benavides - Radar",
+   "name": "Avenida Óscar Raimundo Benavides - Radar (Avenida Óscar Raimundo Benavides - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.05602,
    "longitude": -77.110613,
@@ -798,12 +801,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Óscar Raimundo Benavides - Radar",
+   "display_name": "Avenida Óscar Raimundo Benavides - Radar (Avenida Óscar Raimundo Benavides - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872293661",
-   "name": "Avenida Óscar Raimundo Benavides - Radar",
+   "name": "Avenida Óscar Raimundo Benavides - Radar (Avenida Óscar Raimundo Benavides - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.055915,
    "longitude": -77.109636,
@@ -828,12 +831,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Óscar Raimundo Benavides - Radar",
+   "display_name": "Avenida Óscar Raimundo Benavides - Radar (Avenida Óscar Raimundo Benavides - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n3023423293",
-   "name": "Avenida República de Venezuela - Radar",
+   "name": "Avenida República de Venezuela - Radar (Avenida República de Venezuela - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.054896,
    "longitude": -77.046976,
@@ -858,12 +861,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Venezuela - Radar",
+   "display_name": "Avenida República de Venezuela - Radar (Avenida República de Venezuela - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872266477",
-   "name": "Avenida Óscar Raimundo Benavides - Radar",
+   "name": "Avenida Óscar Raimundo Benavides - Radar (Avenida Óscar Raimundo Benavides - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.052462,
    "longitude": -77.091615,
@@ -888,12 +891,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Óscar Raimundo Benavides - Radar",
+   "display_name": "Avenida Óscar Raimundo Benavides - Radar (Avenida Óscar Raimundo Benavides - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872328141",
-   "name": "Avenida República de Argentina - Radar",
+   "name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.05143,
    "longitude": -77.131895,
@@ -918,12 +921,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Argentina - Radar",
+   "display_name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872328140",
-   "name": "Avenida República de Argentina - Radar",
+   "name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.051351,
    "longitude": -77.131015,
@@ -946,12 +949,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Argentina - Radar",
+   "display_name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872155401",
-   "name": "Avenida República de Argentina - Radar",
+   "name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.049521,
    "longitude": -77.110315,
@@ -976,12 +979,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Argentina - Radar",
+   "display_name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872155400",
-   "name": "Avenida República de Argentina - Radar",
+   "name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.049383,
    "longitude": -77.109741,
@@ -1006,12 +1009,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Argentina - Radar",
+   "display_name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872342295",
-   "name": "Avenida Elmer Faucett - Radar",
+   "name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.048669,
    "longitude": -77.098455,
@@ -1034,12 +1037,12 @@
     "reference": "node/5872342295"
    },
    "road_label": "Avenida Elmer Faucett",
-   "display_name": "Avenida Elmer Faucett - Radar",
+   "display_name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872155403",
-   "name": "Avenida República de Argentina - Radar",
+   "name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.048165,
    "longitude": -77.095062,
@@ -1062,12 +1065,12 @@
     "reference": "node/5872155403"
    },
    "road_label": "Avenida República de Argentina",
-   "display_name": "Avenida República de Argentina - Radar",
+   "display_name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n6110041742",
-   "name": "Avenida Elmer Faucett - Radar",
+   "name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.048126,
    "longitude": -77.098568,
@@ -1090,12 +1093,12 @@
     "reference": "node/6110041742"
    },
    "road_label": "Avenida Elmer Faucett",
-   "display_name": "Avenida Elmer Faucett - Radar",
+   "display_name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872155404",
-   "name": "Avenida República de Argentina - Radar",
+   "name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.047985,
    "longitude": -77.093931,
@@ -1120,12 +1123,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida República de Argentina - Radar",
+   "display_name": "Avenida República de Argentina - Radar (Avenida República de Argentina - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872369791",
-   "name": "Avenida Elmer Faucett - Radar",
+   "name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.045083,
    "longitude": -77.099,
@@ -1146,12 +1149,12 @@
     "reference": "node/5872369791"
    },
    "road_label": "Avenida Elmer Faucett",
-   "display_name": "Avenida Elmer Faucett - Radar",
+   "display_name": "Avenida Elmer Faucett - Radar (Avenida Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872337757",
-   "name": "Vía Expresa Elmer Faucett - Radar",
+   "name": "Vía Expresa Elmer Faucett - Radar (Vía Expresa Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.03317,
    "longitude": -77.100305,
@@ -1172,12 +1175,12 @@
     "reference": "node/5872337757"
    },
    "road_label": "Vía Expresa Elmer Faucett",
-   "display_name": "Vía Expresa Elmer Faucett - Radar",
+   "display_name": "Vía Expresa Elmer Faucett - Radar (Vía Expresa Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872337759",
-   "name": "Vía Expresa Elmer Faucett - Radar",
+   "name": "Vía Expresa Elmer Faucett - Radar (Vía Expresa Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.029784,
    "longitude": -77.102146,
@@ -1198,12 +1201,12 @@
     "reference": "node/5872337759"
    },
    "road_label": "Vía Expresa Elmer Faucett",
-   "display_name": "Vía Expresa Elmer Faucett - Radar",
+   "display_name": "Vía Expresa Elmer Faucett - Radar (Vía Expresa Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872337760",
-   "name": "Vía Expresa Elmer Faucett - Radar",
+   "name": "Vía Expresa Elmer Faucett - Radar (Vía Expresa Elmer Faucett - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.027707,
    "longitude": -77.10314,
@@ -1226,12 +1229,12 @@
     "reference": "node/5872337760"
    },
    "road_label": "Vía Expresa Elmer Faucett",
-   "display_name": "Vía Expresa Elmer Faucett - Radar",
+   "display_name": "Vía Expresa Elmer Faucett - Radar (Vía Expresa Elmer Faucett - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n2470149905",
-   "name": "Avenida Universitaria - Radar",
+   "name": "Avenida Universitaria - Radar (Avenida Universitaria - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.011887,
    "longitude": -77.080141,
@@ -1256,12 +1259,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Universitaria - Radar",
+   "display_name": "Avenida Universitaria - Radar (Avenida Universitaria - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872409408",
-   "name": "Avenida Pacasmayo - Radar",
+   "name": "Avenida Pacasmayo - Radar (Avenida Pacasmayo - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.011093,
    "longitude": -77.101328,
@@ -1286,12 +1289,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Pacasmayo - Radar",
+   "display_name": "Avenida Pacasmayo - Radar (Avenida Pacasmayo - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5872350786",
-   "name": "Avenida Los Dominicos - Radar",
+   "name": "Avenida Los Dominicos - Radar (Avenida Los Dominicos - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.010357,
    "longitude": -77.097009,
@@ -1316,12 +1319,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Los Dominicos - Radar",
+   "display_name": "Avenida Los Dominicos - Radar (Avenida Los Dominicos - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n9811925639",
-   "name": "PE-20B - Radar",
+   "name": "PE-20B - Radar (PE-20B - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.001139,
    "longitude": -77.116529,
@@ -1344,12 +1347,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "PE-20B - Radar",
+   "display_name": "PE-20B - Radar (PE-20B - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n273420690",
-   "name": "PE-20B - Radar",
+   "name": "PE-20B - Radar (PE-20B - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -12.000716,
    "longitude": -77.117309,
@@ -1372,12 +1375,12 @@
     "reference": "node/273420690"
    },
    "road_label": "PE-20B",
-   "display_name": "PE-20B - Radar",
+   "display_name": "PE-20B - Radar (PE-20B - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n5930182044",
-   "name": "PE-1N - Radar (Peaje Puente Piedra)",
+   "name": "PE-1N - Radar (PE-1N - Radar (Peaje Puente Piedra))",
    "radar_type": "FIXED_SPEED",
    "latitude": -11.909065,
    "longitude": -77.070995,
@@ -1402,12 +1405,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "PE-1N - Radar (Peaje Puente Piedra)",
+   "display_name": "PE-1N - Radar (PE-1N - Radar (Peaje Puente Piedra))",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n12681646281",
-   "name": "Carretera Central - Radar",
+   "name": "Carretera Central - Radar (Carretera Central - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -11.88785,
    "longitude": -76.452676,
@@ -1428,12 +1431,12 @@
     "reference": "node/12681646281"
    },
    "road_label": "Carretera Central",
-   "display_name": "Carretera Central - Radar",
+   "display_name": "Carretera Central - Radar (Carretera Central - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n12356887148",
-   "name": "Carretera Central - Radar",
+   "name": "Carretera Central - Radar (Carretera Central - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -11.816066,
    "longitude": -75.458918,
@@ -1456,12 +1459,12 @@
     "reference": "node/12356887148"
    },
    "road_label": "Carretera Central",
-   "display_name": "Carretera Central - Radar",
+   "display_name": "Carretera Central - Radar (Carretera Central - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n14081004796",
-   "name": "Panamericana Norte - Radar",
+   "name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -9.248311,
    "longitude": -78.44161,
@@ -1486,12 +1489,12 @@
    "speed_limit_checked": "2026-11-01",
    "speed_limit_road_class": "trunk",
    "speed_limit_road_kmh": 80,
-   "display_name": "Panamericana Norte - Radar",
+   "display_name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n14080997926",
-   "name": "Panamericana Norte - Radar",
+   "name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -9.247267,
    "longitude": -78.443222,
@@ -1516,12 +1519,12 @@
    "speed_limit_checked": "2026-11-01",
    "speed_limit_road_class": "trunk",
    "speed_limit_road_kmh": 80,
-   "display_name": "Panamericana Norte - Radar",
+   "display_name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n3778979788",
-   "name": "Avenida Progreso - Radar",
+   "name": "Avenida Progreso - Radar (Avenida Progreso - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -7.861386,
    "longitude": -79.139574,
@@ -1542,12 +1545,12 @@
     "reference": "node/3778979788"
    },
    "road_label": "Avenida Progreso",
-   "display_name": "Avenida Progreso - Radar",
+   "display_name": "Avenida Progreso - Radar (Avenida Progreso - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n3778979787",
-   "name": "Panamericana Norte - Radar",
+   "name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -7.857782,
    "longitude": -79.141338,
@@ -1571,12 +1574,12 @@
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-31",
    "speed_limit_road_class": "secondary",
-   "display_name": "Panamericana Norte - Radar",
+   "display_name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n3778979786",
-   "name": "Panamericana Norte - Radar",
+   "name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -7.852135,
    "longitude": -79.143962,
@@ -1599,12 +1602,12 @@
    "road_label": "Panamericana Norte",
    "speed_limit_checked": "2026-11-01",
    "speed_limit_road_class": "residential",
-   "display_name": "Panamericana Norte - Radar",
+   "display_name": "Panamericana Norte - Radar (Panamericana Norte - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n13694493867",
-   "name": "Avenida Sánchez Cerro - Radar",
+   "name": "Avenida Sánchez Cerro - Radar (Avenida Sánchez Cerro - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -5.191531,
    "longitude": -80.629864,
@@ -1625,12 +1628,12 @@
     "reference": "node/13694493867"
    },
    "road_label": "Avenida Sánchez Cerro",
-   "display_name": "Avenida Sánchez Cerro - Radar",
+   "display_name": "Avenida Sánchez Cerro - Radar (Avenida Sánchez Cerro - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n13694493866",
-   "name": "Avenida Sánchez Cerro - Radar",
+   "name": "Avenida Sánchez Cerro - Radar (Avenida Sánchez Cerro - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -5.190788,
    "longitude": -80.632082,
@@ -1651,12 +1654,12 @@
     "reference": "node/13694493866"
    },
    "road_label": "Avenida Sánchez Cerro",
-   "display_name": "Avenida Sánchez Cerro - Radar",
+   "display_name": "Avenida Sánchez Cerro - Radar (Avenida Sánchez Cerro - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n14073021512",
-   "name": "PE-1N - Radar",
+   "name": "PE-1N - Radar (PE-1N - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": -5.173097,
    "longitude": -80.682188,
@@ -1677,12 +1680,12 @@
     "reference": "node/14073021512"
    },
    "road_label": "PE-1N",
-   "display_name": "PE-1N - Radar",
+   "display_name": "PE-1N - Radar (PE-1N - Radar)",
    "country": "PE"
   },
   {
    "radar_id": "osm-pe-n10554663848",
-   "name": "Avenida Principal - Cámara de tránsito",
+   "name": "Avenida Principal - Cámara de tránsito (Avenida Principal - Cámara de tránsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": -5.170122,
    "longitude": -80.65864,
@@ -1701,7 +1704,7 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida Principal - Cámara de tránsito",
+   "display_name": "Avenida Principal - Cámara de tránsito (Avenida Principal - Cámara de tránsito)",
    "country": "PE"
   }
  ]
