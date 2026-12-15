@@ -33,8 +33,8 @@
    "corregidas": 0,
    "sin_referencia": 143,
    "corrida_anterior": {
-    "ok": 799,
-    "a_mas_de_15_m": 56,
+    "ok": 798,
+    "a_mas_de_15_m": 57,
     "sin_referencia": 70,
     "total": 925
    },
@@ -29172,7 +29172,7 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-01T01:05Z",
+ "generado": "2026-12-15T00:31Z",
  "alertas": [
   "MX: no se pudo leer Red Nacional de Caminos 2025 (IMT / INEGI) – Plazas de cobro (403 Client Error: Forbidden for url: https://rnc.imt.mx/recursos/ShapeFiles/Plaza_cobro_shapefiles2025.zip).",
   "MX: Salieron 553 y antes había 925: se mantiene lo anterior."
