@@ -13,9 +13,12 @@
     "FREE_FLOW": 1
    },
    "funcion": {
-    "TRONCAL": 12,
-    "sin_funcion": 40,
-    "TRONCAL_COMPUESTA": 10
+    "TRONCAL": 15,
+    "sin_funcion": 13,
+    "SALIDA": 11,
+    "TRONCAL_COMPUESTA": 6,
+    "ENTRADA": 13,
+    "SALIDA_COMPUESTA": 4
    },
    "compuestas": 4
   },
@@ -23,10 +26,10 @@
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
-   "CENTRAL": 13,
-   "SALIDA": 0,
-   "ENTRADA": 0,
-   "sin_tipo": 49
+   "CENTRAL": 19,
+   "SALIDA": 16,
+   "ENTRADA": 14,
+   "sin_tipo": 13
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -45,10 +48,10 @@
   {
    "lat": 8.277497,
    "lon": -81.666656,
-   "nombre": "Peaje Vía Peña Blanca (40)",
+   "nombre": "Peaje Vía Peña Blanca (4132)",
    "tipo": "cabina",
    "via": "Vía Peña Blanca",
-   "ref": "40",
+   "ref": "4132",
    "localidad": "Alto Caballero",
    "fuente": "armado",
    "cabinas": [
@@ -68,9 +71,9 @@
     "distancia_m": 0.0
    },
    "pais": "PA",
-   "via_visible": "Ruta 40",
+   "via_visible": "Ruta 4132",
    "punto": "Alto Caballero",
-   "nombre_visible": "Ruta 40 - Peaje Alto Caballero",
+   "nombre_visible": "Ruta 4132 - Peaje Alto Caballero",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -229,7 +232,9 @@
      "lon": -79.508149,
      "n": 1,
      "rumbo": 106,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 8.981138,
@@ -269,7 +274,8 @@
      "lon": -79.500566,
      "n": 1,
      "rumbo": 217,
-     "ancho": 7.0,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
      "funcion": "TRONCAL_COMPUESTA"
     },
     {
@@ -356,30 +362,36 @@
      "lon": -79.541095,
      "n": 1,
      "rumbo": 177,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 8.992166,
      "lon": -79.541011,
      "n": 1,
      "rumbo": 358,
-     "ancho": 7.0,
-     "funcion": "TRONCAL_COMPUESTA"
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA_COMPUESTA"
     },
     {
      "lat": 8.993717,
      "lon": -79.540398,
      "n": 1,
      "rumbo": 341,
-     "ancho": 7.0,
-     "funcion": "TRONCAL_COMPUESTA"
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA_COMPUESTA"
     },
     {
      "lat": 8.99659,
      "lon": -79.541414,
      "n": 1,
      "rumbo": 312,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -413,23 +425,27 @@
      "lon": -79.540999,
      "n": 1,
      "rumbo": 0,
-     "ancho": 7.0,
-     "funcion": "TRONCAL_COMPUESTA"
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA_COMPUESTA"
     },
     {
      "lat": 9.005034,
      "lon": -79.542323,
      "n": 1,
      "rumbo": 171,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.005043,
      "lon": -79.542252,
      "n": 1,
      "rumbo": 352,
-     "ancho": 7.0,
-     "funcion": "TRONCAL_COMPUESTA"
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA_COMPUESTA"
     }
    ],
    "posicion": {
@@ -462,14 +478,18 @@
      "lon": -79.477755,
      "n": 1,
      "rumbo": 304,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.012321,
      "lon": -79.477196,
      "n": 1,
      "rumbo": 210,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -503,14 +523,18 @@
      "lon": -79.543096,
      "n": 1,
      "rumbo": 111,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.012087,
      "lon": -79.543095,
      "n": 1,
      "rumbo": 341,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -543,14 +567,18 @@
      "lon": -79.465649,
      "n": 1,
      "rumbo": 50,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.026632,
      "lon": -79.466032,
      "n": 1,
      "rumbo": 262,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -584,7 +612,8 @@
      "lon": -79.535889,
      "n": 1,
      "rumbo": 93,
-     "ancho": 7.0,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
      "funcion": "TRONCAL_COMPUESTA"
     },
     {
@@ -592,6 +621,7 @@
      "lon": -79.537637,
      "n": 1,
      "rumbo": 130,
+     "tipo": "CENTRAL",
      "ancho": 7.0,
      "funcion": "TRONCAL_COMPUESTA"
     },
@@ -600,6 +630,7 @@
      "lon": -79.535554,
      "n": 1,
      "rumbo": 174,
+     "tipo": "CENTRAL",
      "ancho": 7.0,
      "funcion": "TRONCAL_COMPUESTA"
     },
@@ -608,6 +639,7 @@
      "lon": -79.536018,
      "n": 2,
      "rumbo": 165,
+     "tipo": "CENTRAL",
      "ancho": 7.0,
      "funcion": "TRONCAL_COMPUESTA"
     },
@@ -616,21 +648,27 @@
      "lon": -79.534358,
      "n": 1,
      "rumbo": 209,
-     "ancho": 7.0
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.039963,
      "lon": -79.53379,
      "n": 1,
      "rumbo": 129,
-     "ancho": 7.0
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 9.04009,
      "lon": -79.533693,
      "n": 2,
      "rumbo": 298,
-     "ancho": 7.0
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -663,7 +701,9 @@
      "lon": -79.422077,
      "n": 1,
      "rumbo": 143,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.036834,
@@ -688,7 +728,9 @@
      "lon": -79.422196,
      "n": 1,
      "rumbo": 211,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -767,28 +809,36 @@
      "lon": -79.511285,
      "n": 1,
      "rumbo": 231,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.059711,
      "lon": -79.510582,
      "n": 1,
      "rumbo": 37,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.06005,
      "lon": -79.507663,
      "n": 1,
      "rumbo": 81,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 9.060462,
      "lon": -79.508732,
      "n": 1,
      "rumbo": 299,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -820,14 +870,18 @@
      "lon": -79.479118,
      "n": 1,
      "rumbo": 141,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.072986,
      "lon": -79.480198,
      "n": 1,
      "rumbo": 323,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -859,7 +913,9 @@
      "lon": -79.462866,
      "n": 1,
      "rumbo": 177,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.076516,
@@ -875,14 +931,18 @@
      "lon": -79.46088,
      "n": 1,
      "rumbo": 140,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.082373,
      "lon": -79.461758,
      "n": 2,
      "rumbo": 298,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -922,7 +982,9 @@
      "lon": -79.442983,
      "n": 1,
      "rumbo": 216,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -951,14 +1013,18 @@
      "lon": -79.432204,
      "n": 1,
      "rumbo": 115,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 9.09122,
      "lon": -79.432015,
      "n": 1,
      "rumbo": 256,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1128,8 +1194,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-01T01:26Z",
- "alertas": [
-  "PA: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-15T00:38Z",
+ "alertas": []
 }
