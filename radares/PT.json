@@ -1,7 +1,7 @@
 {
- "version": "pt-2026-12-15",
+ "version": "pt-2026-12-23",
  "pais": "PT",
- "generado": "2026-12-15T13:53:48+00:00",
+ "generado": "2026-12-23T09:58:26+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "ANSR – SINCRO: sin dataset abierto (mapa radaresavista.pt sin descarga)."
@@ -19,9 +19,9 @@
   "con_limite": 299,
   "limite_revisar": 1,
   "limite_desconocido": 9,
-  "revisados_esta_corrida": 2,
+  "revisados_esta_corrida": 0,
   "sin_via": 3,
-  "via_completada_esta_corrida": 1,
+  "via_completada_esta_corrida": 0,
   "limites_dudosos_sacados": 0,
   "por_control": {
    "VELOCIDAD": 234,
@@ -43,18 +43,21 @@
    "corrida_anterior": {
     "umbral_m": 15.0,
     "radio_busqueda_m": 150.0,
-    "ok": 333,
+    "ok": 308,
     "corregidas": 0,
     "sin_referencia": 0,
-    "de_osm": 333
+    "de_osm": 308
    }
   }
  },
- "alertas": [],
+ "alertas": [
+  "PT: no se pudieron leer radares/cámaras de OpenStreetMap (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
+  "PT: Salieron 0 y antes había 308: se mantiene lo anterior."
+ ],
  "radars": [
   {
    "radar_id": "osm-pt-n2432059877",
-   "name": "VE3 - Radar",
+   "name": "VE3 - Radar (VE3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 32.676373,
    "longitude": -17.063023,
@@ -75,12 +78,12 @@
     "reference": "node/2432059877"
    },
    "road_label": "VE3",
-   "display_name": "VE3 - Radar",
+   "display_name": "VE3 - Radar (VE3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12288702357",
-   "name": "VE3 - Radar",
+   "name": "VE3 - Radar (VE3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 32.678882,
    "longitude": -17.060574,
@@ -105,12 +108,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "VE3 - Radar",
+   "display_name": "VE3 - Radar (VE3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14177461083",
-   "name": "Avenida Cidade de Hayward - Câmara de trânsito",
+   "name": "Avenida Cidade de Hayward - Câmara de trânsito (Avenida Cidade de Hayward - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.024332,
    "longitude": -7.926185,
@@ -134,12 +137,12 @@
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "primary",
-   "display_name": "Avenida Cidade de Hayward - Câmara de trânsito",
+   "display_name": "Avenida Cidade de Hayward - Câmara de trânsito (Avenida Cidade de Hayward - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14177461076",
-   "name": "Rotunda do Teatro - Câmara de trânsito",
+   "name": "Rotunda do Teatro - Câmara de trânsito (Rotunda do Teatro - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.024492,
    "longitude": -7.943619,
@@ -161,12 +164,12 @@
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "primary",
-   "display_name": "Rotunda do Teatro - Câmara de trânsito",
+   "display_name": "Rotunda do Teatro - Câmara de trânsito (Rotunda do Teatro - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206275253",
-   "name": "EN 125-10 - Radar",
+   "name": "EN 125-10 - Radar (EN 125-10 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.032508,
    "longitude": -7.965238,
@@ -187,7 +190,7 @@
     "reference": "node/11206275253"
    },
    "road_label": "EN 125-10",
-   "display_name": "EN 125-10 - Radar",
+   "display_name": "EN 125-10 - Radar (EN 125-10 - Radar)",
    "country": "PT"
   },
   {
@@ -217,7 +220,7 @@
   },
   {
    "radar_id": "osm-pt-n14177461075",
-   "name": "EN125 - Câmara de trânsito",
+   "name": "EN125 - Câmara de trânsito (EN125 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.048687,
    "longitude": -7.953091,
@@ -240,12 +243,12 @@
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "primary",
    "speed_limit_road_kmh": 70,
-   "display_name": "EN125 - Câmara de trânsito",
+   "display_name": "EN125 - Câmara de trânsito (EN125 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14177461074",
-   "name": "EN125 - Câmara de trânsito",
+   "name": "EN125 - Câmara de trânsito (EN125 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.053766,
    "longitude": -7.955812,
@@ -268,12 +271,12 @@
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "primary",
    "speed_limit_road_kmh": 70,
-   "display_name": "EN125 - Câmara de trânsito",
+   "display_name": "EN125 - Câmara de trânsito (EN125 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11518885978",
-   "name": "EN125 - Câmara de trânsito",
+   "name": "EN125 - Câmara de trânsito (EN125 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.061269,
    "longitude": -7.967318,
@@ -294,12 +297,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN125 - Câmara de trânsito",
+   "display_name": "EN125 - Câmara de trânsito (EN125 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14177461072",
-   "name": "IC4 - Câmara de trânsito",
+   "name": "IC4 - Câmara de trânsito (IC4 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.078415,
    "longitude": -7.978889,
@@ -322,12 +325,12 @@
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "trunk",
    "speed_limit_road_kmh": 100,
-   "display_name": "IC4 - Câmara de trânsito",
+   "display_name": "IC4 - Câmara de trânsito (IC4 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14177461073",
-   "name": "IC4 - Câmara de trânsito",
+   "name": "IC4 - Câmara de trânsito (IC4 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.089159,
    "longitude": -7.988466,
@@ -350,12 +353,12 @@
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "trunk",
    "speed_limit_road_kmh": 120,
-   "display_name": "IC4 - Câmara de trânsito",
+   "display_name": "IC4 - Câmara de trânsito (IC4 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206114176",
-   "name": "EN125 - Radar",
+   "name": "EN125 - Radar (EN125 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.12173,
    "longitude": -8.209386,
@@ -376,12 +379,12 @@
     "reference": "node/11206114176"
    },
    "road_label": "EN125",
-   "display_name": "EN125 - Radar",
+   "display_name": "EN125 - Radar (EN125 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311952112",
-   "name": "EN125 - Radar",
+   "name": "EN125 - Radar (EN125 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.128797,
    "longitude": -8.277325,
@@ -402,12 +405,12 @@
     "reference": "node/4311952112"
    },
    "road_label": "EN125",
-   "display_name": "EN125 - Radar",
+   "display_name": "EN125 - Radar (EN125 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1226154671",
-   "name": "EN125 - Radar",
+   "name": "EN125 - Radar (EN125 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.138084,
    "longitude": -8.465694,
@@ -428,12 +431,12 @@
     "reference": "node/1226154671"
    },
    "road_label": "EN125",
-   "display_name": "EN125 - Radar",
+   "display_name": "EN125 - Radar (EN125 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13370700479",
-   "name": "Autoestrada do Sul - Radar",
+   "name": "Autoestrada do Sul - Radar (Autoestrada do Sul - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.21219,
    "longitude": -8.239002,
@@ -454,12 +457,12 @@
     "reference": "node/13370700479"
    },
    "road_label": "Autoestrada do Sul",
-   "display_name": "Autoestrada do Sul - Radar",
+   "display_name": "Autoestrada do Sul - Radar (Autoestrada do Sul - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n8967059347",
-   "name": "Rua Primeira Vales - Radar",
+   "name": "Rua Primeira Vales - Radar (Rua Primeira Vales - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.29581,
    "longitude": -8.835106,
@@ -482,12 +485,12 @@
     "reference": "node/8967059347"
    },
    "road_label": "Rua Primeira Vales",
-   "display_name": "Rua Primeira Vales - Radar",
+   "display_name": "Rua Primeira Vales - Radar (Rua Primeira Vales - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11379847821",
-   "name": "IC1 - Radar de velocidade média",
+   "name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 37.501201,
    "longitude": -8.297789,
@@ -508,12 +511,12 @@
     "reference": "node/11379847821"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar de velocidade média",
+   "display_name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11379847826",
-   "name": "IC1 - Radar de velocidade média",
+   "name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 37.512547,
    "longitude": -8.286511,
@@ -534,12 +537,12 @@
     "reference": "node/11379847826"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar de velocidade média",
+   "display_name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11379847822",
-   "name": "IC1 - Radar de velocidade média",
+   "name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 37.543492,
    "longitude": -8.267338,
@@ -560,12 +563,12 @@
     "reference": "node/11379847822"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar de velocidade média",
+   "display_name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11379847823",
-   "name": "IC1 - Radar de velocidade média",
+   "name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 37.566532,
    "longitude": -8.261818,
@@ -586,12 +589,12 @@
     "reference": "node/11379847823"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar de velocidade média",
+   "display_name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3761891688",
-   "name": "ER 1-1ª - Radar",
+   "name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.745615,
    "longitude": -25.641964,
@@ -612,12 +615,12 @@
     "reference": "node/3761891688"
    },
    "road_label": "ER 1-1ª",
-   "display_name": "ER 1-1ª - Radar",
+   "display_name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11221458631",
-   "name": "ER 1-1ª - Radar",
+   "name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.748422,
    "longitude": -25.634028,
@@ -638,12 +641,12 @@
     "reference": "node/11221458631"
    },
    "road_label": "ER 1-1ª",
-   "display_name": "ER 1-1ª - Radar",
+   "display_name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3761891694",
-   "name": "ER 1-1ª - Radar",
+   "name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.751851,
    "longitude": -25.6245,
@@ -664,12 +667,12 @@
     "reference": "node/3761891694"
    },
    "road_label": "ER 1-1ª",
-   "display_name": "ER 1-1ª - Radar",
+   "display_name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5251586156",
-   "name": "E-N - Câmara de trânsito",
+   "name": "E-N - Câmara de trânsito (E-N - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.83577,
    "longitude": -25.312146,
@@ -689,12 +692,12 @@
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "unclassified",
-   "display_name": "E-N - Câmara de trânsito",
+   "display_name": "E-N - Câmara de trânsito (E-N - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14203602333",
-   "name": "ER261 - Radar de velocidade média",
+   "name": "ER261 - Radar de velocidade média (ER261 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 37.882815,
    "longitude": -8.189096,
@@ -715,12 +718,12 @@
     "reference": "node/14203602333"
    },
    "road_label": "ER261",
-   "display_name": "ER261 - Radar de velocidade média",
+   "display_name": "ER261 - Radar de velocidade média (ER261 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14203586721",
-   "name": "ER261 - Radar de velocidade média",
+   "name": "ER261 - Radar de velocidade média (ER261 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 37.88875,
    "longitude": -8.203648,
@@ -741,12 +744,12 @@
     "reference": "node/14203586721"
    },
    "road_label": "ER261",
-   "display_name": "ER261 - Radar de velocidade média",
+   "display_name": "ER261 - Radar de velocidade média (ER261 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733825506",
-   "name": "Câmara de trânsito",
+   "name": "Câmara de trânsito (Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.942114,
    "longitude": -8.838021,
@@ -768,12 +771,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Câmara de trânsito",
+   "display_name": "Câmara de trânsito (Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733839461",
-   "name": "Câmara de trânsito",
+   "name": "Câmara de trânsito (Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.94347,
    "longitude": -8.854156,
@@ -795,12 +798,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Câmara de trânsito",
+   "display_name": "Câmara de trânsito (Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733793819",
-   "name": "Autoestrada do Baixo Alentejo - Câmara de trânsito",
+   "name": "Autoestrada do Baixo Alentejo - Câmara de trânsito (Autoestrada do Baixo Alentejo - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.970378,
    "longitude": -8.827229,
@@ -823,12 +826,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada do Baixo Alentejo - Câmara de trânsito",
+   "display_name": "Autoestrada do Baixo Alentejo - Câmara de trânsito (Autoestrada do Baixo Alentejo - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733793820",
-   "name": "Autoestrada do Baixo Alentejo - Câmara de trânsito",
+   "name": "Autoestrada do Baixo Alentejo - Câmara de trânsito (Autoestrada do Baixo Alentejo - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.975763,
    "longitude": -8.804631,
@@ -851,12 +854,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada do Baixo Alentejo - Câmara de trânsito",
+   "display_name": "Autoestrada do Baixo Alentejo - Câmara de trânsito (Autoestrada do Baixo Alentejo - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5435143129",
-   "name": "Autoestrada do Baixo Alentejo - Radar",
+   "name": "Autoestrada do Baixo Alentejo - Radar (Autoestrada do Baixo Alentejo - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 37.976154,
    "longitude": -8.803622,
@@ -881,12 +884,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada do Baixo Alentejo - Radar",
+   "display_name": "Autoestrada do Baixo Alentejo - Radar (Autoestrada do Baixo Alentejo - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733795321",
-   "name": "EM 261-3 - Câmara de trânsito",
+   "name": "EM 261-3 - Câmara de trânsito (EM 261-3 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.983608,
    "longitude": -8.784882,
@@ -909,12 +912,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EM 261-3 - Câmara de trânsito",
+   "display_name": "EM 261-3 - Câmara de trânsito (EM 261-3 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733795322",
-   "name": "EM 261-3 - Câmara de trânsito",
+   "name": "EM 261-3 - Câmara de trânsito (EM 261-3 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.994732,
    "longitude": -8.761255,
@@ -937,12 +940,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EM 261-3 - Câmara de trânsito",
+   "display_name": "EM 261-3 - Câmara de trânsito (EM 261-3 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733795323",
-   "name": "IP8 - Câmara de trânsito",
+   "name": "IP8 - Câmara de trânsito (IP8 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 37.999038,
    "longitude": -8.74857,
@@ -965,12 +968,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "IP8 - Câmara de trânsito",
+   "display_name": "IP8 - Câmara de trânsito (IP8 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733807633",
-   "name": "A 26-1 - Câmara de trânsito",
+   "name": "A 26-1 - Câmara de trânsito (A 26-1 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 38.015348,
    "longitude": -8.819323,
@@ -993,12 +996,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "A 26-1 - Câmara de trânsito",
+   "display_name": "A 26-1 - Câmara de trânsito (A 26-1 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206114175",
-   "name": "IP8 - Radar",
+   "name": "IP8 - Radar (IP8 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.022778,
    "longitude": -7.729757,
@@ -1019,12 +1022,12 @@
     "reference": "node/11206114175"
    },
    "road_label": "IP8",
-   "display_name": "IP8 - Radar",
+   "display_name": "IP8 - Radar (IP8 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733807634",
-   "name": "ER 261-5 - Câmara de trânsito",
+   "name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 38.038746,
    "longitude": -8.801042,
@@ -1047,12 +1050,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "ER 261-5 - Câmara de trânsito",
+   "display_name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733807635",
-   "name": "ER 261-5 - Câmara de trânsito",
+   "name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 38.054202,
    "longitude": -8.790014,
@@ -1075,12 +1078,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "ER 261-5 - Câmara de trânsito",
+   "display_name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733807638",
-   "name": "ER 261-5 - Câmara de trânsito",
+   "name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 38.063038,
    "longitude": -8.78717,
@@ -1103,12 +1106,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "ER 261-5 - Câmara de trânsito",
+   "display_name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5733807641",
-   "name": "ER 261-5 - Câmara de trânsito",
+   "name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 38.068373,
    "longitude": -8.783558,
@@ -1131,12 +1134,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "ER 261-5 - Câmara de trânsito",
+   "display_name": "ER 261-5 - Câmara de trânsito (ER 261-5 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12052136321",
-   "name": "EN378 - Radar de velocidade média",
+   "name": "EN378 - Radar de velocidade média (EN378 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.497047,
    "longitude": -9.104088,
@@ -1157,12 +1160,12 @@
     "reference": "node/12052136321"
    },
    "road_label": "EN378",
-   "display_name": "EN378 - Radar de velocidade média",
+   "display_name": "EN378 - Radar de velocidade média (EN378 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13519299654",
-   "name": "IP2 - Radar de velocidade média",
+   "name": "IP2 - Radar de velocidade média (IP2 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.507198,
    "longitude": -7.778784,
@@ -1183,12 +1186,12 @@
     "reference": "node/13519299654"
    },
    "road_label": "IP2",
-   "display_name": "IP2 - Radar de velocidade média",
+   "display_name": "IP2 - Radar de velocidade média (IP2 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11079061131",
-   "name": "IC1 - Radar",
+   "name": "IC1 - Radar (IC1 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.512128,
    "longitude": -8.611442,
@@ -1209,12 +1212,12 @@
     "reference": "node/11079061131"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar",
+   "display_name": "IC1 - Radar (IC1 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13519299656",
-   "name": "IP2 - Radar de velocidade média",
+   "name": "IP2 - Radar de velocidade média (IP2 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.52026,
    "longitude": -7.798672,
@@ -1235,12 +1238,12 @@
     "reference": "node/13519299656"
    },
    "road_label": "IP2",
-   "display_name": "IP2 - Radar de velocidade média",
+   "display_name": "IP2 - Radar de velocidade média (IP2 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11379847824",
-   "name": "IC1 - Radar de velocidade média",
+   "name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.536657,
    "longitude": -8.637463,
@@ -1261,12 +1264,12 @@
     "reference": "node/11379847824"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar de velocidade média",
+   "display_name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12063695058",
-   "name": "EN378 - Radar de velocidade média",
+   "name": "EN378 - Radar de velocidade média (EN378 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.548158,
    "longitude": -9.09968,
@@ -1287,12 +1290,12 @@
     "reference": "node/12063695058"
    },
    "road_label": "EN378",
-   "display_name": "EN378 - Radar de velocidade média",
+   "display_name": "EN378 - Radar de velocidade média (EN378 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6561635959",
-   "name": "ER 1-1ª - Radar",
+   "name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.560053,
    "longitude": -28.625529,
@@ -1313,12 +1316,12 @@
     "reference": "node/6561635959"
    },
    "road_label": "ER 1-1ª",
-   "display_name": "ER 1-1ª - Radar",
+   "display_name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5764699427",
-   "name": "ER 1-1ª - Radar",
+   "name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.560607,
    "longitude": -28.624211,
@@ -1339,12 +1342,12 @@
     "reference": "node/5764699427"
    },
    "road_label": "ER 1-1ª",
-   "display_name": "ER 1-1ª - Radar",
+   "display_name": "ER 1-1ª - Radar (ER 1-1ª - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11192725978",
-   "name": "EN10 - Radar",
+   "name": "EN10 - Radar (EN10 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.561597,
    "longitude": -8.785314,
@@ -1365,12 +1368,12 @@
     "reference": "node/11192725978"
    },
    "road_label": "EN10",
-   "display_name": "EN10 - Radar",
+   "display_name": "EN10 - Radar (EN10 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11379847825",
-   "name": "IC1 - Radar de velocidade média",
+   "name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.579012,
    "longitude": -8.677067,
@@ -1391,12 +1394,12 @@
     "reference": "node/11379847825"
    },
    "road_label": "IC1",
-   "display_name": "IC1 - Radar de velocidade média",
+   "display_name": "IC1 - Radar de velocidade média (IC1 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5250359294",
-   "name": "EN378 - Radar",
+   "name": "EN378 - Radar (EN378 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.591359,
    "longitude": -9.106421,
@@ -1418,12 +1421,12 @@
     "reference": "node/5250359294"
    },
    "road_label": "EN378",
-   "display_name": "EN378 - Radar",
+   "display_name": "EN378 - Radar (EN378 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206313565",
-   "name": "EN252 - Radar",
+   "name": "EN252 - Radar (EN252 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.613416,
    "longitude": -8.911481,
@@ -1444,12 +1447,12 @@
     "reference": "node/11206313565"
    },
    "road_label": "EN252",
-   "display_name": "EN252 - Radar",
+   "display_name": "EN252 - Radar (EN252 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743347",
-   "name": "Autoestrada do Sul - Radar",
+   "name": "Autoestrada do Sul - Radar (Autoestrada do Sul - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.61408,
    "longitude": -9.11862,
@@ -1470,12 +1473,12 @@
     "reference": "node/4311743347"
    },
    "road_label": "Autoestrada do Sul",
-   "display_name": "Autoestrada do Sul - Radar",
+   "display_name": "Autoestrada do Sul - Radar (Autoestrada do Sul - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13373002437",
-   "name": "EN114 - Radar",
+   "name": "EN114 - Radar (EN114 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.626384,
    "longitude": -8.10471,
@@ -1496,12 +1499,12 @@
     "reference": "node/13373002437"
    },
    "road_label": "EN114",
-   "display_name": "EN114 - Radar",
+   "display_name": "EN114 - Radar (EN114 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743348",
-   "name": "Autoestrada do Sul - Radar",
+   "name": "Autoestrada do Sul - Radar (Autoestrada do Sul - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.644217,
    "longitude": -9.163514,
@@ -1522,12 +1525,12 @@
     "reference": "node/4311743348"
    },
    "road_label": "Autoestrada do Sul",
-   "display_name": "Autoestrada do Sul - Radar",
+   "display_name": "Autoestrada do Sul - Radar (Autoestrada do Sul - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13373002438",
-   "name": "EN252 - Radar",
+   "name": "EN252 - Radar (EN252 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.644462,
    "longitude": -8.914916,
@@ -1548,12 +1551,12 @@
     "reference": "node/13373002438"
    },
    "road_label": "EN252",
-   "display_name": "EN252 - Radar",
+   "display_name": "EN252 - Radar (EN252 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3972490573",
-   "name": "Via Rápida da Caparica - Radar",
+   "name": "Via Rápida da Caparica - Radar (Via Rápida da Caparica - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.64896,
    "longitude": -9.228612,
@@ -1574,12 +1577,12 @@
     "reference": "node/3972490573"
    },
    "road_label": "Via Rápida da Caparica",
-   "display_name": "Via Rápida da Caparica - Radar",
+   "display_name": "Via Rápida da Caparica - Radar (Via Rápida da Caparica - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743350",
-   "name": "Via Rápida da Caparica - Radar",
+   "name": "Via Rápida da Caparica - Radar (Via Rápida da Caparica - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.662599,
    "longitude": -9.183994,
@@ -1600,12 +1603,12 @@
     "reference": "node/4311743350"
    },
    "road_label": "Via Rápida da Caparica",
-   "display_name": "Via Rápida da Caparica - Radar",
+   "display_name": "Via Rápida da Caparica - Radar (Via Rápida da Caparica - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743349",
-   "name": "Via Rápida da Caparica - Radar",
+   "name": "Via Rápida da Caparica - Radar (Via Rápida da Caparica - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.663666,
    "longitude": -9.181114,
@@ -1626,12 +1629,12 @@
     "reference": "node/4311743349"
    },
    "road_label": "Via Rápida da Caparica",
-   "display_name": "Via Rápida da Caparica - Radar",
+   "display_name": "Via Rápida da Caparica - Radar (Via Rápida da Caparica - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11074036561",
-   "name": "EN5 - Radar",
+   "name": "EN5 - Radar (EN5 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.679422,
    "longitude": -8.923235,
@@ -1652,12 +1655,12 @@
     "reference": "node/11074036561"
    },
    "road_label": "EN5",
-   "display_name": "EN5 - Radar",
+   "display_name": "EN5 - Radar (EN5 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4707352314",
-   "name": "EN6 - Radar",
+   "name": "EN6 - Radar (EN6 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.685477,
    "longitude": -9.310361,
@@ -1678,12 +1681,12 @@
     "reference": "node/4707352314"
    },
    "road_label": "EN6",
-   "display_name": "EN6 - Radar",
+   "display_name": "EN6 - Radar (EN6 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12377402087",
-   "name": "EN4 - Radar de velocidade média",
+   "name": "EN4 - Radar de velocidade média (EN4 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.694281,
    "longitude": -8.771793,
@@ -1704,12 +1707,12 @@
     "reference": "node/12377402087"
    },
    "road_label": "EN4",
-   "display_name": "EN4 - Radar de velocidade média",
+   "display_name": "EN4 - Radar de velocidade média (EN4 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1139053291",
-   "name": "EN6 - Radar",
+   "name": "EN6 - Radar (EN6 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.694865,
    "longitude": -9.206308,
@@ -1730,12 +1733,12 @@
     "reference": "node/1139053291"
    },
    "road_label": "EN6",
-   "display_name": "EN6 - Radar",
+   "display_name": "EN6 - Radar (EN6 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294762312",
-   "name": "Avenida de Brasília - Radar",
+   "name": "Avenida de Brasília - Radar (Avenida de Brasília - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.69527,
    "longitude": -9.202956,
@@ -1756,12 +1759,12 @@
     "reference": "node/4294762312"
    },
    "road_label": "Avenida de Brasília",
-   "display_name": "Avenida de Brasília - Radar",
+   "display_name": "Avenida de Brasília - Radar (Avenida de Brasília - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504295",
-   "name": "Avenida de Brasília - Radar",
+   "name": "Avenida de Brasília - Radar (Avenida de Brasília - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.696964,
    "longitude": -9.189986,
@@ -1782,12 +1785,12 @@
     "reference": "node/11223504295"
    },
    "road_label": "Avenida de Brasília",
-   "display_name": "Avenida de Brasília - Radar",
+   "display_name": "Avenida de Brasília - Radar (Avenida de Brasília - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14192170536",
-   "name": "EN 6-7 - Radar",
+   "name": "EN 6-7 - Radar (EN 6-7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.699536,
    "longitude": -9.333364,
@@ -1808,12 +1811,12 @@
     "reference": "node/14192170536"
    },
    "road_label": "EN 6-7",
-   "display_name": "EN 6-7 - Radar",
+   "display_name": "EN 6-7 - Radar (EN 6-7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4708938654",
-   "name": "EN 6-3 - Radar",
+   "name": "EN 6-3 - Radar (EN 6-3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.705916,
    "longitude": -9.263005,
@@ -1834,12 +1837,12 @@
     "reference": "node/4708938654"
    },
    "road_label": "EN 6-3",
-   "display_name": "EN 6-3 - Radar",
+   "display_name": "EN 6-3 - Radar (EN 6-3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12377365283",
-   "name": "EN4 - Radar de velocidade média",
+   "name": "EN4 - Radar de velocidade média (EN4 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.707913,
    "longitude": -8.828467,
@@ -1860,12 +1863,12 @@
     "reference": "node/12377365283"
    },
    "road_label": "EN4",
-   "display_name": "EN4 - Radar de velocidade média",
+   "display_name": "EN4 - Radar de velocidade média (EN4 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4707450772",
-   "name": "EN 6-3 - Radar",
+   "name": "EN 6-3 - Radar (EN 6-3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.708454,
    "longitude": -9.264022,
@@ -1886,12 +1889,12 @@
     "reference": "node/4707450772"
    },
    "road_label": "EN 6-3",
-   "display_name": "EN 6-3 - Radar",
+   "display_name": "EN 6-3 - Radar (EN 6-3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504296",
-   "name": "Avenida das Descobertas - Radar",
+   "name": "Avenida das Descobertas - Radar (Avenida das Descobertas - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.711238,
    "longitude": -9.21485,
@@ -1912,12 +1915,12 @@
     "reference": "node/11223504296"
    },
    "road_label": "Avenida das Descobertas",
-   "display_name": "Avenida das Descobertas - Radar",
+   "display_name": "Avenida das Descobertas - Radar (Avenida das Descobertas - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9795396942",
-   "name": "Avenida das Descobertas - Radar",
+   "name": "Avenida das Descobertas - Radar (Avenida das Descobertas - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.711954,
    "longitude": -9.21459,
@@ -1938,12 +1941,12 @@
     "reference": "node/9795396942"
    },
    "road_label": "Avenida das Descobertas",
-   "display_name": "Avenida das Descobertas - Radar",
+   "display_name": "Avenida das Descobertas - Radar (Avenida das Descobertas - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4188736369",
-   "name": "Autoestrada da Costa do Estoril - Radar",
+   "name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.713493,
    "longitude": -9.258366,
@@ -1964,12 +1967,12 @@
     "reference": "node/4188736369"
    },
    "road_label": "Autoestrada da Costa do Estoril",
-   "display_name": "Autoestrada da Costa do Estoril - Radar",
+   "display_name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14169617188",
-   "name": "EN10 - Radar de velocidade média",
+   "name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.714704,
    "longitude": -8.617032,
@@ -1990,12 +1993,12 @@
     "reference": "node/14169617188"
    },
    "road_label": "EN10",
-   "display_name": "EN10 - Radar de velocidade média",
+   "display_name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14449272805",
-   "name": "Rua Antero de Quental - Radar",
+   "name": "Rua Antero de Quental - Radar (Rua Antero de Quental - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.715678,
    "longitude": -8.943153,
@@ -2016,12 +2019,12 @@
     "reference": "node/14449272805"
    },
    "road_label": "Rua Antero de Quental",
-   "display_name": "Rua Antero de Quental - Radar",
+   "display_name": "Rua Antero de Quental - Radar (Rua Antero de Quental - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n205329839",
-   "name": "Avenida de Ceuta - Radar",
+   "name": "Avenida de Ceuta - Radar (Avenida de Ceuta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.716496,
    "longitude": -9.175529,
@@ -2042,12 +2045,12 @@
     "reference": "node/205329839"
    },
    "road_label": "Avenida de Ceuta",
-   "display_name": "Avenida de Ceuta - Radar",
+   "display_name": "Avenida de Ceuta - Radar (Avenida de Ceuta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743370",
-   "name": "Autoestrada da Costa do Estoril - Radar",
+   "name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.716749,
    "longitude": -9.231862,
@@ -2068,12 +2071,12 @@
     "reference": "node/4311743370"
    },
    "road_label": "Autoestrada da Costa do Estoril",
-   "display_name": "Autoestrada da Costa do Estoril - Radar",
+   "display_name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11120956806",
-   "name": "PVG - Radar",
+   "name": "PVG - Radar (PVG - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.716868,
    "longitude": -8.94626,
@@ -2094,12 +2097,12 @@
     "reference": "node/11120956806"
    },
    "road_label": "PVG",
-   "display_name": "PVG - Radar",
+   "display_name": "PVG - Radar (PVG - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743369",
-   "name": "Autoestrada da Costa do Estoril - Radar",
+   "name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.718051,
    "longitude": -9.250942,
@@ -2120,12 +2123,12 @@
     "reference": "node/4311743369"
    },
    "road_label": "Autoestrada da Costa do Estoril",
-   "display_name": "Autoestrada da Costa do Estoril - Radar",
+   "display_name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n82779644",
-   "name": "IP7 - Radar",
+   "name": "IP7 - Radar (IP7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.722881,
    "longitude": -9.175933,
@@ -2146,12 +2149,12 @@
     "reference": "node/82779644"
    },
    "road_label": "IP7",
-   "display_name": "IP7 - Radar",
+   "display_name": "IP7 - Radar (IP7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504297",
-   "name": "Avenida de Ceuta - Radar",
+   "name": "Avenida de Ceuta - Radar (Avenida de Ceuta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.72432,
    "longitude": -9.173635,
@@ -2172,12 +2175,12 @@
     "reference": "node/11223504297"
    },
    "road_label": "Avenida de Ceuta",
-   "display_name": "Avenida de Ceuta - Radar",
+   "display_name": "Avenida de Ceuta - Radar (Avenida de Ceuta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504298",
-   "name": "Túnel do Marquês - Radar",
+   "name": "Túnel do Marquês - Radar (Túnel do Marquês - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.724975,
    "longitude": -9.154822,
@@ -2201,12 +2204,12 @@
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "trunk",
-   "display_name": "Túnel do Marquês - Radar",
+   "display_name": "Túnel do Marquês - Radar (Túnel do Marquês - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3511124952",
-   "name": "Autoestrada da Costa do Estoril - Radar",
+   "name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.725497,
    "longitude": -9.19007,
@@ -2227,12 +2230,12 @@
     "reference": "node/3511124952"
    },
    "road_label": "Autoestrada da Costa do Estoril",
-   "display_name": "Autoestrada da Costa do Estoril - Radar",
+   "display_name": "Autoestrada da Costa do Estoril - Radar (Autoestrada da Costa do Estoril - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11225878598",
-   "name": "EN 249-3 - Radar",
+   "name": "EN 249-3 - Radar (EN 249-3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.726793,
    "longitude": -9.296214,
@@ -2253,12 +2256,12 @@
     "reference": "node/11225878598"
    },
    "road_label": "EN 249-3",
-   "display_name": "EN 249-3 - Radar",
+   "display_name": "EN 249-3 - Radar (EN 249-3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743371",
-   "name": "IP7 - Radar",
+   "name": "IP7 - Radar (IP7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.726854,
    "longitude": -9.172745,
@@ -2279,12 +2282,12 @@
     "reference": "node/4311743371"
    },
    "road_label": "IP7",
-   "display_name": "IP7 - Radar",
+   "display_name": "IP7 - Radar (IP7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9358547999",
-   "name": "PVG - Radar de velocidade média",
+   "name": "PVG - Radar de velocidade média (PVG - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.727857,
    "longitude": -8.991024,
@@ -2305,12 +2308,12 @@
     "reference": "node/9358547999"
    },
    "road_label": "PVG",
-   "display_name": "PVG - Radar de velocidade média",
+   "display_name": "PVG - Radar de velocidade média (PVG - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1120362132",
-   "name": "Avenida Miguel Torga - Radar",
+   "name": "Avenida Miguel Torga - Radar (Avenida Miguel Torga - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.730241,
    "longitude": -9.161403,
@@ -2331,12 +2334,12 @@
     "reference": "node/1120362132"
    },
    "road_label": "Avenida Miguel Torga",
-   "display_name": "Avenida Miguel Torga - Radar",
+   "display_name": "Avenida Miguel Torga - Radar (Avenida Miguel Torga - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12396071949",
-   "name": "Avenida Calouste Gulbenkian - Radar",
+   "name": "Avenida Calouste Gulbenkian - Radar (Avenida Calouste Gulbenkian - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.732326,
    "longitude": -9.164466,
@@ -2357,12 +2360,12 @@
     "reference": "node/12396071949"
    },
    "road_label": "Avenida Calouste Gulbenkian",
-   "display_name": "Avenida Calouste Gulbenkian - Radar",
+   "display_name": "Avenida Calouste Gulbenkian - Radar (Avenida Calouste Gulbenkian - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9799243447",
-   "name": "Avenida Infante Dom Henrique - Radar",
+   "name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.734237,
    "longitude": -9.104151,
@@ -2383,12 +2386,12 @@
     "reference": "node/9799243447"
    },
    "road_label": "Avenida Infante Dom Henrique",
-   "display_name": "Avenida Infante Dom Henrique - Radar",
+   "display_name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14169617189",
-   "name": "EN10 - Radar de velocidade média",
+   "name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.734594,
    "longitude": -8.651893,
@@ -2409,12 +2412,12 @@
     "reference": "node/14169617189"
    },
    "road_label": "EN10",
-   "display_name": "EN10 - Radar de velocidade média",
+   "display_name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11983575437",
-   "name": "PVG - Radar de velocidade média",
+   "name": "PVG - Radar de velocidade média (PVG - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.737045,
    "longitude": -9.009301,
@@ -2435,12 +2438,12 @@
     "reference": "node/11983575437"
    },
    "road_label": "PVG",
-   "display_name": "PVG - Radar de velocidade média",
+   "display_name": "PVG - Radar de velocidade média (PVG - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3506676019",
-   "name": "Avenida General Correia Barreto/Radial de Benfica - Radar",
+   "name": "Avenida General Correia Barreto/Radial de Benfica - Radar (Avenida General Correia Barreto/Radial de Benfica - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.741225,
    "longitude": -9.177887,
@@ -2461,12 +2464,12 @@
     "reference": "node/3506676019"
    },
    "road_label": "Avenida General Correia Barreto/Radial de Benfica",
-   "display_name": "Avenida General Correia Barreto/Radial de Benfica - Radar",
+   "display_name": "Avenida General Correia Barreto/Radial de Benfica - Radar (Avenida General Correia Barreto/Radial de Benfica - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294758626",
-   "name": "Avenida Afonso Costa - Radar",
+   "name": "Avenida Afonso Costa - Radar (Avenida Afonso Costa - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.741715,
    "longitude": -9.129867,
@@ -2487,12 +2490,12 @@
     "reference": "node/4294758626"
    },
    "road_label": "Avenida Afonso Costa",
-   "display_name": "Avenida Afonso Costa - Radar",
+   "display_name": "Avenida Afonso Costa - Radar (Avenida Afonso Costa - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294750863",
-   "name": "Avenida João XXI - Radar",
+   "name": "Avenida João XXI - Radar (Avenida João XXI - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.741885,
    "longitude": -9.143471,
@@ -2513,12 +2516,12 @@
     "reference": "node/4294750863"
    },
    "road_label": "Avenida João XXI",
-   "display_name": "Avenida João XXI - Radar",
+   "display_name": "Avenida João XXI - Radar (Avenida João XXI - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223541078",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.742226,
    "longitude": -9.204686,
@@ -2541,12 +2544,12 @@
     "reference": "node/11223541078"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14192148391",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.742909,
    "longitude": -9.204979,
@@ -2567,12 +2570,12 @@
     "reference": "node/14192148391"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4139225820",
-   "name": "Avenida General Correia Barreto/Radial de Benfica - Radar",
+   "name": "Avenida General Correia Barreto/Radial de Benfica - Radar (Avenida General Correia Barreto/Radial de Benfica - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.743376,
    "longitude": -9.182495,
@@ -2593,12 +2596,12 @@
     "reference": "node/4139225820"
    },
    "road_label": "Avenida General Correia Barreto/Radial de Benfica",
-   "display_name": "Avenida General Correia Barreto/Radial de Benfica - Radar",
+   "display_name": "Avenida General Correia Barreto/Radial de Benfica - Radar (Avenida General Correia Barreto/Radial de Benfica - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13378565233",
-   "name": "Avenida dos Combatentes - Radar",
+   "name": "Avenida dos Combatentes - Radar (Avenida dos Combatentes - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.744051,
    "longitude": -9.161224,
@@ -2619,12 +2622,12 @@
     "reference": "node/13378565233"
    },
    "road_label": "Avenida dos Combatentes",
-   "display_name": "Avenida dos Combatentes - Radar",
+   "display_name": "Avenida dos Combatentes - Radar (Avenida dos Combatentes - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13373002439",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.744187,
    "longitude": -9.206143,
@@ -2645,12 +2648,12 @@
     "reference": "node/13373002439"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3506676021",
-   "name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar",
+   "name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar (Avenida Eusébio da Silva Ferreira/2ª Circular - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.745282,
    "longitude": -9.19417,
@@ -2671,12 +2674,12 @@
     "reference": "node/3506676021"
    },
    "road_label": "Avenida Eusébio da Silva Ferreira/2ª Circular",
-   "display_name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar",
+   "display_name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar (Avenida Eusébio da Silva Ferreira/2ª Circular - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3998579015",
-   "name": "Avenida da República - Radar",
+   "name": "Avenida da República - Radar (Avenida da República - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.745598,
    "longitude": -9.14776,
@@ -2697,12 +2700,12 @@
     "reference": "node/3998579015"
    },
    "road_label": "Avenida da República",
-   "display_name": "Avenida da República - Radar",
+   "display_name": "Avenida da República - Radar (Avenida da República - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4592386394",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.747238,
    "longitude": -9.208937,
@@ -2723,12 +2726,12 @@
     "reference": "node/4592386394"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5248146180",
-   "name": "IC19 - Radar",
+   "name": "IC19 - Radar (IC19 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.747556,
    "longitude": -9.26229,
@@ -2749,12 +2752,12 @@
     "reference": "node/5248146180"
    },
    "road_label": "IC19",
-   "display_name": "IC19 - Radar",
+   "display_name": "IC19 - Radar (IC19 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294758628",
-   "name": "Avenida Marechal António de Spínola - Radar",
+   "name": "Avenida Marechal António de Spínola - Radar (Avenida Marechal António de Spínola - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.748026,
    "longitude": -9.12157,
@@ -2775,12 +2778,12 @@
     "reference": "node/4294758628"
    },
    "road_label": "Avenida Marechal António de Spínola",
-   "display_name": "Avenida Marechal António de Spínola - Radar",
+   "display_name": "Avenida Marechal António de Spínola - Radar (Avenida Marechal António de Spínola - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11221471392",
-   "name": "Avenida Almirante Gago Coutinho - Radar",
+   "name": "Avenida Almirante Gago Coutinho - Radar (Avenida Almirante Gago Coutinho - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.748153,
    "longitude": -9.130944,
@@ -2801,12 +2804,12 @@
     "reference": "node/11221471392"
    },
    "road_label": "Avenida Almirante Gago Coutinho",
-   "display_name": "Avenida Almirante Gago Coutinho - Radar",
+   "display_name": "Avenida Almirante Gago Coutinho - Radar (Avenida Almirante Gago Coutinho - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294758627",
-   "name": "Avenida Marechal António de Spínola - Radar",
+   "name": "Avenida Marechal António de Spínola - Radar (Avenida Marechal António de Spínola - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.748352,
    "longitude": -9.120596,
@@ -2827,12 +2830,12 @@
     "reference": "node/4294758627"
    },
    "road_label": "Avenida Marechal António de Spínola",
-   "display_name": "Avenida Marechal António de Spínola - Radar",
+   "display_name": "Avenida Marechal António de Spínola - Radar (Avenida Marechal António de Spínola - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504299",
-   "name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar",
+   "name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar (Avenida Eusébio da Silva Ferreira/2ª Circular - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.748627,
    "longitude": -9.189487,
@@ -2853,12 +2856,12 @@
     "reference": "node/11223504299"
    },
    "road_label": "Avenida Eusébio da Silva Ferreira/2ª Circular",
-   "display_name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar",
+   "display_name": "Avenida Eusébio da Silva Ferreira/2ª Circular - Radar (Avenida Eusébio da Silva Ferreira/2ª Circular - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5248146181",
-   "name": "IC19 - Radar",
+   "name": "IC19 - Radar (IC19 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.748787,
    "longitude": -9.255076,
@@ -2879,12 +2882,12 @@
     "reference": "node/5248146181"
    },
    "road_label": "IC19",
-   "display_name": "IC19 - Radar",
+   "display_name": "IC19 - Radar (IC19 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11221471393",
-   "name": "Avenida Lusíada - Radar",
+   "name": "Avenida Lusíada - Radar (Avenida Lusíada - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.74982,
    "longitude": -9.17598,
@@ -2905,12 +2908,12 @@
     "reference": "node/11221471393"
    },
    "road_label": "Avenida Lusíada",
-   "display_name": "Avenida Lusíada - Radar",
+   "display_name": "Avenida Lusíada - Radar (Avenida Lusíada - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11221471394",
-   "name": "Avenida Lusíada - Radar",
+   "name": "Avenida Lusíada - Radar (Avenida Lusíada - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.750813,
    "longitude": -9.184225,
@@ -2931,12 +2934,12 @@
     "reference": "node/11221471394"
    },
    "road_label": "Avenida Lusíada",
-   "display_name": "Avenida Lusíada - Radar",
+   "display_name": "Avenida Lusíada - Radar (Avenida Lusíada - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9799243458",
-   "name": "Campo Grande - Radar",
+   "name": "Campo Grande - Radar (Campo Grande - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.751291,
    "longitude": -9.149429,
@@ -2957,12 +2960,12 @@
     "reference": "node/9799243458"
    },
    "road_label": "Campo Grande",
-   "display_name": "Campo Grande - Radar",
+   "display_name": "Campo Grande - Radar (Campo Grande - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11673016898",
-   "name": "IC19 - Radar de velocidade média",
+   "name": "IC19 - Radar de velocidade média (IC19 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.751618,
    "longitude": -9.287289,
@@ -2983,12 +2986,12 @@
     "reference": "node/11673016898"
    },
    "road_label": "IC19",
-   "display_name": "IC19 - Radar de velocidade média",
+   "display_name": "IC19 - Radar de velocidade média (IC19 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4179250153",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.752456,
    "longitude": -9.20994,
@@ -3009,12 +3012,12 @@
     "reference": "node/4179250153"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294758629",
-   "name": "Avenida Almirante Gago Coutinho - Radar",
+   "name": "Avenida Almirante Gago Coutinho - Radar (Avenida Almirante Gago Coutinho - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.752604,
    "longitude": -9.130663,
@@ -3035,12 +3038,12 @@
     "reference": "node/4294758629"
    },
    "road_label": "Avenida Almirante Gago Coutinho",
-   "display_name": "Avenida Almirante Gago Coutinho - Radar",
+   "display_name": "Avenida Almirante Gago Coutinho - Radar (Avenida Almirante Gago Coutinho - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4592386393",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.75393,
    "longitude": -9.208877,
@@ -3061,12 +3064,12 @@
     "reference": "node/4592386393"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14192250405",
-   "name": "IC19 - Radar de velocidade média",
+   "name": "IC19 - Radar de velocidade média (IC19 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.75826,
    "longitude": -9.292719,
@@ -3087,12 +3090,12 @@
     "reference": "node/14192250405"
    },
    "road_label": "IC19",
-   "display_name": "IC19 - Radar de velocidade média",
+   "display_name": "IC19 - Radar de velocidade média (IC19 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223541079",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.758527,
    "longitude": -9.206698,
@@ -3113,12 +3116,12 @@
     "reference": "node/11223541079"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9769720907",
-   "name": "Avenida Marechal Gomes da Costa - Radar",
+   "name": "Avenida Marechal Gomes da Costa - Radar (Avenida Marechal Gomes da Costa - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.76017,
    "longitude": -9.117415,
@@ -3139,12 +3142,12 @@
     "reference": "node/9769720907"
    },
    "road_label": "Avenida Marechal Gomes da Costa",
-   "display_name": "Avenida Marechal Gomes da Costa - Radar",
+   "display_name": "Avenida Marechal Gomes da Costa - Radar (Avenida Marechal Gomes da Costa - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4294750864",
-   "name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar",
+   "name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar (Avenida Marechal Craveiro Lopes/2ª Circular - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.763072,
    "longitude": -9.140142,
@@ -3165,12 +3168,12 @@
     "reference": "node/4294750864"
    },
    "road_label": "Avenida Marechal Craveiro Lopes/2ª Circular",
-   "display_name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar",
+   "display_name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar (Avenida Marechal Craveiro Lopes/2ª Circular - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9799243431",
-   "name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar",
+   "name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar (Avenida Marechal Craveiro Lopes/2ª Circular - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.763098,
    "longitude": -9.141478,
@@ -3191,12 +3194,12 @@
     "reference": "node/9799243431"
    },
    "road_label": "Avenida Marechal Craveiro Lopes/2ª Circular",
-   "display_name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar",
+   "display_name": "Avenida Marechal Craveiro Lopes/2ª Circular - Radar (Avenida Marechal Craveiro Lopes/2ª Circular - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n30909607",
-   "name": "IC19 - Radar",
+   "name": "IC19 - Radar (IC19 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.765882,
    "longitude": -9.304105,
@@ -3217,12 +3220,12 @@
     "reference": "node/30909607"
    },
    "road_label": "IC19",
-   "display_name": "IC19 - Radar",
+   "display_name": "IC19 - Radar (IC19 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11221458630",
-   "name": "Rua Doutor Luis Zamenhof - Radar",
+   "name": "Rua Doutor Luis Zamenhof - Radar (Rua Doutor Luis Zamenhof - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.766438,
    "longitude": -9.300515,
@@ -3243,12 +3246,12 @@
     "reference": "node/11221458630"
    },
    "road_label": "Rua Doutor Luis Zamenhof",
-   "display_name": "Rua Doutor Luis Zamenhof - Radar",
+   "display_name": "Rua Doutor Luis Zamenhof - Radar (Rua Doutor Luis Zamenhof - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10882013447",
-   "name": "Avenida Padre Cruz - Radar",
+   "name": "Avenida Padre Cruz - Radar (Avenida Padre Cruz - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.768014,
    "longitude": -9.164931,
@@ -3269,12 +3272,12 @@
     "reference": "node/10882013447"
    },
    "road_label": "Avenida Padre Cruz",
-   "display_name": "Avenida Padre Cruz - Radar",
+   "display_name": "Avenida Padre Cruz - Radar (Avenida Padre Cruz - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10882013448",
-   "name": "Avenida Padre Cruz - Radar",
+   "name": "Avenida Padre Cruz - Radar (Avenida Padre Cruz - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.768988,
    "longitude": -9.164744,
@@ -3295,12 +3298,12 @@
     "reference": "node/10882013448"
    },
    "road_label": "Avenida Padre Cruz",
-   "display_name": "Avenida Padre Cruz - Radar",
+   "display_name": "Avenida Padre Cruz - Radar (Avenida Padre Cruz - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504290",
-   "name": "Avenida Infante Dom Henrique - Radar",
+   "name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.77171,
    "longitude": -9.104831,
@@ -3321,12 +3324,12 @@
     "reference": "node/11223504290"
    },
    "road_label": "Avenida Infante Dom Henrique",
-   "display_name": "Avenida Infante Dom Henrique - Radar",
+   "display_name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504291",
-   "name": "Avenida Santos e Castro - Radar",
+   "name": "Avenida Santos e Castro - Radar (Avenida Santos e Castro - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.774816,
    "longitude": -9.144216,
@@ -3347,12 +3350,12 @@
     "reference": "node/11223504291"
    },
    "road_label": "Avenida Santos e Castro",
-   "display_name": "Avenida Santos e Castro - Radar",
+   "display_name": "Avenida Santos e Castro - Radar (Avenida Santos e Castro - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11983575438",
-   "name": "PVG - Radar de velocidade média",
+   "name": "PVG - Radar de velocidade média (PVG - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.777469,
    "longitude": -9.06366,
@@ -3373,12 +3376,12 @@
     "reference": "node/11983575438"
    },
    "road_label": "PVG",
-   "display_name": "PVG - Radar de velocidade média",
+   "display_name": "PVG - Radar de velocidade média (PVG - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11225878597",
-   "name": "Avenida Cidade do Porto/2ª Circular - Radar",
+   "name": "Avenida Cidade do Porto/2ª Circular - Radar (Avenida Cidade do Porto/2ª Circular - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.777744,
    "longitude": -9.122888,
@@ -3399,12 +3402,12 @@
     "reference": "node/11225878597"
    },
    "road_label": "Avenida Cidade do Porto/2ª Circular",
-   "display_name": "Avenida Cidade do Porto/2ª Circular - Radar",
+   "display_name": "Avenida Cidade do Porto/2ª Circular - Radar (Avenida Cidade do Porto/2ª Circular - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223504293",
-   "name": "Avenida Doutor Alfredo Bensaúde - Radar",
+   "name": "Avenida Doutor Alfredo Bensaúde - Radar (Avenida Doutor Alfredo Bensaúde - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.777845,
    "longitude": -9.113875,
@@ -3425,12 +3428,12 @@
     "reference": "node/11223504293"
    },
    "road_label": "Avenida Doutor Alfredo Bensaúde",
-   "display_name": "Avenida Doutor Alfredo Bensaúde - Radar",
+   "display_name": "Avenida Doutor Alfredo Bensaúde - Radar (Avenida Doutor Alfredo Bensaúde - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12109290380",
-   "name": "IP7 - Radar",
+   "name": "IP7 - Radar (IP7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.777987,
    "longitude": -9.157889,
@@ -3451,12 +3454,12 @@
     "reference": "node/12109290380"
    },
    "road_label": "IP7",
-   "display_name": "IP7 - Radar",
+   "display_name": "IP7 - Radar (IP7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1559131169",
-   "name": "Avenida Cidade do Porto/2ª Circular - Radar",
+   "name": "Avenida Cidade do Porto/2ª Circular - Radar (Avenida Cidade do Porto/2ª Circular - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.778279,
    "longitude": -9.123648,
@@ -3477,12 +3480,12 @@
     "reference": "node/1559131169"
    },
    "road_label": "Avenida Cidade do Porto/2ª Circular",
-   "display_name": "Avenida Cidade do Porto/2ª Circular - Radar",
+   "display_name": "Avenida Cidade do Porto/2ª Circular - Radar (Avenida Cidade do Porto/2ª Circular - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206091735",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.783501,
    "longitude": -9.180072,
@@ -3503,12 +3506,12 @@
     "reference": "node/11206091735"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n888498553",
-   "name": "Rua de Angola - Radar",
+   "name": "Rua de Angola - Radar (Rua de Angola - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.788152,
    "longitude": -9.169249,
@@ -3530,12 +3533,12 @@
     "reference": "node/888498553"
    },
    "road_label": "Rua de Angola",
-   "display_name": "Rua de Angola - Radar",
+   "display_name": "Rua de Angola - Radar (Rua de Angola - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206091734",
-   "name": "A36 - Radar",
+   "name": "A36 - Radar (A36 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.792111,
    "longitude": -9.168696,
@@ -3556,12 +3559,12 @@
     "reference": "node/11206091734"
    },
    "road_label": "A36",
-   "display_name": "A36 - Radar",
+   "display_name": "A36 - Radar (A36 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5910039074",
-   "name": "Avenida das Acácias - Radar",
+   "name": "Avenida das Acácias - Radar (Avenida das Acácias - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.793014,
    "longitude": -9.194837,
@@ -3585,12 +3588,12 @@
     "reference": "node/5910039074"
    },
    "road_label": "Avenida das Acácias",
-   "display_name": "Avenida das Acácias - Radar",
+   "display_name": "Avenida das Acácias - Radar (Avenida das Acácias - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10929719916",
-   "name": "EN118 - Radar",
+   "name": "EN118 - Radar (EN118 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.793248,
    "longitude": -8.880732,
@@ -3611,12 +3614,12 @@
     "reference": "node/10929719916"
    },
    "road_label": "EN118",
-   "display_name": "EN118 - Radar",
+   "display_name": "EN118 - Radar (EN118 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206098637",
-   "name": "PVG - Radar",
+   "name": "PVG - Radar (PVG - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.794354,
    "longitude": -9.116901,
@@ -3637,12 +3640,12 @@
     "reference": "node/11206098637"
    },
    "road_label": "PVG",
-   "display_name": "PVG - Radar",
+   "display_name": "PVG - Radar (PVG - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9802436838",
-   "name": "Avenida das Acácias - Radar",
+   "name": "Avenida das Acácias - Radar (Avenida das Acácias - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.794575,
    "longitude": -9.195306,
@@ -3664,12 +3667,12 @@
     "reference": "node/9802436838"
    },
    "road_label": "Avenida das Acácias",
-   "display_name": "Avenida das Acácias - Radar",
+   "display_name": "Avenida das Acácias - Radar (Avenida das Acácias - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4075779230",
-   "name": "Autoestrada do Norte - Radar",
+   "name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.798888,
    "longitude": -9.109324,
@@ -3690,12 +3693,12 @@
     "reference": "node/4075779230"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar",
+   "display_name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4087504678",
-   "name": "EN247 - Radar",
+   "name": "EN247 - Radar (EN247 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.799692,
    "longitude": -9.415031,
@@ -3717,12 +3720,12 @@
     "reference": "node/4087504678"
    },
    "road_label": "EN247",
-   "display_name": "EN247 - Radar",
+   "display_name": "EN247 - Radar (EN247 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11206091736",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.800224,
    "longitude": -9.129733,
@@ -3743,12 +3746,12 @@
     "reference": "node/11206091736"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13370654530",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.802865,
    "longitude": -9.13926,
@@ -3769,12 +3772,12 @@
     "reference": "node/13370654530"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n26211793",
-   "name": "IC17 - Radar",
+   "name": "IC17 - Radar (IC17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.803255,
    "longitude": -9.145313,
@@ -3795,12 +3798,12 @@
     "reference": "node/26211793"
    },
    "road_label": "IC17",
-   "display_name": "IC17 - Radar",
+   "display_name": "IC17 - Radar (IC17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9741707044",
-   "name": "EN4 - Radar",
+   "name": "EN4 - Radar (EN4 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.814102,
    "longitude": -7.476945,
@@ -3821,12 +3824,12 @@
     "reference": "node/9741707044"
    },
    "road_label": "EN4",
-   "display_name": "EN4 - Radar",
+   "display_name": "EN4 - Radar (EN4 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311743375",
-   "name": "Autoestrada do Norte - Radar",
+   "name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.815612,
    "longitude": -9.101281,
@@ -3847,12 +3850,12 @@
     "reference": "node/4311743375"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar",
+   "display_name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13521562964",
-   "name": "IC2 - Radar de velocidade média",
+   "name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.83102,
    "longitude": -9.079163,
@@ -3873,12 +3876,12 @@
     "reference": "node/13521562964"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar de velocidade média",
+   "display_name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13521562963",
-   "name": "IC2 - Radar de velocidade média",
+   "name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.848007,
    "longitude": -9.086441,
@@ -3899,12 +3902,12 @@
     "reference": "node/13521562963"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar de velocidade média",
+   "display_name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11478611651",
-   "name": "EN119 - Radar",
+   "name": "EN119 - Radar (EN119 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.864743,
    "longitude": -8.694115,
@@ -3925,12 +3928,12 @@
     "reference": "node/11478611651"
    },
    "road_label": "EN119",
-   "display_name": "EN119 - Radar",
+   "display_name": "EN119 - Radar (EN119 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n26203871",
-   "name": "Autoestrada do Oeste - Radar",
+   "name": "Autoestrada do Oeste - Radar (Autoestrada do Oeste - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.866637,
    "longitude": -9.199681,
@@ -3951,12 +3954,12 @@
     "reference": "node/26203871"
    },
    "road_label": "Autoestrada do Oeste",
-   "display_name": "Autoestrada do Oeste - Radar",
+   "display_name": "Autoestrada do Oeste - Radar (Autoestrada do Oeste - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11223541080",
-   "name": "EN118 - Radar",
+   "name": "EN118 - Radar (EN118 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.881486,
    "longitude": -8.881295,
@@ -3977,12 +3980,12 @@
     "reference": "node/11223541080"
    },
    "road_label": "EN118",
-   "display_name": "EN118 - Radar",
+   "display_name": "EN118 - Radar (EN118 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12110508494",
-   "name": "EN119 - Radar",
+   "name": "EN119 - Radar (EN119 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.902656,
    "longitude": -8.634938,
@@ -4003,12 +4006,12 @@
     "reference": "node/12110508494"
    },
    "road_label": "EN119",
-   "display_name": "EN119 - Radar",
+   "display_name": "EN119 - Radar (EN119 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12572339373",
-   "name": "EN10 - Radar de velocidade média",
+   "name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.924661,
    "longitude": -8.891163,
@@ -4029,12 +4032,12 @@
     "reference": "node/12572339373"
    },
    "road_label": "EN10",
-   "display_name": "EN10 - Radar de velocidade média",
+   "display_name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12572339374",
-   "name": "EN10 - Radar de velocidade média",
+   "name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 38.941143,
    "longitude": -8.942166,
@@ -4055,12 +4058,12 @@
     "reference": "node/12572339374"
    },
    "road_label": "EN10",
-   "display_name": "EN10 - Radar de velocidade média",
+   "display_name": "EN10 - Radar de velocidade média (EN10 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11478667734",
-   "name": "EN251 - Radar",
+   "name": "EN251 - Radar (EN251 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 38.97582,
    "longitude": -8.453095,
@@ -4081,12 +4084,12 @@
     "reference": "node/11478667734"
    },
    "road_label": "EN251",
-   "display_name": "EN251 - Radar",
+   "display_name": "EN251 - Radar (EN251 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n2506911981",
-   "name": "ER243 - Radar",
+   "name": "ER243 - Radar (ER243 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.053046,
    "longitude": -7.893755,
@@ -4108,12 +4111,12 @@
     "reference": "node/2506911981"
    },
    "road_label": "ER243",
-   "display_name": "ER243 - Radar",
+   "display_name": "ER243 - Radar (ER243 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4311238914",
-   "name": "Autoestrada do Norte - Radar",
+   "name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.11325,
    "longitude": -8.925796,
@@ -4134,12 +4137,12 @@
     "reference": "node/4311238914"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar",
+   "display_name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14453592271",
-   "name": "Autoestrada do Norte - Radar de velocidade média",
+   "name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 39.218347,
    "longitude": -8.77344,
@@ -4160,12 +4163,12 @@
     "reference": "node/14453592271"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar de velocidade média",
+   "display_name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14453592270",
-   "name": "Autoestrada do Norte - Radar de velocidade média",
+   "name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 39.253782,
    "longitude": -8.737634,
@@ -4186,12 +4189,12 @@
     "reference": "node/14453592270"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar de velocidade média",
+   "display_name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10288048525",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.302906,
    "longitude": -9.058054,
@@ -4212,12 +4215,12 @@
     "reference": "node/10288048525"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1106420873",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.304159,
    "longitude": -9.055145,
@@ -4238,12 +4241,12 @@
     "reference": "node/1106420873"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10279141405",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.318684,
    "longitude": -9.012816,
@@ -4264,12 +4267,12 @@
     "reference": "node/10279141405"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10294008604",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.319574,
    "longitude": -9.011139,
@@ -4290,12 +4293,12 @@
     "reference": "node/10294008604"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10290156051",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.32032,
    "longitude": -9.054868,
@@ -4316,12 +4319,12 @@
     "reference": "node/10290156051"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10290156053",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.321381,
    "longitude": -9.053932,
@@ -4342,12 +4345,12 @@
     "reference": "node/10290156053"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10294008605",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.323682,
    "longitude": -9.008782,
@@ -4368,12 +4371,12 @@
     "reference": "node/10294008605"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6555775939",
-   "name": "EN361 - Radar",
+   "name": "EN361 - Radar (EN361 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.325125,
    "longitude": -9.007944,
@@ -4394,12 +4397,12 @@
     "reference": "node/6555775939"
    },
    "road_label": "EN361",
-   "display_name": "EN361 - Radar",
+   "display_name": "EN361 - Radar (EN361 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11136761877",
-   "name": "EN114 - Radar",
+   "name": "EN114 - Radar (EN114 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.344647,
    "longitude": -9.204348,
@@ -4420,12 +4423,12 @@
     "reference": "node/11136761877"
    },
    "road_label": "EN114",
-   "display_name": "EN114 - Radar",
+   "display_name": "EN114 - Radar (EN114 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3535131574",
-   "name": "EN114 - Radar",
+   "name": "EN114 - Radar (EN114 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.34476,
    "longitude": -9.206302,
@@ -4446,12 +4449,12 @@
     "reference": "node/3535131574"
    },
    "road_label": "EN114",
-   "display_name": "EN114 - Radar",
+   "display_name": "EN114 - Radar (EN114 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4362830626",
-   "name": "Avenida Luís Paiva e Sousa - Radar",
+   "name": "Avenida Luís Paiva e Sousa - Radar (Avenida Luís Paiva e Sousa - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.408175,
    "longitude": -9.143958,
@@ -4472,12 +4475,12 @@
     "reference": "node/4362830626"
    },
    "road_label": "Avenida Luís Paiva e Sousa",
-   "display_name": "Avenida Luís Paiva e Sousa - Radar",
+   "display_name": "Avenida Luís Paiva e Sousa - Radar (Avenida Luís Paiva e Sousa - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4193721648",
-   "name": "Avenida Luís Paiva e Sousa - Radar",
+   "name": "Avenida Luís Paiva e Sousa - Radar (Avenida Luís Paiva e Sousa - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.408605,
    "longitude": -9.143367,
@@ -4500,12 +4503,12 @@
     "reference": "node/4193721648"
    },
    "road_label": "Avenida Luís Paiva e Sousa",
-   "display_name": "Avenida Luís Paiva e Sousa - Radar",
+   "display_name": "Avenida Luís Paiva e Sousa - Radar (Avenida Luís Paiva e Sousa - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n682302418",
-   "name": "Avenida Infante Dom Henrique - Radar",
+   "name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.417011,
    "longitude": -9.150325,
@@ -4528,12 +4531,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Avenida Infante Dom Henrique - Radar",
+   "display_name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4388458815",
-   "name": "Avenida Infante Dom Henrique - Radar",
+   "name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.417747,
    "longitude": -9.151666,
@@ -4556,12 +4559,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Avenida Infante Dom Henrique - Radar",
+   "display_name": "Avenida Infante Dom Henrique - Radar (Avenida Infante Dom Henrique - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4424339362",
-   "name": "Rua da Palhagueira - Radar",
+   "name": "Rua da Palhagueira - Radar (Rua da Palhagueira - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.418151,
    "longitude": -9.137483,
@@ -4582,12 +4585,12 @@
     "reference": "node/4424339362"
    },
    "road_label": "Rua da Palhagueira",
-   "display_name": "Rua da Palhagueira - Radar",
+   "display_name": "Rua da Palhagueira - Radar (Rua da Palhagueira - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4424339364",
-   "name": "Rua da Palhagueira - Radar",
+   "name": "Rua da Palhagueira - Radar (Rua da Palhagueira - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.41825,
    "longitude": -9.133889,
@@ -4608,12 +4611,12 @@
     "reference": "node/4424339364"
    },
    "road_label": "Rua da Palhagueira",
-   "display_name": "Rua da Palhagueira - Radar",
+   "display_name": "Rua da Palhagueira - Radar (Rua da Palhagueira - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11381718381",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.425456,
    "longitude": -8.960302,
@@ -4634,12 +4637,12 @@
     "reference": "node/11381718381"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n687581115",
-   "name": "Autoestrada da Beira Interior - Radar",
+   "name": "Autoestrada da Beira Interior - Radar (Autoestrada da Beira Interior - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.490705,
    "longitude": -8.436586,
@@ -4660,12 +4663,12 @@
     "reference": "node/687581115"
    },
    "road_label": "Autoestrada da Beira Interior",
-   "display_name": "Autoestrada da Beira Interior - Radar",
+   "display_name": "Autoestrada da Beira Interior - Radar (Autoestrada da Beira Interior - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5431539851",
-   "name": "EN242 - Radar",
+   "name": "EN242 - Radar (EN242 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.58098,
    "longitude": -9.072553,
@@ -4690,12 +4693,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN242 - Radar",
+   "display_name": "EN242 - Radar (EN242 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5431539852",
-   "name": "EN242 - Radar",
+   "name": "EN242 - Radar (EN242 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.586135,
    "longitude": -9.070934,
@@ -4720,12 +4723,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN242 - Radar",
+   "display_name": "EN242 - Radar (EN242 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5431530822",
-   "name": "EN242 - Radar",
+   "name": "EN242 - Radar (EN242 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.587792,
    "longitude": -9.070923,
@@ -4748,12 +4751,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN242 - Radar",
+   "display_name": "EN242 - Radar (EN242 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5431530821",
-   "name": "EN242 - Radar",
+   "name": "EN242 - Radar (EN242 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.595114,
    "longitude": -9.066998,
@@ -4776,12 +4779,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN242 - Radar",
+   "display_name": "EN242 - Radar (EN242 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6122508451",
-   "name": "EN1 - Radar",
+   "name": "EN1 - Radar (EN1 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.670389,
    "longitude": -8.833411,
@@ -4802,12 +4805,12 @@
     "reference": "node/6122508451"
    },
    "road_label": "EN1",
-   "display_name": "EN1 - Radar",
+   "display_name": "EN1 - Radar (EN1 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7228501799",
-   "name": "EN 356-1 - Radar",
+   "name": "EN 356-1 - Radar (EN 356-1 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.710545,
    "longitude": -8.843552,
@@ -4828,12 +4831,12 @@
     "reference": "node/7228501799"
    },
    "road_label": "EN 356-1",
-   "display_name": "EN 356-1 - Radar",
+   "display_name": "EN 356-1 - Radar (EN 356-1 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12180187439",
-   "name": "EN 356-1 - Radar",
+   "name": "EN 356-1 - Radar (EN 356-1 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.711682,
    "longitude": -8.841215,
@@ -4854,12 +4857,12 @@
     "reference": "node/12180187439"
    },
    "road_label": "EN 356-1",
-   "display_name": "EN 356-1 - Radar",
+   "display_name": "EN 356-1 - Radar (EN 356-1 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6946059527",
-   "name": "Via de Penetração de Leiria - Câmara de trânsito",
+   "name": "Via de Penetração de Leiria - Câmara de trânsito (Via de Penetração de Leiria - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 39.745656,
    "longitude": -8.783537,
@@ -4880,12 +4883,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Via de Penetração de Leiria - Câmara de trânsito",
+   "display_name": "Via de Penetração de Leiria - Câmara de trânsito (Via de Penetração de Leiria - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n316516061",
-   "name": "EN242 - Radar",
+   "name": "EN242 - Radar (EN242 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.745905,
    "longitude": -8.88495,
@@ -4906,12 +4909,12 @@
     "reference": "node/316516061"
    },
    "road_label": "EN242",
-   "display_name": "EN242 - Radar",
+   "display_name": "EN242 - Radar (EN242 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10777008219",
-   "name": "EN113 - Radar",
+   "name": "EN113 - Radar (EN113 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.746157,
    "longitude": -8.795725,
@@ -4932,12 +4935,12 @@
     "reference": "node/10777008219"
    },
    "road_label": "EN113",
-   "display_name": "EN113 - Radar",
+   "display_name": "EN113 - Radar (EN113 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1279204939",
-   "name": "EN350 - Radar",
+   "name": "EN350 - Radar (EN350 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.753478,
    "longitude": -8.783595,
@@ -4958,12 +4961,12 @@
     "reference": "node/1279204939"
    },
    "road_label": "EN350",
-   "display_name": "EN350 - Radar",
+   "display_name": "EN350 - Radar (EN350 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6946059530",
-   "name": "A 8-1 - Câmara de trânsito",
+   "name": "A 8-1 - Câmara de trânsito (A 8-1 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 39.753525,
    "longitude": -8.775752,
@@ -4984,12 +4987,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "A 8-1 - Câmara de trânsito",
+   "display_name": "A 8-1 - Câmara de trânsito (A 8-1 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n456832690",
-   "name": "EN350 - Radar",
+   "name": "EN350 - Radar (EN350 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.754924,
    "longitude": -8.782176,
@@ -5010,12 +5013,12 @@
     "reference": "node/456832690"
    },
    "road_label": "EN350",
-   "display_name": "EN350 - Radar",
+   "display_name": "EN350 - Radar (EN350 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4560270237",
-   "name": "EN350 - Radar",
+   "name": "EN350 - Radar (EN350 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.761068,
    "longitude": -8.762196,
@@ -5036,12 +5039,12 @@
     "reference": "node/4560270237"
    },
    "road_label": "EN350",
-   "display_name": "EN350 - Radar",
+   "display_name": "EN350 - Radar (EN350 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10776980944",
-   "name": "EN350 - Radar",
+   "name": "EN350 - Radar (EN350 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.761733,
    "longitude": -8.757198,
@@ -5062,12 +5065,12 @@
     "reference": "node/10776980944"
    },
    "road_label": "EN350",
-   "display_name": "EN350 - Radar",
+   "display_name": "EN350 - Radar (EN350 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6946059544",
-   "name": "A 8-1 - Câmara de trânsito",
+   "name": "A 8-1 - Câmara de trânsito (A 8-1 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 39.765002,
    "longitude": -8.777812,
@@ -5088,12 +5091,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "A 8-1 - Câmara de trânsito",
+   "display_name": "A 8-1 - Câmara de trânsito (A 8-1 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4539425170",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.769467,
    "longitude": -8.770502,
@@ -5114,12 +5117,12 @@
     "reference": "node/4539425170"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13375582777",
-   "name": "IC8 - Radar",
+   "name": "IC8 - Radar (IC8 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.772634,
    "longitude": -8.003148,
@@ -5140,12 +5143,12 @@
     "reference": "node/13375582777"
    },
    "road_label": "IC8",
-   "display_name": "IC8 - Radar",
+   "display_name": "IC8 - Radar (IC8 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7202168563",
-   "name": "EN 349-1 - Radar",
+   "name": "EN 349-1 - Radar (EN 349-1 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.785263,
    "longitude": -8.843538,
@@ -5166,12 +5169,12 @@
     "reference": "node/7202168563"
    },
    "road_label": "EN 349-1",
-   "display_name": "EN 349-1 - Radar",
+   "display_name": "EN 349-1 - Radar (EN 349-1 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9499437126",
-   "name": "EN 349-1 - Radar",
+   "name": "EN 349-1 - Radar (EN 349-1 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.788476,
    "longitude": -8.849497,
@@ -5192,12 +5195,12 @@
     "reference": "node/9499437126"
    },
    "road_label": "EN 349-1",
-   "display_name": "EN 349-1 - Radar",
+   "display_name": "EN 349-1 - Radar (EN 349-1 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7650906671",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.843263,
    "longitude": -8.709802,
@@ -5218,12 +5221,12 @@
     "reference": "node/7650906671"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7650917923",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.848014,
    "longitude": -8.704173,
@@ -5244,12 +5247,12 @@
     "reference": "node/7650917923"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11682129740",
-   "name": "EN109 - Radar",
+   "name": "EN109 - Radar (EN109 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.907896,
    "longitude": -8.82136,
@@ -5270,12 +5273,12 @@
     "reference": "node/11682129740"
    },
    "road_label": "EN109",
-   "display_name": "EN109 - Radar",
+   "display_name": "EN109 - Radar (EN109 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12834591646",
-   "name": "IC8 - Câmara de trânsito",
+   "name": "IC8 - Câmara de trânsito (IC8 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 39.90796,
    "longitude": -8.482774,
@@ -5294,12 +5297,12 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "IC8 - Câmara de trânsito",
+   "display_name": "IC8 - Câmara de trânsito (IC8 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7241285278",
-   "name": "EN109 - Radar",
+   "name": "EN109 - Radar (EN109 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.913553,
    "longitude": -8.819923,
@@ -5320,12 +5323,12 @@
     "reference": "node/7241285278"
    },
    "road_label": "EN109",
-   "display_name": "EN109 - Radar",
+   "display_name": "EN109 - Radar (EN109 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3342420338",
-   "name": "Rua do Veirigo - Radar",
+   "name": "Rua do Veirigo - Radar (Rua do Veirigo - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 39.957359,
    "longitude": -8.628535,
@@ -5346,12 +5349,12 @@
     "reference": "node/3342420338"
    },
    "road_label": "Rua do Veirigo",
-   "display_name": "Rua do Veirigo - Radar",
+   "display_name": "Rua do Veirigo - Radar (Rua do Veirigo - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n2002662463",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.020433,
    "longitude": -8.578045,
@@ -5372,12 +5375,12 @@
     "reference": "node/2002662463"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6652110926",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.131676,
    "longitude": -8.476256,
@@ -5398,12 +5401,12 @@
     "reference": "node/6652110926"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12029027258",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.169676,
    "longitude": -8.455044,
@@ -5424,12 +5427,12 @@
     "reference": "node/12029027258"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1577395457",
-   "name": "IC3 - Radar",
+   "name": "IC3 - Radar (IC3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.187376,
    "longitude": -8.429281,
@@ -5450,12 +5453,12 @@
     "reference": "node/1577395457"
    },
    "road_label": "IC3",
-   "display_name": "IC3 - Radar",
+   "display_name": "IC3 - Radar (IC3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701068725",
-   "name": "Autoestrada do Norte - Radar",
+   "name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.193956,
    "longitude": -8.487081,
@@ -5476,12 +5479,12 @@
     "reference": "node/6701068725"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar",
+   "display_name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10904565094",
-   "name": "EN109 - Radar",
+   "name": "EN109 - Radar (EN109 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.210685,
    "longitude": -8.821315,
@@ -5502,12 +5505,12 @@
     "reference": "node/10904565094"
    },
    "road_label": "EN109",
-   "display_name": "EN109 - Radar",
+   "display_name": "EN109 - Radar (EN109 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10635057610",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.221283,
    "longitude": -8.43944,
@@ -5528,12 +5531,12 @@
     "reference": "node/10635057610"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12066644038",
-   "name": "EN109 - Radar de velocidade média",
+   "name": "EN109 - Radar de velocidade média (EN109 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.266746,
    "longitude": -8.779158,
@@ -5554,12 +5557,12 @@
     "reference": "node/12066644038"
    },
    "road_label": "EN109",
-   "display_name": "EN109 - Radar de velocidade média",
+   "display_name": "EN109 - Radar de velocidade média (EN109 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n976512117",
-   "name": "EN17 - Radar",
+   "name": "EN17 - Radar (EN17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.272544,
    "longitude": -8.155458,
@@ -5580,12 +5583,12 @@
     "reference": "node/976512117"
    },
    "road_label": "EN17",
-   "display_name": "EN17 - Radar",
+   "display_name": "EN17 - Radar (EN17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5000268579",
-   "name": "EN17 - Radar",
+   "name": "EN17 - Radar (EN17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.277683,
    "longitude": -8.094227,
@@ -5606,12 +5609,12 @@
     "reference": "node/5000268579"
    },
    "road_label": "EN17",
-   "display_name": "EN17 - Radar",
+   "display_name": "EN17 - Radar (EN17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12826640109",
-   "name": "EN17 - Radar",
+   "name": "EN17 - Radar (EN17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.278841,
    "longitude": -8.090654,
@@ -5632,12 +5635,12 @@
     "reference": "node/12826640109"
    },
    "road_label": "EN17",
-   "display_name": "EN17 - Radar",
+   "display_name": "EN17 - Radar (EN17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n249866448",
-   "name": "EN17 - Radar",
+   "name": "EN17 - Radar (EN17 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.279394,
    "longitude": -8.088187,
@@ -5658,12 +5661,12 @@
     "reference": "node/249866448"
    },
    "road_label": "EN17",
-   "display_name": "EN17 - Radar",
+   "display_name": "EN17 - Radar (EN17 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12066644037",
-   "name": "EN109 - Radar de velocidade média",
+   "name": "EN109 - Radar de velocidade média (EN109 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.285296,
    "longitude": -8.768865,
@@ -5684,12 +5687,12 @@
     "reference": "node/12066644037"
    },
    "road_label": "EN109",
-   "display_name": "EN109 - Radar de velocidade média",
+   "display_name": "EN109 - Radar de velocidade média (EN109 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9999811730",
-   "name": "IP3 - Radar",
+   "name": "IP3 - Radar (IP3 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.309171,
    "longitude": -8.379235,
@@ -5710,12 +5713,12 @@
     "reference": "node/9999811730"
    },
    "road_label": "IP3",
-   "display_name": "IP3 - Radar",
+   "display_name": "IP3 - Radar (IP3 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12063659161",
-   "name": "Autoestrada do Norte - Radar de velocidade média",
+   "name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.397323,
    "longitude": -8.490355,
@@ -5739,12 +5742,12 @@
    "speed_limit_kmh": 120,
    "speed_limit_source": "OSM_PROPIO",
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar de velocidade média",
+   "display_name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13375593333",
-   "name": "EN18 - Radar",
+   "name": "EN18 - Radar (EN18 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.398062,
    "longitude": -7.340328,
@@ -5765,12 +5768,12 @@
     "reference": "node/13375593333"
    },
    "road_label": "EN18",
-   "display_name": "EN18 - Radar",
+   "display_name": "EN18 - Radar (EN18 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12063659160",
-   "name": "Autoestrada do Norte - Radar de velocidade média",
+   "name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.441813,
    "longitude": -8.515135,
@@ -5794,12 +5797,12 @@
    "speed_limit_kmh": 120,
    "speed_limit_source": "OSM_PROPIO",
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar de velocidade média",
+   "display_name": "Autoestrada do Norte - Radar de velocidade média (Autoestrada do Norte - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13378959657",
-   "name": "EN234 - Radar",
+   "name": "EN234 - Radar (EN234 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.515189,
    "longitude": -7.88749,
@@ -5820,12 +5823,12 @@
     "reference": "node/13378959657"
    },
    "road_label": "EN234",
-   "display_name": "EN234 - Radar",
+   "display_name": "EN234 - Radar (EN234 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701068724",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.614075,
    "longitude": -7.654128,
@@ -5846,12 +5849,12 @@
     "reference": "node/6701068724"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n687148729",
-   "name": "IC2 - Radar",
+   "name": "IC2 - Radar (IC2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.628285,
    "longitude": -8.465231,
@@ -5872,12 +5875,12 @@
     "reference": "node/687148729"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar",
+   "display_name": "IC2 - Radar (IC2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11565772623",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.634064,
    "longitude": -7.845656,
@@ -5898,12 +5901,12 @@
     "reference": "node/11565772623"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701068723",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.648153,
    "longitude": -7.860645,
@@ -5924,12 +5927,12 @@
     "reference": "node/6701068723"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701068722",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.651188,
    "longitude": -7.867558,
@@ -5950,12 +5953,12 @@
     "reference": "node/6701068722"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6182588200",
-   "name": "Avenida Cidade de São Filipe - Radar",
+   "name": "Avenida Cidade de São Filipe - Radar (Avenida Cidade de São Filipe - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.651532,
    "longitude": -7.921286,
@@ -5976,12 +5979,12 @@
     "reference": "node/6182588200"
    },
    "road_label": "Avenida Cidade de São Filipe",
-   "display_name": "Avenida Cidade de São Filipe - Radar",
+   "display_name": "Avenida Cidade de São Filipe - Radar (Avenida Cidade de São Filipe - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6186148575",
-   "name": "EN2 - Radar",
+   "name": "EN2 - Radar (EN2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.651558,
    "longitude": -7.90801,
@@ -6004,12 +6007,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "lado A: 50 km/h a 936 m · lado B: 50 km/h a 1455 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN2 - Radar",
+   "display_name": "EN2 - Radar (EN2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6182588201",
-   "name": "Avenida Cidade de São Filipe - Radar",
+   "name": "Avenida Cidade de São Filipe - Radar (Avenida Cidade de São Filipe - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.652537,
    "longitude": -7.921673,
@@ -6032,12 +6035,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Avenida Cidade de São Filipe - Radar",
+   "display_name": "Avenida Cidade de São Filipe - Radar (Avenida Cidade de São Filipe - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14455252737",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.653054,
    "longitude": -8.642237,
@@ -6058,12 +6061,12 @@
     "reference": "node/14455252737"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12058076332",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média (Autoestrada das Beiras Litoral e Alta - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.659808,
    "longitude": -8.386396,
@@ -6084,12 +6087,12 @@
     "reference": "node/12058076332"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média (Autoestrada das Beiras Litoral e Alta - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11196381123",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média (Autoestrada das Beiras Litoral e Alta - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.668998,
    "longitude": -8.34539,
@@ -6110,12 +6113,12 @@
     "reference": "node/11196381123"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar de velocidade média (Autoestrada das Beiras Litoral e Alta - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11221458629",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.680397,
    "longitude": -8.281244,
@@ -6136,12 +6139,12 @@
     "reference": "node/11221458629"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n265457180",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.681287,
    "longitude": -8.171087,
@@ -6162,12 +6165,12 @@
     "reference": "node/265457180"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6567832388",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.688051,
    "longitude": -8.244551,
@@ -6188,12 +6191,12 @@
     "reference": "node/6567832388"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6567821207",
-   "name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.693213,
    "longitude": -8.136897,
@@ -6214,12 +6217,12 @@
     "reference": "node/6567821207"
    },
    "road_label": "Autoestrada das Beiras Litoral e Alta",
-   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar",
+   "display_name": "Autoestrada das Beiras Litoral e Alta - Radar (Autoestrada das Beiras Litoral e Alta - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11452348598",
-   "name": "IC2 - Radar de velocidade média",
+   "name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.840676,
    "longitude": -8.469878,
@@ -6240,12 +6243,12 @@
     "reference": "node/11452348598"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar de velocidade média",
+   "display_name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11452348597",
-   "name": "IC2 - Radar de velocidade média",
+   "name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.855745,
    "longitude": -8.482155,
@@ -6266,12 +6269,12 @@
     "reference": "node/11452348597"
    },
    "road_label": "IC2",
-   "display_name": "IC2 - Radar de velocidade média",
+   "display_name": "IC2 - Radar de velocidade média (IC2 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6568223301",
-   "name": "EN223 - Radar",
+   "name": "EN223 - Radar (EN223 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.931056,
    "longitude": -8.523727,
@@ -6292,12 +6295,12 @@
     "reference": "node/6568223301"
    },
    "road_label": "EN223",
-   "display_name": "EN223 - Radar",
+   "display_name": "EN223 - Radar (EN223 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n9624120943",
-   "name": "CM 1076 - Câmara de trânsito",
+   "name": "CM 1076 - Câmara de trânsito (CM 1076 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 40.947628,
    "longitude": -8.572966,
@@ -6316,12 +6319,12 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "CM 1076 - Câmara de trânsito",
+   "display_name": "CM 1076 - Câmara de trânsito (CM 1076 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4029561801",
-   "name": "EM 526 - Radar",
+   "name": "EM 526 - Radar (EM 526 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.95492,
    "longitude": -8.637238,
@@ -6343,12 +6346,12 @@
     "reference": "node/4029561801"
    },
    "road_label": "EM 526",
-   "display_name": "EM 526 - Radar",
+   "display_name": "EM 526 - Radar (EM 526 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4029562016",
-   "name": "EM 526 - Radar",
+   "name": "EM 526 - Radar (EM 526 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.955173,
    "longitude": -8.633431,
@@ -6370,12 +6373,12 @@
     "reference": "node/4029562016"
    },
    "road_label": "EM 526",
-   "display_name": "EM 526 - Radar",
+   "display_name": "EM 526 - Radar (EM 526 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12043334407",
-   "name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.976914,
    "longitude": -8.61071,
@@ -6398,12 +6401,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13415355038",
-   "name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 40.995277,
    "longitude": -8.616831,
@@ -6426,12 +6429,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n263908735",
-   "name": "Autoestrada da Costa de Prata - Radar",
+   "name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 40.996591,
    "longitude": -8.617655,
@@ -6452,12 +6455,12 @@
     "reference": "node/263908735"
    },
    "road_label": "Autoestrada da Costa de Prata",
-   "display_name": "Autoestrada da Costa de Prata - Radar",
+   "display_name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n263908828",
-   "name": "Autoestrada da Costa de Prata - Radar",
+   "name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.027823,
    "longitude": -8.624454,
@@ -6478,12 +6481,12 @@
     "reference": "node/263908828"
    },
    "road_label": "Autoestrada da Costa de Prata",
-   "display_name": "Autoestrada da Costa de Prata - Radar",
+   "display_name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12043298468",
-   "name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.067892,
    "longitude": -8.641986,
@@ -6506,12 +6509,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12043313717",
-   "name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.068717,
    "longitude": -8.642497,
@@ -6534,12 +6537,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10904565093",
-   "name": "Autoestrada do Norte - Radar",
+   "name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.074586,
    "longitude": -8.57962,
@@ -6560,12 +6563,12 @@
     "reference": "node/10904565093"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar",
+   "display_name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n25507196",
-   "name": "Autoestrada do Norte - Radar",
+   "name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.078771,
    "longitude": -8.581324,
@@ -6586,12 +6589,12 @@
     "reference": "node/25507196"
    },
    "road_label": "Autoestrada do Norte",
-   "display_name": "Autoestrada do Norte - Radar",
+   "display_name": "Autoestrada do Norte - Radar (Autoestrada do Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13415369047",
-   "name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.079084,
    "longitude": -8.635401,
@@ -6614,12 +6617,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média",
+   "display_name": "Autoestrada da Costa de Prata - Radar de velocidade média (Autoestrada da Costa de Prata - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4683840053",
-   "name": "Autoestrada da Costa de Prata - Radar",
+   "name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.079268,
    "longitude": -8.634818,
@@ -6640,12 +6643,12 @@
     "reference": "node/4683840053"
    },
    "road_label": "Autoestrada da Costa de Prata",
-   "display_name": "Autoestrada da Costa de Prata - Radar",
+   "display_name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12184423232",
-   "name": "Autoestrada da Costa de Prata - Radar",
+   "name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.083337,
    "longitude": -8.623306,
@@ -6666,12 +6669,12 @@
     "reference": "node/12184423232"
    },
    "road_label": "Autoestrada da Costa de Prata",
-   "display_name": "Autoestrada da Costa de Prata - Radar",
+   "display_name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12184423233",
-   "name": "Autoestrada da Costa de Prata - Radar",
+   "name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.085461,
    "longitude": -8.616359,
@@ -6692,12 +6695,12 @@
     "reference": "node/12184423233"
    },
    "road_label": "Autoestrada da Costa de Prata",
-   "display_name": "Autoestrada da Costa de Prata - Radar",
+   "display_name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12184423231",
-   "name": "Autoestrada da Costa de Prata - Radar",
+   "name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.092169,
    "longitude": -8.57941,
@@ -6718,12 +6721,12 @@
     "reference": "node/12184423231"
    },
    "road_label": "Autoestrada da Costa de Prata",
-   "display_name": "Autoestrada da Costa de Prata - Radar",
+   "display_name": "Autoestrada da Costa de Prata - Radar (Autoestrada da Costa de Prata - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7899035653",
-   "name": "Autoestrada do Interior Norte - Radar",
+   "name": "Autoestrada do Interior Norte - Radar (Autoestrada do Interior Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.105393,
    "longitude": -7.775851,
@@ -6744,12 +6747,12 @@
     "reference": "node/7899035653"
    },
    "road_label": "Autoestrada do Interior Norte",
-   "display_name": "Autoestrada do Interior Norte - Radar",
+   "display_name": "Autoestrada do Interior Norte - Radar (Autoestrada do Interior Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11196333696",
-   "name": "A44 - Radar",
+   "name": "A44 - Radar (A44 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.119907,
    "longitude": -8.624132,
@@ -6770,12 +6773,12 @@
     "reference": "node/11196333696"
    },
    "road_label": "A44",
-   "display_name": "A44 - Radar",
+   "display_name": "A44 - Radar (A44 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n7837013760",
-   "name": "A20 - Câmara de trânsito",
+   "name": "A20 - Câmara de trânsito (A20 - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 41.125118,
    "longitude": -8.573685,
@@ -6796,12 +6799,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "A20 - Câmara de trânsito",
+   "display_name": "A20 - Câmara de trânsito (A20 - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6853971853",
-   "name": "Autoestrada do Interior Norte - Radar",
+   "name": "Autoestrada do Interior Norte - Radar (Autoestrada do Interior Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.140608,
    "longitude": -7.772347,
@@ -6822,12 +6825,12 @@
     "reference": "node/6853971853"
    },
    "road_label": "Autoestrada do Interior Norte",
-   "display_name": "Autoestrada do Interior Norte - Radar",
+   "display_name": "Autoestrada do Interior Norte - Radar (Autoestrada do Interior Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701048079",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.147881,
    "longitude": -8.579822,
@@ -6848,12 +6851,12 @@
     "reference": "node/6701048079"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1346416295",
-   "name": "EN222 - Radar",
+   "name": "EN222 - Radar (EN222 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.150197,
    "longitude": -7.683995,
@@ -6874,12 +6877,12 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN222 - Radar",
+   "display_name": "EN222 - Radar (EN222 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1346416293",
-   "name": "EN222 - Radar",
+   "name": "EN222 - Radar (EN222 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.15258,
    "longitude": -7.680253,
@@ -6900,12 +6903,12 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN222 - Radar",
+   "display_name": "EN222 - Radar (EN222 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11225878596",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.152983,
    "longitude": -8.581656,
@@ -6926,12 +6929,12 @@
     "reference": "node/11225878596"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10132681592",
-   "name": "A43 - Radar",
+   "name": "A43 - Radar (A43 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.157148,
    "longitude": -8.570846,
@@ -6952,12 +6955,12 @@
     "reference": "node/10132681592"
    },
    "road_label": "A43",
-   "display_name": "A43 - Radar",
+   "display_name": "A43 - Radar (A43 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11059063744",
-   "name": "A43 - Radar",
+   "name": "A43 - Radar (A43 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.157888,
    "longitude": -8.570062,
@@ -6978,12 +6981,12 @@
     "reference": "node/11059063744"
    },
    "road_label": "A43",
-   "display_name": "A43 - Radar",
+   "display_name": "A43 - Radar (A43 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3897692231",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.160011,
    "longitude": -8.582123,
@@ -7004,12 +7007,12 @@
     "reference": "node/3897692231"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n26015935",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.17145,
    "longitude": -8.63491,
@@ -7030,12 +7033,12 @@
     "reference": "node/26015935"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701055023",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.171876,
    "longitude": -8.5963,
@@ -7056,12 +7059,12 @@
     "reference": "node/6701055023"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n913164431",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.17236,
    "longitude": -8.629856,
@@ -7082,12 +7085,12 @@
     "reference": "node/913164431"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n8466431743",
-   "name": "Rua da Vilarinha - Câmara de trânsito",
+   "name": "Rua da Vilarinha - Câmara de trânsito (Rua da Vilarinha - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 41.172908,
    "longitude": -8.674167,
@@ -7106,12 +7109,12 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Rua da Vilarinha - Câmara de trânsito",
+   "display_name": "Rua da Vilarinha - Câmara de trânsito (Rua da Vilarinha - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701069976",
-   "name": "A20 - Radar",
+   "name": "A20 - Radar (A20 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.173544,
    "longitude": -8.621715,
@@ -7132,12 +7135,12 @@
     "reference": "node/6701069976"
    },
    "road_label": "A20",
-   "display_name": "A20 - Radar",
+   "display_name": "A20 - Radar (A20 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n8473179734",
-   "name": "Rua de Vila Nova - Câmara de trânsito",
+   "name": "Rua de Vila Nova - Câmara de trânsito (Rua de Vila Nova - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 41.173948,
    "longitude": -8.671267,
@@ -7159,12 +7162,12 @@
     20
    ],
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Rua de Vila Nova - Câmara de trânsito",
+   "display_name": "Rua de Vila Nova - Câmara de trânsito (Rua de Vila Nova - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701018175",
-   "name": "Autoestrada de Entre-Douro-e-Minho - Radar",
+   "name": "Autoestrada de Entre-Douro-e-Minho - Radar (Autoestrada de Entre-Douro-e-Minho - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.185261,
    "longitude": -8.593973,
@@ -7185,12 +7188,12 @@
     "reference": "node/6701018175"
    },
    "road_label": "Autoestrada de Entre-Douro-e-Minho",
-   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar",
+   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar (Autoestrada de Entre-Douro-e-Minho - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6853934577",
-   "name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar",
+   "name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar (Autoestrada de Trás-os-Montes e Alto Douro - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.189282,
    "longitude": -8.668229,
@@ -7211,12 +7214,12 @@
     "reference": "node/6853934577"
    },
    "road_label": "Autoestrada de Trás-os-Montes e Alto Douro",
-   "display_name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar",
+   "display_name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar (Autoestrada de Trás-os-Montes e Alto Douro - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n6701073016",
-   "name": "Autoestrada de Entre-Douro-e-Minho - Radar",
+   "name": "Autoestrada de Entre-Douro-e-Minho - Radar (Autoestrada de Entre-Douro-e-Minho - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.194872,
    "longitude": -8.590623,
@@ -7237,12 +7240,12 @@
     "reference": "node/6701073016"
    },
    "road_label": "Autoestrada de Entre-Douro-e-Minho",
-   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar",
+   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar (Autoestrada de Entre-Douro-e-Minho - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14375307601",
-   "name": "Rua Bartolomeu Dias - Câmara de trânsito",
+   "name": "Rua Bartolomeu Dias - Câmara de trânsito (Rua Bartolomeu Dias - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 41.196021,
    "longitude": -8.513317,
@@ -7264,12 +7267,12 @@
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-12-10",
    "speed_limit_road_class": "residential",
-   "display_name": "Rua Bartolomeu Dias - Câmara de trânsito",
+   "display_name": "Rua Bartolomeu Dias - Câmara de trânsito (Rua Bartolomeu Dias - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14472445058",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.19697,
    "longitude": -8.6849,
@@ -7290,12 +7293,12 @@
     "reference": "node/14472445058"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3714381772",
-   "name": "Autoestrada de Entre-Douro-e-Minho - Radar",
+   "name": "Autoestrada de Entre-Douro-e-Minho - Radar (Autoestrada de Entre-Douro-e-Minho - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.197051,
    "longitude": -8.588751,
@@ -7316,12 +7319,12 @@
     "reference": "node/3714381772"
    },
    "road_label": "Autoestrada de Entre-Douro-e-Minho",
-   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar",
+   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar (Autoestrada de Entre-Douro-e-Minho - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4811539900",
-   "name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar",
+   "name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar (Autoestrada de Trás-os-Montes e Alto Douro - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.197106,
    "longitude": -8.50667,
@@ -7342,12 +7345,12 @@
     "reference": "node/4811539900"
    },
    "road_label": "Autoestrada de Trás-os-Montes e Alto Douro",
-   "display_name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar",
+   "display_name": "Autoestrada de Trás-os-Montes e Alto Douro - Radar (Autoestrada de Trás-os-Montes e Alto Douro - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n277164933",
-   "name": "EN211 - Radar de velocidade média",
+   "name": "EN211 - Radar de velocidade média (EN211 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.203457,
    "longitude": -8.162379,
@@ -7368,12 +7371,12 @@
     "reference": "node/277164933"
    },
    "road_label": "EN211",
-   "display_name": "EN211 - Radar de velocidade média",
+   "display_name": "EN211 - Radar de velocidade média (EN211 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n10904551827",
-   "name": "EN14 - Radar",
+   "name": "EN14 - Radar (EN14 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.227602,
    "longitude": -8.626393,
@@ -7394,12 +7397,12 @@
     "reference": "node/10904551827"
    },
    "road_label": "EN14",
-   "display_name": "EN14 - Radar",
+   "display_name": "EN14 - Radar (EN14 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n14469305648",
-   "name": "EN211 - Radar de velocidade média",
+   "name": "EN211 - Radar de velocidade média (EN211 - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.227721,
    "longitude": -8.195749,
@@ -7420,12 +7423,12 @@
     "reference": "node/14469305648"
    },
    "road_label": "EN211",
-   "display_name": "EN211 - Radar de velocidade média",
+   "display_name": "EN211 - Radar de velocidade média (EN211 - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13456659847",
-   "name": "A41 - Radar",
+   "name": "A41 - Radar (A41 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.239987,
    "longitude": -8.554664,
@@ -7446,12 +7449,12 @@
     "reference": "node/13456659847"
    },
    "road_label": "A41",
-   "display_name": "A41 - Radar",
+   "display_name": "A41 - Radar (A41 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11389676619",
-   "name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média",
+   "name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média (Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.29938,
    "longitude": -8.538474,
@@ -7472,12 +7475,12 @@
     "reference": "node/11389676619"
    },
    "road_label": "Autoestrada de Entre-Douro-e-Minho",
-   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média",
+   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média (Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n1516917421",
-   "name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média",
+   "name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média (Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média)",
    "radar_type": "AVERAGE_SPEED_SECTION",
    "latitude": 41.305218,
    "longitude": -8.530862,
@@ -7498,12 +7501,12 @@
     "reference": "node/1516917421"
    },
    "road_label": "Autoestrada de Entre-Douro-e-Minho",
-   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média",
+   "display_name": "Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média (Autoestrada de Entre-Douro-e-Minho - Radar de velocidade média)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n133226951",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.309411,
    "longitude": -8.698362,
@@ -7524,12 +7527,12 @@
     "reference": "node/133226951"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n11196333699",
-   "name": "EN105 - Radar",
+   "name": "EN105 - Radar (EN105 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.312116,
    "longitude": -8.470817,
@@ -7550,12 +7553,12 @@
     "reference": "node/11196333699"
    },
    "road_label": "EN105",
-   "display_name": "EN105 - Radar",
+   "display_name": "EN105 - Radar (EN105 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13362341424",
-   "name": "A7 - Radar",
+   "name": "A7 - Radar (A7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.408721,
    "longitude": -8.376286,
@@ -7576,12 +7579,12 @@
     "reference": "node/13362341424"
    },
    "road_label": "A7",
-   "display_name": "A7 - Radar",
+   "display_name": "A7 - Radar (A7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13370728376",
-   "name": "A7 - Radar",
+   "name": "A7 - Radar (A7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.41015,
    "longitude": -8.372034,
@@ -7602,12 +7605,12 @@
     "reference": "node/13370728376"
    },
    "road_label": "A7",
-   "display_name": "A7 - Radar",
+   "display_name": "A7 - Radar (A7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n133226825",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.413583,
    "longitude": -8.759765,
@@ -7628,12 +7631,12 @@
     "reference": "node/133226825"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n5199759902",
-   "name": "A7 - Radar",
+   "name": "A7 - Radar (A7 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.428727,
    "longitude": -8.332599,
@@ -7654,12 +7657,12 @@
     "reference": "node/5199759902"
    },
    "road_label": "A7",
-   "display_name": "A7 - Radar",
+   "display_name": "A7 - Radar (A7 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n262728274",
-   "name": "EN101 - Radar",
+   "name": "EN101 - Radar (EN101 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.451066,
    "longitude": -8.305111,
@@ -7680,12 +7683,12 @@
     "reference": "node/262728274"
    },
    "road_label": "EN101",
-   "display_name": "EN101 - Radar",
+   "display_name": "EN101 - Radar (EN101 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n2684228948",
-   "name": "EN206 - Radar",
+   "name": "EN206 - Radar (EN206 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.456881,
    "longitude": -8.222694,
@@ -7706,12 +7709,12 @@
     "reference": "node/2684228948"
    },
    "road_label": "EN206",
-   "display_name": "EN206 - Radar",
+   "display_name": "EN206 - Radar (EN206 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4191550480",
-   "name": "EN204 - Radar",
+   "name": "EN204 - Radar (EN204 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.469653,
    "longitude": -8.568954,
@@ -7732,12 +7735,12 @@
     "reference": "node/4191550480"
    },
    "road_label": "EN204",
-   "display_name": "EN204 - Radar",
+   "display_name": "EN204 - Radar (EN204 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3854472067",
-   "name": "Autoestrada do Gerês - Radar",
+   "name": "Autoestrada do Gerês - Radar (Autoestrada do Gerês - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.493321,
    "longitude": -7.676516,
@@ -7758,12 +7761,12 @@
     "reference": "node/3854472067"
    },
    "road_label": "Autoestrada do Gerês",
-   "display_name": "Autoestrada do Gerês - Radar",
+   "display_name": "Autoestrada do Gerês - Radar (Autoestrada do Gerês - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3547441597",
-   "name": "EM 15 - Radar",
+   "name": "EM 15 - Radar (EM 15 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.496884,
    "longitude": -7.174725,
@@ -7786,12 +7789,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EM 15 - Radar",
+   "display_name": "EM 15 - Radar (EM 15 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n13373049603",
-   "name": "EN103 - Radar",
+   "name": "EN103 - Radar (EN103 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.51978,
    "longitude": -8.606386,
@@ -7812,12 +7815,12 @@
     "reference": "node/13373049603"
    },
    "road_label": "EN103",
-   "display_name": "EN103 - Radar",
+   "display_name": "EN103 - Radar (EN103 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n12367812045",
-   "name": "Rua Doutor Matos Graça - Câmara de trânsito",
+   "name": "Rua Doutor Matos Graça - Câmara de trânsito (Rua Doutor Matos Graça - Câmara de trânsito)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 41.53333,
    "longitude": -8.624851,
@@ -7836,12 +7839,12 @@
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Rua Doutor Matos Graça - Câmara de trânsito",
+   "display_name": "Rua Doutor Matos Graça - Câmara de trânsito (Rua Doutor Matos Graça - Câmara de trânsito)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n433164703",
-   "name": "EN2 - Radar",
+   "name": "EN2 - Radar (EN2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.580278,
    "longitude": -7.592723,
@@ -7862,12 +7865,12 @@
     "reference": "node/433164703"
    },
    "road_label": "EN2",
-   "display_name": "EN2 - Radar",
+   "display_name": "EN2 - Radar (EN2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n8567983296",
-   "name": "EN2 - Radar",
+   "name": "EN2 - Radar (EN2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.63381,
    "longitude": -7.570224,
@@ -7888,12 +7891,12 @@
     "reference": "node/8567983296"
    },
    "road_label": "EN2",
-   "display_name": "EN2 - Radar",
+   "display_name": "EN2 - Radar (EN2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3620663016",
-   "name": "EN13 - Radar",
+   "name": "EN13 - Radar (EN13 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.65206,
    "longitude": -8.776597,
@@ -7914,12 +7917,12 @@
     "reference": "node/3620663016"
    },
    "road_label": "EN13",
-   "display_name": "EN13 - Radar",
+   "display_name": "EN13 - Radar (EN13 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3826747218",
-   "name": "EN2 - Radar",
+   "name": "EN2 - Radar (EN2 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.663174,
    "longitude": -7.567229,
@@ -7940,12 +7943,12 @@
     "reference": "node/3826747218"
    },
    "road_label": "EN2",
-   "display_name": "EN2 - Radar",
+   "display_name": "EN2 - Radar (EN2 - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n264337800",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.742235,
    "longitude": -8.795295,
@@ -7966,12 +7969,12 @@
     "reference": "node/264337800"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4951087394",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.745486,
    "longitude": -8.799356,
@@ -7992,12 +7995,12 @@
     "reference": "node/4951087394"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n4951074009",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.778489,
    "longitude": -8.786053,
@@ -8018,12 +8021,12 @@
     "reference": "node/4951074009"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n264340623",
-   "name": "Autoestrada do Vale do Lima - Radar",
+   "name": "Autoestrada do Vale do Lima - Radar (Autoestrada do Vale do Lima - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.780234,
    "longitude": -8.646849,
@@ -8044,12 +8047,12 @@
     "reference": "node/264340623"
    },
    "road_label": "Autoestrada do Vale do Lima",
-   "display_name": "Autoestrada do Vale do Lima - Radar",
+   "display_name": "Autoestrada do Vale do Lima - Radar (Autoestrada do Vale do Lima - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n264337457",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.8232,
    "longitude": -8.795908,
@@ -8072,12 +8075,12 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n264335241",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.842504,
    "longitude": -8.781529,
@@ -8098,12 +8101,12 @@
     "reference": "node/264335241"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n264335334",
-   "name": "Autoestrada do Litoral Norte - Radar",
+   "name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.874896,
    "longitude": -8.785036,
@@ -8124,12 +8127,12 @@
     "reference": "node/264335334"
    },
    "road_label": "Autoestrada do Litoral Norte",
-   "display_name": "Autoestrada do Litoral Norte - Radar",
+   "display_name": "Autoestrada do Litoral Norte - Radar (Autoestrada do Litoral Norte - Radar)",
    "country": "PT"
   },
   {
    "radar_id": "osm-pt-n3928335805",
-   "name": "EN13 - Radar",
+   "name": "EN13 - Radar (EN13 - Radar)",
    "radar_type": "FIXED_SPEED",
    "latitude": 41.910753,
    "longitude": -8.789698,
@@ -8152,7 +8155,7 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "lado A: 50 km/h a 278 m · lado B: 50 km/h a 244 m",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "EN13 - Radar",
+   "display_name": "EN13 - Radar (EN13 - Radar)",
    "country": "PT"
   }
  ]
