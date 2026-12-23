@@ -1,7 +1,7 @@
 {
- "version": "sr-2026-12-15",
+ "version": "sr-2026-12-23",
  "pais": "SR",
- "generado": "2026-12-15T13:27:07+00:00",
+ "generado": "2026-12-23T09:34:02+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin fuente oficial con ubicaciones."
@@ -50,11 +50,14 @@
    }
   }
  },
- "alertas": [],
+ "alertas": [
+  "SR: no se pudieron leer radares/cámaras de OpenStreetMap (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
+  "SR: Salieron 0 y antes había 1: se mantiene lo anterior."
+ ],
  "radars": [
   {
    "radar_id": "osm-sr-n6474232444",
-   "name": "Tourtonnelaan - Verkeerscamera",
+   "name": "Tourtonnelaan - Verkeerscamera (Tourtonnelaan - Verkeerscamera)",
    "radar_type": "VEHICLE_CAMERA",
    "latitude": 5.839198,
    "longitude": -55.151331,
@@ -75,7 +78,7 @@
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
    "speed_limit_checked": "2026-10-30",
-   "display_name": "Tourtonnelaan - Verkeerscamera",
+   "display_name": "Tourtonnelaan - Verkeerscamera (Tourtonnelaan - Verkeerscamera)",
    "country": "SR"
   }
  ]
