@@ -30,10 +30,10 @@
    "corregidas": 0,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 4,
+    "ok": 5,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 4
+    "total": 5
    }
   }
  },
@@ -185,6 +185,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-15T00:48Z",
+ "generado": "2026-12-23T01:50Z",
  "alertas": []
 }
