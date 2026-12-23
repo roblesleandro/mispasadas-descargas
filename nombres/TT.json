@@ -26,8 +26,8 @@
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 3,
-   "corregidas": 1,
+   "ok": 2,
+   "corregidas": 2,
    "sin_referencia": 0,
    "corrida_anterior": {
     "ok": 3,
@@ -119,14 +119,17 @@
  ],
  "excluidas": [
   {
-   "lat": 10.603778,
-   "lon": -61.339167,
-   "nombre": "Peaje Piarco International Airport",
+   "lat": 10.603425,
+   "lon": -61.341161,
+   "nombre": "Caribbean Airlines Employee Parking",
    "tipo": "cabina",
-   "via": "Piarco International Airport",
-   "localidad": "Piarco",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
+    {
+     "lat": 10.603425,
+     "lon": -61.341161,
+     "n": 2
+    },
     {
      "lat": 10.603778,
      "lon": -61.339167,
@@ -134,12 +137,16 @@
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
+    "estado": "corregida",
+    "antes_m": 74,
+    "centro_plaza": [
+     10.603543,
+     -61.340496
+    ]
    },
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-01T02:55Z",
+ "generado": "2026-12-23T02:32Z",
  "alertas": []
 }
