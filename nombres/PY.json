@@ -1827,8 +1827,8 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   },
   {
-   "lat": -25.243197,
-   "lon": -57.511273,
+   "lat": -25.243201,
+   "lon": -57.511293,
    "nombre": "Peaje Rotonda Aeropuerto (D025)",
    "tipo": "cabina",
    "via": "Rotonda Aeropuerto",
@@ -1837,8 +1837,8 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -25.243197,
-     "lon": -57.511273,
+     "lat": -25.243201,
+     "lon": -57.511293,
      "n": 1
     }
    ],
@@ -1849,6 +1849,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-01T00:04Z",
+ "generado": "2026-12-23T00:49Z",
  "alertas": []
 }
