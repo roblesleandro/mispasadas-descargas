@@ -37,8 +37,8 @@
    "corregidas": 54,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 162,
-    "a_mas_de_15_m": 0,
+    "ok": 161,
+    "a_mas_de_15_m": 1,
     "sin_referencia": 0,
     "total": 162
    }
@@ -2603,6 +2603,37 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -34.56723,
+   "lon": -58.4063,
+   "nombre": "Salguero (Illia)",
+   "tipo": "portico",
+   "via": "Illia / Retiro II / Sarmiento / Salguero",
+   "empresa": "AUSA",
+   "fuente": "oficial",
+   "cabinas": [
+    {
+     "lat": -34.56723,
+     "lon": -58.4063,
+     "n": 1,
+     "rumbo": 203,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "AR",
+   "via_visible": "Autopista Illia",
+   "punto": "Salguero",
+   "nombre_visible": "Autopista Illia - Pórtico Salguero",
+   "confianza": "alta",
+   "plaza": "Salguero (Illia)",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -34.568055,
    "lon": -58.639484,
    "nombre": "Buen Ayre (Bella Vista)",
@@ -2645,37 +2676,6 @@
    "confianza": "alta",
    "plaza": "Buen Ayre (Bella Vista)",
    "modalidad": "TRADITIONAL_BARRIER"
-  },
-  {
-   "lat": -34.566753,
-   "lon": -58.406448,
-   "nombre": "Salguero (Illia)",
-   "tipo": "portico",
-   "via": "Illia / Retiro II / Sarmiento / Salguero",
-   "empresa": "AUSA",
-   "fuente": "oficial",
-   "cabinas": [
-    {
-     "lat": -34.566753,
-     "lon": -58.406448,
-     "n": 1,
-     "rumbo": 128,
-     "tipo": "ENTRADA",
-     "ancho": 3.5,
-     "funcion": "ENTRADA"
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "AR",
-   "via_visible": "Autopista Illia",
-   "punto": "Salguero",
-   "nombre_visible": "Autopista Illia - Pórtico Salguero",
-   "confianza": "alta",
-   "plaza": "Salguero (Illia)",
-   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.56019,
@@ -3665,7 +3665,7 @@
   },
   {
    "lat": -33.871032,
-   "lon": -65.331125,
+   "lon": -65.331123,
    "nombre": "Río Quinto (San Luis)",
    "tipo": "cabina",
    "via": "San Luis",
@@ -3674,8 +3674,8 @@
    "fuente": "oficial",
    "cabinas": [
     {
-     "lat": -33.87104,
-     "lon": -65.33104,
+     "lat": -33.871041,
+     "lon": -65.331039,
      "n": 1,
      "rumbo": 7,
      "tipo": "CENTRAL",
@@ -3684,7 +3684,7 @@
     },
     {
      "lat": -33.871023,
-     "lon": -65.331211,
+     "lon": -65.331208,
      "n": 1,
      "rumbo": 186,
      "tipo": "CENTRAL",
@@ -3694,7 +3694,7 @@
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 7.9
+    "distancia_m": 7.8
    },
    "pais": "AR",
    "via_visible": "Autopista por la Paz del Mundo",
@@ -6618,6 +6618,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-14T23:16Z",
+ "generado": "2026-12-23T00:20Z",
  "alertas": []
 }
