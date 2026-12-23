@@ -1,7 +1,7 @@
 {
- "version": "us-2026-12-15",
+ "version": "us-2026-12-23",
  "pais": "US",
- "generado": "2026-12-15T13:57:59+00:00",
+ "generado": "2026-12-23T10:04:37+00:00",
  "total": 122315,
  "nota": "Estados por rectángulos aproximados; el bbox de cada parte es el real de sus radares.",
  "partes": [
