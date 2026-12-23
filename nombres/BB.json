@@ -36,5 +36,7 @@
  "estaciones": [],
  "excluidas": [],
  "generado": "2026-12-07T12:58Z",
- "alertas": []
+ "alertas": [
+  "BB: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
+ ]
 }
