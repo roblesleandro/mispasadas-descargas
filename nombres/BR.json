@@ -4,8 +4,8 @@
  "moneda": "BRL",
  "resumen": {
   "oficial": 64,
-  "osm": 34,
-  "armado": 518,
+  "osm": 39,
+  "armado": 513,
   "geoceldas6": {
    "modalidad": {
     "TRADITIONAL_BARRIER": 448,
@@ -36,10 +36,10 @@
    "corregidas": 110,
    "sin_referencia": 64,
    "corrida_anterior": {
-    "ok": 549,
+    "ok": 552,
     "a_mas_de_15_m": 0,
     "sin_referencia": 64,
-    "total": 613
+    "total": 616
    }
   }
  },
@@ -1401,11 +1401,10 @@
   {
    "lat": -29.748712,
    "lon": -53.067573,
-   "nombre": "Peaje RSC-287",
+   "nombre": "Praça de Pedágio Sacyr P4",
    "tipo": "cabina",
    "ref": "RSC-287",
-   "localidad": "Paraíso do Sul",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": -29.748767,
@@ -1432,9 +1431,9 @@
    },
    "pais": "BR",
    "via_visible": "RSC-287",
-   "punto": "Paraíso do Sul",
-   "nombre_visible": "RSC-287 - Pedágio Paraíso do Sul",
-   "confianza": "media",
+   "punto": "Sacyr P4",
+   "nombre_visible": "RSC-287 - Pedágio Sacyr P4",
+   "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -1473,7 +1472,7 @@
   {
    "lat": -29.724023,
    "lon": -53.58909,
-   "nombre": "Pedágio da Palma",
+   "nombre": "Praça de Pedágio Sacyr P5",
    "tipo": "cabina",
    "ref": "RSC-287",
    "fuente": "osm",
@@ -1503,19 +1502,18 @@
    },
    "pais": "BR",
    "via_visible": "RSC-287",
-   "punto": "Palma",
-   "nombre_visible": "RSC-287 - Pedágio Palma",
+   "punto": "Sacyr P5",
+   "nombre_visible": "RSC-287 - Pedágio Sacyr P5",
    "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -29.705053,
    "lon": -51.90105,
-   "nombre": "Peaje RSC-287 (2)",
+   "nombre": "Praça de Pedágio Sacyr P1",
    "tipo": "cabina",
    "ref": "RSC-287",
-   "localidad": "Amoras",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": -29.705122,
@@ -1542,20 +1540,18 @@
    },
    "pais": "BR",
    "via_visible": "RSC-287",
-   "punto": "Amoras",
-   "nombre_visible": "RSC-287 - Pedágio Amoras",
-   "confianza": "media",
+   "punto": "Sacyr P1",
+   "nombre_visible": "RSC-287 - Pedágio Sacyr P1",
+   "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -29.680684,
    "lon": -52.715046,
-   "nombre": "Peaje RSC-153 km 131",
+   "nombre": "Praça de Pedágio Sacyr P3",
    "tipo": "cabina",
    "ref": "RSC-153",
-   "km": "131",
-   "localidad": "Candelária",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": -29.680724,
@@ -1582,9 +1578,9 @@
    },
    "pais": "BR",
    "via_visible": "RSC-153",
-   "punto": "Candelária",
-   "nombre_visible": "RSC-153 - Pedágio Candelária",
-   "confianza": "media",
+   "punto": "Sacyr P3",
+   "nombre_visible": "RSC-153 - Pedágio Sacyr P3",
+   "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -1622,12 +1618,10 @@
   {
    "lat": -29.667788,
    "lon": -52.277815,
-   "nombre": "Peaje RSC-287 km 86",
+   "nombre": "Praça de Pedágio Sacyr P2",
    "tipo": "cabina",
    "ref": "RSC-287",
-   "km": "86",
-   "localidad": "Vila Arlindo",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": -29.66784,
@@ -1654,9 +1648,9 @@
    },
    "pais": "BR",
    "via_visible": "RSC-287",
-   "punto": "Vila Arlindo",
-   "nombre_visible": "RSC-287 - Pedágio Vila Arlindo",
-   "confianza": "media",
+   "punto": "Sacyr P2",
+   "nombre_visible": "RSC-287 - Pedágio Sacyr P2",
+   "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -9419,11 +9413,10 @@
   {
    "lat": -22.90763,
    "lon": -43.308707,
-   "nombre": "Peaje Linha Amarela",
+   "nombre": "Pedágio Água Santa (Linha Amarela)",
    "tipo": "cabina",
    "via": "Linha Amarela",
-   "localidad": "Rio de Janeiro",
-   "fuente": "armado",
+   "fuente": "osm",
    "cabinas": [
     {
      "lat": -22.90763,
@@ -9454,9 +9447,9 @@
    },
    "pais": "BR",
    "via_visible": "Linha Amarela",
-   "punto": "Rio de Janeiro",
-   "nombre_visible": "Linha Amarela - Pedágio Rio de Janeiro",
-   "confianza": "media",
+   "punto": "Água Santa (Linha Amarela)",
+   "nombre_visible": "Linha Amarela - Pedágio Água Santa (Linha Amarela)",
+   "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -13510,11 +13503,11 @@
   {
    "lat": -21.959379,
    "lon": -50.955159,
-   "nombre": "Peaje Rodovia Assis Chateaubriand (SP-425) km 400",
+   "nombre": "Peaje Rodovia Assis Chateaubriand (SP-425) km 400,1",
    "tipo": "cabina",
    "via": "Rodovia Assis Chateaubriand",
    "ref": "SP-425",
-   "km": "400",
+   "km": "400,1",
    "localidad": "Sagres",
    "fuente": "armado",
    "cabinas": [
@@ -17482,9 +17475,8 @@
   {
    "lat": -19.647147,
    "lon": -46.240006,
-   "nombre": "Peaje Rodovia Senador Eliseu Resende (BR-262) km 601",
+   "nombre": "Peaje BR-262 km 601",
    "tipo": "cabina",
-   "via": "Rodovia Senador Eliseu Resende",
    "ref": "BR-262",
    "km": "601",
    "localidad": "Campos Altos",
@@ -20350,7 +20342,7 @@
    "tipo": "cabina",
    "ref": "BR-080",
    "km": "155",
-   "localidad": "Placa",
+   "localidad": "Povoado da Placa",
    "fuente": "armado",
    "cabinas": [
     {
@@ -20378,8 +20370,8 @@
    },
    "pais": "BR",
    "via_visible": "BR-080",
-   "punto": "Placa",
-   "nombre_visible": "BR-080 - Pedágio Placa",
+   "punto": "Povoado da Placa",
+   "nombre_visible": "BR-080 - Pedágio Povoado da Placa",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -22978,7 +22970,7 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-14T23:47Z",
+ "generado": "2026-12-23T00:42Z",
  "alertas": [
   "BR: no se pudo leer ANTT – Praças de pedágio (rodovias federais concedidas) (no se encontró un recurso «dados-dos-pracas-de-pedagio(\\d+)_(\\d{4})\\.json$» en https://dados.antt.gov.br/dataset/praca-de-pedagio (¿cambió la página?))."
  ]
