@@ -36,10 +36,10 @@
    "corregidas": 65,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 223,
+    "ok": 224,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 223
+    "total": 224
    }
   }
  },
@@ -2561,8 +2561,10 @@
   {
    "lat": 40.476661,
    "lon": -3.701477,
-   "nombre": "Peaje cerca de Madrid",
+   "nombre": "Peaje Calle de Sinesio Delgado km 29,2",
    "tipo": "cabina",
+   "via": "Calle de Sinesio Delgado",
+   "km": "29,2",
    "localidad": "Madrid",
    "fuente": "armado",
    "cabinas": [
@@ -2592,8 +2594,9 @@
     ]
    },
    "pais": "ES",
+   "via_visible": "Calle de Sinesio Delgado",
    "punto": "Madrid",
-   "nombre_visible": "Peaje Madrid",
+   "nombre_visible": "Calle de Sinesio Delgado - Peaje Madrid",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2686,8 +2689,11 @@
   {
    "lat": 40.488168,
    "lon": -3.695569,
-   "nombre": "Peaje cerca de Alcobendas",
+   "nombre": "Peaje Autovía de Colmenar (M-607) km 29,2",
    "tipo": "cabina",
+   "via": "Autovía de Colmenar",
+   "ref": "M-607",
+   "km": "29,2",
    "localidad": "Alcobendas",
    "fuente": "armado",
    "cabinas": [
@@ -3089,8 +3095,10 @@
   {
    "lat": 40.666154,
    "lon": -2.019552,
-   "nombre": "Peaje cerca de Poveda de la Sierra",
+   "nombre": "Peaje Puente de Poveda (CM-210)",
    "tipo": "cabina",
+   "via": "Puente de Poveda",
+   "ref": "CM-210",
    "localidad": "Poveda de la Sierra",
    "fuente": "armado",
    "cabinas": [
@@ -3108,9 +3116,9 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "Puente de Poveda",
+   "via_visible": "CM-210",
    "punto": "Poveda de la Sierra",
-   "nombre_visible": "Puente de Poveda - Peaje Poveda de la Sierra",
+   "nombre_visible": "CM-210 - Peaje Poveda de la Sierra",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -4078,8 +4086,10 @@
   {
    "lat": 42.12238,
    "lon": -8.774143,
-   "nombre": "Peaje cerca de Gondomar",
+   "nombre": "Peaje Autoestrada do Val Miñor (AG-57N)",
    "tipo": "cabina",
+   "via": "Autoestrada do Val Miñor",
+   "ref": "AG-57N",
    "localidad": "Gondomar",
    "fuente": "armado",
    "cabinas": [
@@ -4107,7 +4117,7 @@
   {
    "lat": 42.131606,
    "lon": -8.801645,
-   "nombre": "Peaje Autoestrada do Val Miñor (AG-57N)",
+   "nombre": "Peaje Autoestrada do Val Miñor (AG-57N) (2)",
    "tipo": "cabina",
    "via": "Autoestrada do Val Miñor",
    "ref": "AG-57N",
@@ -4504,8 +4514,10 @@
   {
    "lat": 42.375937,
    "lon": -3.59098,
-   "nombre": "Peaje cerca de Orbaneja Riopico",
+   "nombre": "Peaje Carretera de Madrid a Irún (N-I)",
    "tipo": "cabina",
+   "via": "Carretera de Madrid a Irún",
+   "ref": "N-I",
    "localidad": "Orbaneja Riopico",
    "fuente": "armado",
    "cabinas": [
@@ -4522,9 +4534,9 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "Carretera de Madrid a Irún",
+   "via_visible": "N-I",
    "punto": "Orbaneja Riopico",
-   "nombre_visible": "Carretera de Madrid a Irún - Peaje Orbaneja Riopico",
+   "nombre_visible": "N-I - Peaje Orbaneja Riopico",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -5531,10 +5543,11 @@
   {
    "lat": 42.943979,
    "lon": -2.226375,
-   "nombre": "Pórtico Iparraldeko autobia (N-I)",
+   "nombre": "Pórtico Iparraldeko autobia (N-I) km 6",
    "tipo": "portico",
    "via": "Iparraldeko autobia",
    "ref": "N-I",
+   "km": "6",
    "localidad": "Ataun",
    "fuente": "armado",
    "cabinas": [
@@ -6186,6 +6199,7 @@
    "punto": "Tolosa",
    "nombre_visible": "N-I - Pórtico Tolosa",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -6248,10 +6262,11 @@
   {
    "lat": 43.147025,
    "lon": -2.788546,
-   "nombre": "Pórtico Bildosola auzoa (N-240)",
+   "nombre": "Pórtico Bildosola auzoa (N-240) km 26",
    "tipo": "portico",
    "via": "Bildosola auzoa",
    "ref": "N-240",
+   "km": "26",
    "localidad": "Artea",
    "fuente": "armado",
    "cabinas": [
@@ -6280,8 +6295,10 @@
   {
    "lat": 43.14786,
    "lon": -2.071405,
-   "nombre": "Pórtico cerca de Tolosa",
+   "nombre": "Pórtico Iparraldeko autobia (N-I) (3)",
    "tipo": "portico",
+   "via": "Iparraldeko autobia",
+   "ref": "N-I",
    "localidad": "Tolosa",
    "fuente": "armado",
    "cabinas": [
@@ -6300,9 +6317,11 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
+   "via_visible": "N-I",
    "punto": "Tolosa",
-   "nombre_visible": "Pórtico Tolosa",
+   "nombre_visible": "N-I - Pórtico Tolosa",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -6381,8 +6400,9 @@
   {
    "lat": 43.158803,
    "lon": -2.771628,
-   "nombre": "Pórtico BI-3543",
+   "nombre": "Pórtico Tarragona-Bilbo errepidea (BI-3543)",
    "tipo": "portico",
+   "via": "Tarragona-Bilbo errepidea",
    "ref": "BI-3543",
    "localidad": "Igorre",
    "fuente": "armado",
@@ -6444,8 +6464,10 @@
   {
    "lat": 43.168595,
    "lon": -2.065483,
-   "nombre": "Pórtico cerca de Irura",
+   "nombre": "Pórtico Iparraldeko autobia (N-I) (4)",
    "tipo": "portico",
+   "via": "Iparraldeko autobia",
+   "ref": "N-I",
    "localidad": "Irura",
    "fuente": "armado",
    "cabinas": [
@@ -6471,9 +6493,9 @@
     "distancia_m": 13.6
    },
    "pais": "ES",
-   "via_visible": "Iparraldeko autobia",
+   "via_visible": "N-I",
    "punto": "Irura",
-   "nombre_visible": "Iparraldeko autobia - Pórtico Irura",
+   "nombre_visible": "N-I - Pórtico Irura",
    "confianza": "media",
    "modalidad": "FREE_FLOW"
   },
@@ -6597,8 +6619,10 @@
   {
    "lat": 43.176566,
    "lon": -2.05578,
-   "nombre": "Pórtico cerca de Villabona",
+   "nombre": "Pórtico Iparraldeko autobia (N-I) (6)",
    "tipo": "portico",
+   "via": "Iparraldeko autobia",
+   "ref": "N-I",
    "localidad": "Villabona",
    "fuente": "armado",
    "cabinas": [
@@ -6615,9 +6639,9 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "Iparraldeko autobia",
+   "via_visible": "N-I",
    "punto": "Villabona",
-   "nombre_visible": "Iparraldeko autobia - Pórtico Villabona",
+   "nombre_visible": "N-I - Pórtico Villabona",
    "confianza": "media",
    "modalidad": "FREE_FLOW"
   },
@@ -6789,8 +6813,10 @@
   {
    "lat": 43.19624,
    "lon": -2.048208,
-   "nombre": "Pórtico cerca de Aduna",
+   "nombre": "Pórtico Iparraldeko autobia (N-I) (5)",
    "tipo": "portico",
+   "via": "Iparraldeko autobia",
+   "ref": "N-I",
    "localidad": "Aduna",
    "fuente": "armado",
    "cabinas": [
@@ -6809,9 +6835,9 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
-   "via_visible": "Iparraldeko autobia",
+   "via_visible": "N-I",
    "punto": "Aduna",
-   "nombre_visible": "Iparraldeko autobia - Pórtico Aduna",
+   "nombre_visible": "N-I - Pórtico Aduna",
    "confianza": "media",
    "modalidad": "FREE_FLOW"
   },
@@ -7202,8 +7228,10 @@
   {
    "lat": 43.24748,
    "lon": -2.02061,
-   "nombre": "Pórtico cerca de Lasarte-Oria",
+   "nombre": "Pórtico Iparraldeko autobia (N-I)",
    "tipo": "portico",
+   "via": "Iparraldeko autobia",
+   "ref": "N-I",
    "localidad": "Lasarte-Oria",
    "fuente": "armado",
    "cabinas": [
@@ -7222,9 +7250,11 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
+   "via_visible": "N-I",
    "punto": "Lasarte-Oria",
-   "nombre_visible": "Pórtico Lasarte-Oria",
+   "nombre_visible": "N-I - Pórtico Lasarte-Oria",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -7331,7 +7361,7 @@
   {
    "lat": 43.263838,
    "lon": -2.01768,
-   "nombre": "Pórtico Iparraldeko autobia (N-I) (3)",
+   "nombre": "Pórtico Iparraldeko autobia (N-I) (7)",
    "tipo": "portico",
    "via": "Iparraldeko autobia",
    "ref": "N-I",
@@ -7366,6 +7396,7 @@
    "punto": "Lasarte-Oria",
    "nombre_visible": "N-I - Pórtico Lasarte-Oria",
    "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -8396,8 +8427,9 @@
   {
    "lat": 43.358744,
    "lon": -8.396719,
-   "nombre": "Peaje cerca de A Coruña",
+   "nombre": "Peaje Estrada de Acceso ao Porto Petroleiro",
    "tipo": "cabina",
+   "via": "Estrada de Acceso ao Porto Petroleiro",
    "localidad": "A Coruña",
    "fuente": "armado",
    "cabinas": [
@@ -8412,8 +8444,9 @@
     "distancia_m": 0.0
    },
    "pais": "ES",
+   "via_visible": "Estrada de Acceso ao Porto Petroleiro",
    "punto": "A Coruña",
-   "nombre_visible": "Peaje A Coruña",
+   "nombre_visible": "Estrada de Acceso ao Porto Petroleiro - Peaje A Coruña",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -8761,8 +8794,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-15T01:25Z",
- "alertas": [
-  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
- ]
+ "generado": "2026-12-23T02:48Z",
+ "alertas": []
 }
