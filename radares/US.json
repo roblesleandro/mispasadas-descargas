@@ -1,7 +1,7 @@
 {
- "version": "us-2026-12-15",
+ "version": "us-2026-12-23",
  "pais": "US",
- "generado": "2026-12-15T13:57:59+00:00",
+ "generado": "2026-12-23T10:04:37+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Cámaras municipales (cada ciudad/estado); sin listado nacional."
@@ -16,12 +16,12 @@
    "RED_LIGHT_CAMERA": 320,
    "VEHICLE_CAMERA": 120842
   },
-  "con_limite": 543,
-  "limite_revisar": 15,
-  "limite_desconocido": 121772,
-  "revisados_esta_corrida": 60,
-  "sin_via": 121705,
-  "via_completada_esta_corrida": 299,
+  "con_limite": 702,
+  "limite_revisar": 35,
+  "limite_desconocido": 121613,
+  "revisados_esta_corrida": 300,
+  "sin_via": 121346,
+  "via_completada_esta_corrida": 84,
   "limites_dudosos_sacados": 0,
   "por_control": {
    "VELOCIDAD": 1153,
@@ -53,13 +53,11 @@
  "alertas": [
   "US: no se pudieron leer radares/cámaras de OpenStreetMap (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
   "US: Salieron 0 y antes había 122315: se mantiene lo anterior.",
-  "US: falló un lote de vías (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
-  "US: falló un lote de vías (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
-  "US: falló un lote de vías (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
   "US: falló un lote de límites (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
   "US: falló un lote de límites (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
-  "US: se acabó el tiempo; quedan 121711 puntos sin revisar el límite (se siguen en la próxima corrida).",
-  "US: se acabó el tiempo; quedan 121618 puntos sin vía (se siguen en la próxima corrida)."
+  "US: falló un lote de límites (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter).",
+  "US: se acabó el tiempo; quedan 121391 puntos sin revisar el límite (se siguen en la próxima corrida).",
+  "US: se acabó el tiempo; quedan 121318 puntos sin vía (se siguen en la próxima corrida)."
  ],
  "partes": [
   {
