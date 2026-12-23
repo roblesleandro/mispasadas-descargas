@@ -841,67 +841,68 @@
     "Riccheri / Ezeiza-Cañuelas": {
      "telepase": {
       "moto": [
-       774.41,
-       893.55
+       781.08,
+       901.23
       ],
       "auto": [
-       1548.82,
-       1787.1
+       1562.15,
+       1802.46
       ],
       "pesado2": [
-       3097.65,
-       3574.19
+       3124.29,
+       3604.93
       ],
       "remolque": [
-       3097.65,
-       3574.19
+       3124.29,
+       3604.93
       ],
       "pesado3": [
-       4646.47,
-       5361.29
+       4686.44,
+       5407.39
       ],
       "pesado4": [
-       4646.47,
-       5361.29
+       4686.44,
+       5407.39
       ],
       "pesado5": [
-       6195.3,
-       7148.39
+       6248.59,
+       7209.86
       ]
      },
      "manual": {
       "moto": [
-       1548.82,
-       1787.1
+       1562.15,
+       1802.46
       ],
       "auto": [
-       3097.65,
-       3574.19
+       3124.29,
+       3604.93
       ],
       "pesado2": [
-       6195.3,
-       7148.39
+       6248.59,
+       7209.86
       ],
       "remolque": [
-       6195.3,
-       7148.39
+       6248.59,
+       7209.86
       ],
       "pesado3": [
-       9292.95,
-       10722.58
+       9372.88,
+       10814.79
       ],
       "pesado4": [
-       9292.95,
-       10722.58
+       9372.88,
+       10814.79
       ],
       "pesado5": [
-       12390.59,
-       14296.78
+       12497.17,
+       14419.72
       ]
      }
     }
    },
-   "desactualizado": true
+   "desactualizado": false,
+   "vigencia": "fines de octubre de 2026"
   },
   "CORRESUR Rutas": {
    "nombre": "Corresur (rutas nacionales 3, 205 y 226)",
@@ -912,66 +913,129 @@
      "telepase": {
       "moto": null,
       "auto": [
-       1787.1,
-       1787.1
-      ],
-      "remolque": [
-       3574.19,
-       3574.19
+       1802.46,
+       1802.46
       ],
       "pesado2": [
-       3574.19,
-       3574.19
+       3604.93,
+       3604.93
+      ],
+      "remolque": [
+       3604.93,
+       3604.93
       ],
       "pesado3": [
-       5361.29,
-       5361.29
+       5407.39,
+       5407.39
       ],
       "pesado4": [
-       5361.29,
-       5361.29
+       5407.39,
+       5407.39
       ],
       "pesado5": [
-       7148.39,
-       7148.39
+       7209.86,
+       7209.86
       ]
      },
      "manual": {
       "moto": null,
       "auto": [
-       3574.19,
-       3574.19
-      ],
-      "remolque": [
-       7148.39,
-       7148.39
+       3604.93,
+       3604.93
       ],
       "pesado2": [
-       7148.39,
-       7148.39
+       7209.86,
+       7209.86
+      ],
+      "remolque": [
+       7209.86,
+       7209.86
       ],
       "pesado3": [
-       10722.58,
-       10722.58
+       10814.79,
+       10814.79
       ],
       "pesado4": [
-       10722.58,
-       10722.58
+       10814.79,
+       10814.79
       ],
       "pesado5": [
-       14296.78,
-       14296.78
+       14419.72,
+       14419.72
+      ]
+     }
+    },
+    "RN 205 / 226 (Uribelarrea, Hinojo)": {
+     "telepase": {
+      "moto": [
+       1804.12,
+       1804.12
+      ],
+      "auto": [
+       3608.24,
+       3608.24
+      ],
+      "pesado2": [
+       7216.49,
+       7216.49
+      ],
+      "remolque": [
+       7216.49,
+       7216.49
+      ],
+      "pesado3": [
+       10824.73,
+       10824.73
+      ],
+      "pesado4": [
+       14432.98,
+       14432.98
+      ],
+      "pesado5": [
+       18041.22,
+       18041.22
+      ]
+     },
+     "manual": {
+      "moto": [
+       3608.24,
+       3608.24
+      ],
+      "auto": [
+       7216.49,
+       7216.49
+      ],
+      "pesado2": [
+       14432.98,
+       14432.98
+      ],
+      "remolque": [
+       14432.98,
+       14432.98
+      ],
+      "pesado3": [
+       21649.47,
+       21649.47
+      ],
+      "pesado4": [
+       28865.95,
+       28865.95
+      ],
+      "pesado5": [
+       36082.44,
+       36082.44
       ]
      }
     }
    },
-   "desactualizado": true
+   "desactualizado": false,
+   "vigencia": "fines de octubre de 2026"
   },
   "PENTAVIA": {
    "nombre": "Pentavía (Ruta Nacional 5)",
    "fuente": "https://pentavia.com.ar/tarifas-peaje/",
    "automatico": false,
-   "vigencia": "28 de agosto de 2026",
+   "vigencia": "2 de noviembre de 2026",
    "nota": "Sin TelePASE: pago electrónico (en efectivo se redondea: $3.600 la categoría 1).",
    "tramos": {
     "RN 5": {
@@ -1031,112 +1095,139 @@
      }
     }
    },
-   "desactualizado": true
+   "desactualizado": false
   },
   "VIAL8": {
    "nombre": "Vial8 (Ruta Nacional 8)",
    "fuente": "https://vial8.com.ar/tarifas-y-servicios/",
    "automatico": false,
-   "vigencia": "12 de septiembre de 2026",
+   "vigencia": "10 de diciembre de 2026",
    "tramos": {
     "RN 8": {
      "telepase": {
       "moto": null,
       "auto": [
-       1834.95,
-       1834.95
-      ],
-      "remolque": [
-       3669.9,
-       3669.9
+       1906.51,
+       1906.51
       ],
       "pesado2": [
-       3669.9,
-       3669.9
+       3813.02,
+       3813.02
+      ],
+      "remolque": [
+       3813.02,
+       3813.02
       ],
       "pesado3": [
-       5504.85,
-       5504.85
+       5719.54,
+       5719.54
       ],
       "pesado4": [
-       5504.85,
-       5504.85
+       5719.54,
+       5719.54
       ],
       "pesado5": [
-       7339.8,
-       7339.8
+       7626.05,
+       7626.05
+      ]
+     },
+     "manual": {
+      "moto": null,
+      "auto": [
+       3813.02,
+       3813.02
+      ],
+      "pesado2": [
+       7626.05,
+       7626.05
+      ],
+      "remolque": [
+       7626.05,
+       7626.05
+      ],
+      "pesado3": [
+       11439.07,
+       11439.07
+      ],
+      "pesado4": [
+       11439.07,
+       11439.07
+      ],
+      "pesado5": [
+       15252.1,
+       15252.1
       ]
      }
     }
    },
-   "desactualizado": true
+   "desactualizado": false
   },
   "AUMESA": {
    "nombre": "Autovía del Mercosur (RN 12 y 14)",
    "fuente": "https://aumesa.com.ar/tarifas/",
    "automatico": false,
-   "vigencia": "septiembre de 2026",
+   "vigencia": "11 de diciembre de 2026",
    "nota": "No se acepta efectivo. Sin TelePASE: pago electrónico (QR o tarjeta sin contacto), el doble.",
    "tramos": {
     "Zárate / Colonia Elía": {
      "telepase": {
       "moto": [
-       2715.35,
-       2715.35
+       2933.61,
+       2933.61
       ],
       "auto": [
-       5430.7,
-       5430.7
+       5867.22,
+       5867.22
       ],
       "pesado2": [
-       10861.4,
-       10861.4
+       11734.43,
+       11734.43
       ],
       "remolque": [
-       10861.4,
-       10861.4
+       11734.43,
+       11734.43
       ],
       "pesado3": [
-       16292.09,
-       16292.09
+       17601.65,
+       17601.65
       ],
       "pesado4": [
-       21722.79,
-       21722.79
+       23468.87,
+       23468.87
       ],
       "pesado5": [
-       27153.49,
-       27153.49
+       29336.09,
+       29336.09
       ]
      },
      "manual": {
       "moto": [
-       5430.7,
-       5430.7
+       5867.22,
+       5867.22
       ],
       "auto": [
-       10861.4,
-       10861.4
+       11734.43,
+       11734.43
       ],
       "pesado2": [
-       21722.79,
-       21722.79
+       23468.87,
+       23468.87
       ],
       "remolque": [
-       21722.79,
-       21722.79
+       23468.87,
+       23468.87
       ],
       "pesado3": [
-       32584.19,
-       32584.19
+       35203.3,
+       35203.3
       ],
       "pesado4": [
-       43445.58,
-       43445.58
+       46937.74,
+       46937.74
       ],
       "pesado5": [
-       54306.98,
-       54306.98
+       58672.17,
+       58672.17
       ]
      }
     },
@@ -1144,60 +1235,60 @@
      "telepase": {
       "moto": null,
       "auto": [
-       2340.48,
-       2340.48
+       2512.0,
+       2512.0
       ],
       "pesado2": [
-       4680.96,
-       4680.96
+       5023.99,
+       5023.99
       ],
       "remolque": [
-       4680.96,
-       4680.96
+       5023.99,
+       5023.99
       ],
       "pesado3": [
-       7021.44,
-       7021.44
+       7535.99,
+       7535.99
       ],
       "pesado4": [
-       7021.44,
-       7021.44
+       7535.99,
+       7535.99
       ],
       "pesado5": [
-       9361.92,
-       9361.92
+       10047.99,
+       10047.99
       ]
      },
      "manual": {
       "moto": null,
       "auto": [
-       4680.96,
-       4680.96
+       5023.99,
+       5023.99
       ],
       "pesado2": [
-       9361.92,
-       9361.92
+       10047.99,
+       10047.99
       ],
       "remolque": [
-       9361.92,
-       9361.92
+       10047.99,
+       10047.99
       ],
       "pesado3": [
-       14042.87,
-       14042.87
+       15071.98,
+       15071.98
       ],
       "pesado4": [
-       14042.87,
-       14042.87
+       15071.98,
+       15071.98
       ],
       "pesado5": [
-       18723.83,
-       18723.83
+       20095.97,
+       20095.97
       ]
      }
     }
    },
-   "desactualizado": true
+   "desactualizado": false
   },
   "BUENAYRE": {
    "nombre": "Camino del Buen Ayre (CEAMSE)",
@@ -9460,7 +9551,7 @@
    "lon": -58.931518,
    "radio": 700,
    "empresa": "CORRESUR Rutas",
-   "tramo": "RN 3 / 205 / 226",
+   "tramo": "RN 205 / 226 (Uribelarrea, Hinojo)",
    "tipo": "cabina"
   },
   {
@@ -9487,7 +9578,7 @@
    "lon": -60.12274,
    "radio": 700,
    "empresa": "CORRESUR Rutas",
-   "tramo": "RN 3 / 205 / 226",
+   "tramo": "RN 205 / 226 (Uribelarrea, Hinojo)",
    "tipo": "cabina"
   },
   {
@@ -9577,7 +9668,7 @@
    "lon": -58.183954,
    "radio": 700,
    "empresa": "AUMESA",
-   "tramo": "Yeruá / Piedritas",
+   "tramo": "Zárate / Colonia Elía",
    "tipo": "cabina"
   },
   {
@@ -13010,5 +13101,5 @@
    "tipo": "cabina"
   }
  ],
- "generado": "2026-12-13T10:19Z"
+ "generado": "2026-12-23T13:36Z"
 }
