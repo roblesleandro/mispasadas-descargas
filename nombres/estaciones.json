@@ -7,8 +7,8 @@
  "resumen": {
   "oficial": 151,
   "osm": 8,
-  "armado": 23,
-  "total": 182,
+  "armado": 22,
+  "total": 181,
   "sin_ruta": 2
  },
  "alertas": [],
@@ -37,33 +37,8 @@
    "via_visible": "RN 288",
    "punto": "Puerto Santa Cruz",
    "nombre_visible": "RN 288 - Peaje Puerto Santa Cruz",
-   "confianza": "media"
-  },
-  {
-   "lat": -46.073726,
-   "lon": -67.62925,
-   "nombre": "Peaje Ruta Nacional 3 (RN3)",
-   "tipo": "cabina",
-   "via": "Ruta Nacional 3",
-   "ref": "RN3",
-   "localidad": "Rada Tilly",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": -46.073726,
-     "lon": -67.62925,
-     "n": 1
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "AR",
-   "via_visible": "RN 3",
-   "punto": "Rada Tilly",
-   "nombre_visible": "RN 3 - Peaje Rada Tilly",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -43.209339,
@@ -88,7 +63,8 @@
    "pais": "AR",
    "punto": "Trelew",
    "nombre_visible": "Peaje Trelew",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -38.956303,
@@ -119,7 +95,8 @@
      "n": 1,
      "rumbo": 56,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -38.956303,
@@ -132,7 +109,8 @@
      "n": 1,
      "rumbo": 269,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -147,7 +125,8 @@
    "via_visible": "Avenida Olascoaga",
    "punto": "Neuquén",
    "nombre_visible": "Avenida Olascoaga - Peaje Neuquén",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -38.956148,
@@ -186,7 +165,8 @@
    "via_visible": "Tierra del Fuego",
    "punto": "Neuquén",
    "nombre_visible": "Tierra del Fuego - Peaje Neuquén",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -37.884777,
@@ -204,7 +184,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -37.884715,
@@ -212,7 +193,8 @@
      "n": 1,
      "rumbo": 283,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -224,7 +206,8 @@
    "punto": "El Dorado",
    "nombre_visible": "RN 226 - Peaje El Dorado",
    "confianza": "alta",
-   "plaza": "El Dorado (RN 226)"
+   "plaza": "El Dorado (RN 226)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -37.733688,
@@ -242,7 +225,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -37.73366,
@@ -250,7 +234,8 @@
      "n": 1,
      "rumbo": 217,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -262,7 +247,8 @@
    "punto": "Mar Chiquita",
    "nombre_visible": "RP 11 - Peaje Mar Chiquita",
    "confianza": "alta",
-   "plaza": "Mar Chiquita (RP 11)"
+   "plaza": "Mar Chiquita (RP 11)",
+   "modalidad": "MIXED"
   },
   {
    "lat": -37.702209,
@@ -287,7 +273,8 @@
      "n": 1,
      "rumbo": 189,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -298,7 +285,8 @@
    "via_visible": "RP 11",
    "punto": "Balneario Parque Mar Chiquita",
    "nombre_visible": "RP 11 - Peaje Balneario Parque Mar Chiquita",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -37.373021,
@@ -317,7 +305,8 @@
      "rumbo": 346,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -329,7 +318,8 @@
    "punto": "Vasconia",
    "nombre_visible": "RN 226 - Peaje Vasconia",
    "confianza": "alta",
-   "plaza": "Vasconia (RN 226)"
+   "plaza": "Vasconia (RN 226)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -37.035939,
@@ -348,7 +338,8 @@
      "rumbo": 43,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -360,7 +351,8 @@
    "punto": "Madariaga",
    "nombre_visible": "RP 74 - Peaje Madariaga",
    "confianza": "alta",
-   "plaza": "Madariaga (RP 74)"
+   "plaza": "Madariaga (RP 74)",
+   "modalidad": "MIXED"
   },
   {
    "lat": -36.861748,
@@ -378,7 +370,8 @@
      "n": 1,
      "rumbo": 47,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -36.861719,
@@ -386,7 +379,8 @@
      "n": 1,
      "rumbo": 225,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -398,7 +392,8 @@
    "punto": "Hinojo",
    "nombre_visible": "RN 226 - Peaje Hinojo",
    "confianza": "alta",
-   "plaza": "Hinojo (RN 226)"
+   "plaza": "Hinojo (RN 226)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -36.846686,
@@ -416,7 +411,8 @@
      "n": 1,
      "rumbo": 38,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -36.84668,
@@ -429,7 +425,8 @@
      "n": 1,
      "rumbo": 218,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -441,7 +438,8 @@
    "punto": "Maipú",
    "nombre_visible": "RP 2 - Peaje Maipú",
    "confianza": "alta",
-   "plaza": "Maipú (RP 2)"
+   "plaza": "Maipú (RP 2)",
+   "modalidad": "MIXED"
   },
   {
    "lat": -36.428185,
@@ -459,7 +457,8 @@
      "n": 1,
      "rumbo": 177,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -36.428181,
@@ -467,7 +466,8 @@
      "n": 1,
      "rumbo": 356,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -479,7 +479,8 @@
    "punto": "La Huella",
    "nombre_visible": "RP 11 - Peaje La Huella",
    "confianza": "alta",
-   "plaza": "La Huella (RP 11)"
+   "plaza": "La Huella (RP 11)",
+   "modalidad": "MIXED"
   },
   {
    "lat": -35.918179,
@@ -498,7 +499,8 @@
      "rumbo": 238,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -510,7 +512,8 @@
    "punto": "Trenque Lauquen",
    "nombre_visible": "RN 5 - Peaje Trenque Lauquen",
    "confianza": "alta",
-   "plaza": "Trenque Lauquen (RN 5)"
+   "plaza": "Trenque Lauquen (RN 5)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -35.669364,
@@ -528,7 +531,8 @@
      "n": 1,
      "rumbo": 1,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -35.669362,
@@ -536,7 +540,8 @@
      "n": 1,
      "rumbo": 181,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -548,7 +553,8 @@
    "punto": "Anchorena",
    "nombre_visible": "Autopista por la Paz del Mundo - Peaje Anchorena",
    "confianza": "alta",
-   "plaza": "Anchorena (San Luis)"
+   "plaza": "Anchorena (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -35.360467,
@@ -566,15 +572,17 @@
      "n": 1,
      "rumbo": 43,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -35.360441,
      "lon": -60.702915,
      "n": 1,
-     "rumbo": 224,
+     "rumbo": 225,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -586,7 +594,8 @@
    "punto": "9 de Julio",
    "nombre_visible": "RN 5 - Peaje 9 de Julio",
    "confianza": "alta",
-   "plaza": "9 de Julio (RN 5)"
+   "plaza": "9 de Julio (RN 5)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -35.307553,
@@ -604,7 +613,8 @@
      "n": 1,
      "rumbo": 171,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -35.307534,
@@ -612,7 +622,8 @@
      "n": 1,
      "rumbo": 351,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -624,7 +635,8 @@
    "punto": "Samborombón",
    "nombre_visible": "RP 2 - Peaje Samborombón",
    "confianza": "alta",
-   "plaza": "Samborombón (RP 2)"
+   "plaza": "Samborombón (RP 2)",
+   "modalidad": "MIXED"
   },
   {
    "lat": -35.14294,
@@ -642,7 +654,8 @@
      "n": 1,
      "rumbo": 7,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -35.142935,
@@ -650,7 +663,8 @@
      "n": 1,
      "rumbo": 187,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -662,7 +676,8 @@
    "punto": "Cañuelas",
    "nombre_visible": "RN 3 - Peaje Cañuelas",
    "confianza": "alta",
-   "plaza": "Cañuelas (RN 3)"
+   "plaza": "Cañuelas (RN 3)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -35.09714,
@@ -681,7 +696,8 @@
      "rumbo": 250,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -693,7 +709,8 @@
    "punto": "Uribelarrea",
    "nombre_visible": "RN 205 - Peaje Uribelarrea",
    "confianza": "alta",
-   "plaza": "Uribelarrea (RN 205)"
+   "plaza": "Uribelarrea (RN 205)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.907268,
@@ -732,7 +749,8 @@
    "via_visible": "San Salvador de Jujuy",
    "punto": "Carlos Spegazzini",
    "nombre_visible": "San Salvador de Jujuy - Pórtico Carlos Spegazzini",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.854014,
@@ -750,7 +768,8 @@
      "n": 1,
      "rumbo": 59,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.853933,
@@ -758,7 +777,8 @@
      "n": 1,
      "rumbo": 239,
      "tipo": "CENTRAL",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -770,7 +790,8 @@
    "punto": "Tristán Suárez",
    "nombre_visible": "Autopista Ezeiza - Cañuelas - Peaje Tristán Suárez",
    "confianza": "alta",
-   "plaza": "Tristán Suárez (Riccheri / Ezeiza-Cañuelas)"
+   "plaza": "Tristán Suárez (Riccheri / Ezeiza-Cañuelas)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.83952,
@@ -788,14 +809,18 @@
      "lon": -56.014118,
      "n": 1,
      "rumbo": 141,
-     "ancho": 14.0
+     "tipo": "CENTRAL",
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.839484,
      "lon": -56.013994,
      "n": 1,
      "rumbo": 327,
-     "ancho": 14.0
+     "tipo": "CENTRAL",
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -806,7 +831,8 @@
    "via_visible": "Ruta 101",
    "punto": "General Liber Seregni",
    "nombre_visible": "Ruta 101 - Peaje General Liber Seregni",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.832047,
@@ -823,7 +849,8 @@
      "n": 1,
      "rumbo": 327,
      "tipo": "ENTRADA",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -835,7 +862,8 @@
    "punto": "Monte Grande",
    "nombre_visible": "Autopista Ezeiza - Cañuelas - Peaje Monte Grande",
    "confianza": "alta",
-   "plaza": "Monte Grande (Riccheri / Ezeiza-Cañuelas)"
+   "plaza": "Monte Grande (Riccheri / Ezeiza-Cañuelas)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.829625,
@@ -864,7 +892,8 @@
    "nombre_visible": "Autopista Ezeiza - Cañuelas - Peaje Ezeiza",
    "confianza": "alta",
    "plaza": "Ezeiza (Riccheri / Ezeiza-Cañuelas)",
-   "nota": "Posible duplicado de «Autopista Ezeiza - Cañuelas - Peaje Monte Grande»."
+   "nota": "Posible duplicado de «Autopista Ezeiza - Cañuelas - Peaje Monte Grande».",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.809736,
@@ -882,7 +911,8 @@
      "n": 1,
      "rumbo": 166,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.809736,
@@ -890,7 +920,8 @@
      "n": 1,
      "rumbo": 346,
      "tipo": "CENTRAL",
-     "ancho": 35.0
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -905,7 +936,8 @@
    "via_visible": "Autopista Riccheri",
    "punto": "Aeropuerto Internacional Ezeiza",
    "nombre_visible": "Autopista Riccheri - Peaje Aeropuerto Internacional Ezeiza",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.784821,
@@ -923,7 +955,8 @@
      "n": 1,
      "rumbo": 52,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.784726,
@@ -931,7 +964,8 @@
      "n": 1,
      "rumbo": 226,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -943,7 +977,8 @@
    "punto": "Pando",
    "nombre_visible": "Ruta Interbalnearia - Peaje Pando",
    "confianza": "alta",
-   "plaza": "Pando (Interbalnearia)"
+   "plaza": "Pando (Interbalnearia)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.784294,
@@ -978,7 +1013,8 @@
    "punto": "Gutiérrez",
    "nombre_visible": "Autopista Buenos Aires – La Plata - Peaje Gutiérrez",
    "confianza": "alta",
-   "plaza": "Gutiérrez (Dock Sud / Gutiérrez / Hudson (hacia La Plata))"
+   "plaza": "Gutiérrez (Dock Sud / Gutiérrez / Hudson (hacia La Plata))",
+   "modalidad": "MIXED"
   },
   {
    "lat": -34.780832,
@@ -996,7 +1032,8 @@
      "n": 2,
      "rumbo": 140,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.780797,
@@ -1004,7 +1041,8 @@
      "n": 3,
      "rumbo": 320,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1016,7 +1054,8 @@
    "punto": "Buena Esperanza",
    "nombre_visible": "Autopista por la Paz del Mundo - Peaje Buena Esperanza",
    "confianza": "alta",
-   "plaza": "Buena Esperanza (San Luis)"
+   "plaza": "Buena Esperanza (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.777512,
@@ -1034,7 +1073,8 @@
      "n": 1,
      "rumbo": 68,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.777412,
@@ -1042,7 +1082,8 @@
      "n": 1,
      "rumbo": 247,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1054,7 +1095,8 @@
    "punto": "Solís",
    "nombre_visible": "Ruta Interbalnearia - Peaje Solís",
    "confianza": "alta",
-   "plaza": "Solís (Interbalnearia)"
+   "plaza": "Solís (Interbalnearia)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.776489,
@@ -1073,7 +1115,8 @@
      "rumbo": 160,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.776489,
@@ -1081,7 +1124,8 @@
      "n": 1,
      "rumbo": 96,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.776291,
@@ -1089,7 +1133,8 @@
      "n": 1,
      "rumbo": 275,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1105,7 +1150,8 @@
    "punto": "Barra de Santa Lucía",
    "nombre_visible": "Ruta 1 - Peaje Barra de Santa Lucía",
    "confianza": "alta",
-   "plaza": "Barra de Santa Lucía (Ruta 1)"
+   "plaza": "Barra de Santa Lucía (Ruta 1)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.774341,
@@ -1123,7 +1169,8 @@
      "n": 1,
      "rumbo": 132,
      "tipo": "CENTRAL",
-     "ancho": 52.5
+     "ancho": 52.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.77387,
@@ -1131,7 +1178,8 @@
      "n": 1,
      "rumbo": 308,
      "tipo": "CENTRAL",
-     "ancho": 52.5
+     "ancho": 52.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1147,7 +1195,8 @@
    "punto": "Hudson",
    "nombre_visible": "Autopista Buenos Aires – La Plata - Peaje Hudson",
    "confianza": "alta",
-   "plaza": "Hudson (Dock Sud / Gutiérrez / Hudson (hacia La Plata))"
+   "plaza": "Hudson (Dock Sud / Gutiérrez / Hudson (hacia La Plata))",
+   "modalidad": "MIXED"
   },
   {
    "lat": -34.753713,
@@ -1164,7 +1213,8 @@
      "n": 1,
      "rumbo": 310,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.753685,
@@ -1172,7 +1222,8 @@
      "n": 1,
      "rumbo": 311,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -1188,7 +1239,8 @@
    "punto": "Berazategui",
    "nombre_visible": "Autopista Buenos Aires – La Plata - Peaje Berazategui",
    "confianza": "alta",
-   "plaza": "Berazategui (Bernal / Quilmes / Berazategui (hacia La Plata))"
+   "plaza": "Berazategui (Bernal / Quilmes / Berazategui (hacia La Plata))",
+   "modalidad": "MIXED"
   },
   {
    "lat": -34.716621,
@@ -1227,7 +1279,8 @@
    "punto": "Quilmes",
    "nombre_visible": "Autopista Buenos Aires – La Plata - Peaje Quilmes",
    "confianza": "alta",
-   "plaza": "Quilmes (Bernal / Quilmes / Berazategui (hacia La Plata))"
+   "plaza": "Quilmes (Bernal / Quilmes / Berazategui (hacia La Plata))",
+   "modalidad": "MIXED"
   },
   {
    "lat": -34.709665,
@@ -1244,7 +1297,8 @@
      "n": 1,
      "rumbo": 30,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1256,7 +1310,8 @@
    "punto": "Mercado Central",
    "nombre_visible": "Autopista Riccheri - Peaje Mercado Central",
    "confianza": "alta",
-   "plaza": "Mercado Central (Riccheri / Ezeiza-Cañuelas)"
+   "plaza": "Mercado Central (Riccheri / Ezeiza-Cañuelas)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.708457,
@@ -1273,7 +1328,8 @@
      "n": 1,
      "rumbo": 216,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1286,7 +1342,8 @@
    "nombre_visible": "Autopista Riccheri - Peaje Donovan",
    "confianza": "alta",
    "plaza": "Donovan (Riccheri / Ezeiza-Cañuelas)",
-   "nota": "Posible duplicado de «Autopista Riccheri - Peaje Mercado Central»."
+   "nota": "Posible duplicado de «Autopista Riccheri - Peaje Mercado Central».",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.706404,
@@ -1305,7 +1362,8 @@
      "rumbo": 91,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1317,7 +1375,8 @@
    "punto": "Capilla de Cella",
    "nombre_visible": "Ruta 9 - Peaje Capilla de Cella",
    "confianza": "alta",
-   "plaza": "Capilla de Cella (Ruta 9)"
+   "plaza": "Capilla de Cella (Ruta 9)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.704551,
@@ -1334,7 +1393,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1346,7 +1406,8 @@
    "punto": "Boulogne Sur Mer",
    "nombre_visible": "Autopista Riccheri - Peaje Boulogne Sur Mer",
    "confianza": "alta",
-   "plaza": "Boulogne Sur Mer (Riccheri / Ezeiza-Cañuelas)"
+   "plaza": "Boulogne Sur Mer (Riccheri / Ezeiza-Cañuelas)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.70097,
@@ -1370,7 +1431,8 @@
      "n": 1,
      "rumbo": 324,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1386,7 +1448,8 @@
    "punto": "Bernal",
    "nombre_visible": "Autopista Buenos Aires – La Plata - Peaje Bernal",
    "confianza": "alta",
-   "plaza": "Bernal (Bernal / Quilmes / Berazategui (hacia La Plata))"
+   "plaza": "Bernal (Bernal / Quilmes / Berazategui (hacia La Plata))",
+   "modalidad": "MIXED"
   },
   {
    "lat": -34.699264,
@@ -1404,7 +1467,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.698767,
@@ -1412,7 +1476,8 @@
      "n": 1,
      "rumbo": 218,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1428,7 +1493,8 @@
    "punto": "Agüero",
    "nombre_visible": "Autopista Riccheri - Peaje Agüero",
    "confianza": "alta",
-   "plaza": "Agüero (Riccheri)"
+   "plaza": "Agüero (Riccheri)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.672288,
@@ -1447,7 +1513,8 @@
      "rumbo": 85,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1459,7 +1526,8 @@
    "punto": "Soca",
    "nombre_visible": "Ruta 8 - Peaje Soca",
    "confianza": "alta",
-   "plaza": "Soca (Ruta 8)"
+   "plaza": "Soca (Ruta 8)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.651219,
@@ -1472,12 +1540,22 @@
    "fuente": "oficial",
    "cabinas": [
     {
+     "lat": -34.653248,
+     "lon": -58.352687,
+     "n": 1,
+     "rumbo": 343,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
+    },
+    {
      "lat": -34.651219,
      "lon": -58.352672,
      "n": 1,
-     "rumbo": 5,
-     "tipo": "CENTRAL",
-     "ancho": 3.5
+     "rumbo": 4,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.65113,
@@ -1485,15 +1563,16 @@
      "n": 1,
      "rumbo": 186,
      "tipo": "CENTRAL",
-     "ancho": 63.0
+     "ancho": 63.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 44,
+    "antes_m": 77,
     "centro_plaza": [
-     -34.651174,
-     -58.353148
+     -34.651865,
+     -58.352995
     ]
    },
    "pais": "AR",
@@ -1501,7 +1580,8 @@
    "punto": "Dock Sud",
    "nombre_visible": "Autopista Buenos Aires – La Plata - Peaje Dock Sud",
    "confianza": "alta",
-   "plaza": "Dock Sud (Dock Sud / Gutiérrez / Hudson (hacia La Plata))"
+   "plaza": "Dock Sud (Dock Sud / Gutiérrez / Hudson (hacia La Plata))",
+   "modalidad": "MIXED"
   },
   {
    "lat": -34.650426,
@@ -1541,7 +1621,8 @@
    "punto": "Dellepiane",
    "nombre_visible": "Autopista Dellepiane - Pórtico Dellepiane",
    "confianza": "alta",
-   "plaza": "Dellepiane (25 de Mayo / Perito Moreno)"
+   "plaza": "Dellepiane (25 de Mayo / Perito Moreno)",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.647877,
@@ -1559,7 +1640,8 @@
      "n": 1,
      "rumbo": 106,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.647754,
@@ -1578,7 +1660,8 @@
    "punto": "Parque Avellaneda",
    "nombre_visible": "Autopista Perito Moreno - Pórtico Parque Avellaneda",
    "confianza": "alta",
-   "plaza": "Parque Avellaneda (Perito Moreno)"
+   "plaza": "Parque Avellaneda (Perito Moreno)",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.645053,
@@ -1596,7 +1679,8 @@
      "n": 1,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.644965,
@@ -1604,7 +1688,8 @@
      "n": 1,
      "rumbo": 258,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1616,7 +1701,8 @@
    "punto": "Olivera",
    "nombre_visible": "RN 5 - Peaje Olivera",
    "confianza": "alta",
-   "plaza": "Olivera (RN 5)"
+   "plaza": "Olivera (RN 5)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.633602,
@@ -1633,7 +1719,8 @@
      "n": 1,
      "rumbo": 34,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.632033,
@@ -1641,7 +1728,8 @@
      "n": 1,
      "rumbo": 343,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1659,7 +1747,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Ituzaingó 3",
    "calle": "Barcala",
-   "nota": "Rampa: calle que cruza a 71 m (código oficial «Ituzaingó 3»)."
+   "nota": "Rampa: calle que cruza a 71 m (código oficial «Ituzaingó 3»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.63291,
@@ -1676,7 +1765,8 @@
      "n": 1,
      "rumbo": 65,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.632094,
@@ -1684,7 +1774,8 @@
      "n": 1,
      "rumbo": 300,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1702,7 +1793,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Morón 5",
    "calle": "Presidente Santiago Derqui",
-   "nota": "Rampa: calle que cruza a 82 m (código oficial «Morón 5»)."
+   "nota": "Rampa: calle que cruza a 82 m (código oficial «Morón 5»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.632649,
@@ -1719,7 +1811,8 @@
      "n": 1,
      "rumbo": 82,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.631886,
@@ -1727,7 +1820,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1745,7 +1839,8 @@
    "confianza": "media",
    "plaza": "Acceso Oeste Morón 4",
    "calle": "Dolores Prats",
-   "nota": "Rampa: calle que cruza a 139 m (código oficial «Morón 4»)."
+   "nota": "Rampa: calle que cruza a 139 m (código oficial «Morón 4»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.632508,
@@ -1762,7 +1857,8 @@
      "n": 1,
      "rumbo": 84,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.632508,
@@ -1770,7 +1866,8 @@
      "n": 1,
      "rumbo": 270,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA_COMPUESTA"
     },
     {
      "lat": -34.632416,
@@ -1778,7 +1875,8 @@
      "n": 1,
      "rumbo": 269,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA_COMPUESTA"
     }
    ],
    "posicion": {
@@ -1796,7 +1894,8 @@
    "confianza": "media",
    "plaza": "Acceso Oeste Morón 2",
    "calle": "Juan Jufré",
-   "nota": "Rampa: calle que cruza a 224 m (código oficial «Morón 2»)."
+   "nota": "Rampa: calle que cruza a 224 m (código oficial «Morón 2»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.631464,
@@ -1814,7 +1913,8 @@
      "n": 1,
      "rumbo": 93,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.631464,
@@ -1822,7 +1922,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.630924,
@@ -1830,7 +1931,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -1846,7 +1948,8 @@
    "punto": "Ituzaingó",
    "nombre_visible": "Autopista del Oeste - Peaje Ituzaingó",
    "confianza": "alta",
-   "plaza": "Ituzaingó (Acceso Oeste)"
+   "plaza": "Ituzaingó (Acceso Oeste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.630947,
@@ -1863,7 +1966,8 @@
      "n": 1,
      "rumbo": 88,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.630947,
@@ -1871,7 +1975,8 @@
      "n": 1,
      "rumbo": 269,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1889,7 +1994,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Morón 3",
    "calle": "Marcos de Alarcón",
-   "nota": "Rampa: calle que cruza a 110 m (código oficial «Morón 3»)."
+   "nota": "Rampa: calle que cruza a 110 m (código oficial «Morón 3»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.630747,
@@ -1906,7 +2012,8 @@
      "n": 1,
      "rumbo": 46,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.630747,
@@ -1914,7 +2021,8 @@
      "n": 1,
      "rumbo": 319,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1932,7 +2040,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Morón 1",
    "calle": "Doctor Nicolás Repetto",
-   "nota": "Rampa: calle que cruza a 111 m (código oficial «Morón 1»)."
+   "nota": "Rampa: calle que cruza a 111 m (código oficial «Morón 1»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.630087,
@@ -1949,7 +2058,8 @@
      "n": 1,
      "rumbo": 77,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.629047,
@@ -1957,7 +2067,8 @@
      "n": 1,
      "rumbo": 286,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1973,7 +2084,8 @@
    "punto": "Tres de Febrero",
    "nombre_visible": "Autopista del Oeste - Peaje Tres de Febrero",
    "confianza": "alta",
-   "plaza": "Acceso Oeste Tres de Febrero"
+   "plaza": "Acceso Oeste Tres de Febrero",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.62914,
@@ -1990,7 +2102,8 @@
      "n": 1,
      "rumbo": 140,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2004,7 +2117,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Ituzaingó 4",
    "calle": "Intendente Pérez Quintana",
-   "nota": "Rampa: calle que cruza a 72 m (código oficial «Ituzaingó 4»)."
+   "nota": "Rampa: calle que cruza a 72 m (código oficial «Ituzaingó 4»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.628832,
@@ -2021,7 +2135,8 @@
      "n": 1,
      "rumbo": 129,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": -34.627873,
@@ -2029,7 +2144,8 @@
      "n": 1,
      "rumbo": 265,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2047,7 +2163,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Ituzaingó 2",
    "calle": "Coronel Brandsen",
-   "nota": "Rampa: calle que cruza a 24 m (código oficial «Ituzaingó 2»)."
+   "nota": "Rampa: calle que cruza a 24 m (código oficial «Ituzaingó 2»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.628509,
@@ -2064,7 +2181,8 @@
      "n": 1,
      "rumbo": 104,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": -34.628509,
@@ -2072,7 +2190,8 @@
      "n": 1,
      "rumbo": 267,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2090,7 +2209,8 @@
    "confianza": "alta",
    "plaza": "Acceso Oeste Ituzaingó 1",
    "calle": "Martín Fierro",
-   "nota": "Rampa: calle que cruza a 107 m (código oficial «Ituzaingó 1»)."
+   "nota": "Rampa: calle que cruza a 107 m (código oficial «Ituzaingó 1»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.628462,
@@ -2107,7 +2227,8 @@
      "n": 1,
      "rumbo": 91,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": -34.627682,
@@ -2115,7 +2236,8 @@
      "n": 1,
      "rumbo": 269,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2131,7 +2253,8 @@
    "punto": "Buen Ayre",
    "nombre_visible": "Autopista del Oeste - Peaje Buen Ayre",
    "confianza": "alta",
-   "plaza": "Buen Ayre (Acceso Oeste)"
+   "plaza": "Buen Ayre (Acceso Oeste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.625243,
@@ -2148,7 +2271,8 @@
      "n": 1,
      "rumbo": 74,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.625243,
@@ -2156,7 +2280,8 @@
      "n": 1,
      "rumbo": 290,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2172,7 +2297,8 @@
    "punto": "Alberti",
    "nombre_visible": "Autopista 25 de Mayo - Pórtico Alberti",
    "confianza": "alta",
-   "plaza": "Alberti"
+   "plaza": "Alberti",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.615109,
@@ -2188,7 +2314,8 @@
      "n": 1,
      "rumbo": 22,
      "tipo": "CENTRAL",
-     "ancho": 38.5
+     "ancho": 38.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2200,7 +2327,8 @@
    "punto": "Estación Oeste",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje Estación Oeste",
    "confianza": "alta",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.609286,
@@ -2217,7 +2345,8 @@
      "n": 2,
      "rumbo": 33,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2230,7 +2359,8 @@
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje Estación Oeste",
    "confianza": "alta",
    "plaza": "Buen Ayre – Estación Oeste",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?)."
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.602749,
@@ -2248,7 +2378,8 @@
      "n": 1,
      "rumbo": 49,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.602701,
@@ -2256,7 +2387,8 @@
      "n": 1,
      "rumbo": 230,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2268,7 +2400,8 @@
    "punto": "Garzón",
    "nombre_visible": "Ruta 9 - Peaje Garzón",
    "confianza": "alta",
-   "plaza": "Garzón (Ruta 9)"
+   "plaza": "Garzón (Ruta 9)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.602086,
@@ -2285,7 +2418,8 @@
      "n": 1,
      "rumbo": 100,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.602086,
@@ -2293,7 +2427,8 @@
      "n": 1,
      "rumbo": 281,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2311,7 +2446,8 @@
    "confianza": "media",
    "plaza": "General Rodríguez 2 (Acceso Oeste)",
    "calle": "Ruta Provincial 24",
-   "nota": "Rampa: calle que cruza a 249 m (código oficial «General Rodríguez 2»)."
+   "nota": "Rampa: calle que cruza a 249 m (código oficial «General Rodríguez 2»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.596405,
@@ -2328,7 +2464,8 @@
      "n": 1,
      "rumbo": 100,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.596111,
@@ -2336,7 +2473,8 @@
      "n": 1,
      "rumbo": 297,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2354,7 +2492,8 @@
    "confianza": "alta",
    "plaza": "General Rodríguez 3 (Acceso Oeste)",
    "calle": "Doctor Luis Leloir",
-   "nota": "Rampa: calle que cruza a 80 m (código oficial «General Rodríguez 3»)."
+   "nota": "Rampa: calle que cruza a 80 m (código oficial «General Rodríguez 3»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.593229,
@@ -2371,7 +2510,8 @@
      "n": 1,
      "rumbo": 98,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.593229,
@@ -2379,7 +2519,8 @@
      "n": 1,
      "rumbo": 296,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2397,7 +2538,8 @@
    "confianza": "alta",
    "plaza": "General Rodríguez 1 (Acceso Oeste)",
    "calle": "Avenida Italia",
-   "nota": "Rampa: calle que cruza a 103 m (código oficial «General Rodríguez 1»)."
+   "nota": "Rampa: calle que cruza a 103 m (código oficial «General Rodríguez 1»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.58878,
@@ -2414,7 +2556,8 @@
      "n": 1,
      "rumbo": 90,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.588052,
@@ -2422,7 +2565,8 @@
      "n": 1,
      "rumbo": 300,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2439,7 +2583,8 @@
    "nombre_visible": "Autopista del Oeste - Peaje General Rodríguez 4",
    "confianza": "baja",
    "plaza": "General Rodríguez 4 (Acceso Oeste)",
-   "nota": "Rampa numerada sin calle clara en OSM: cargar el nombre a mano."
+   "nota": "Rampa numerada sin calle clara en OSM: cargar el nombre a mano.",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.583672,
@@ -2456,7 +2601,8 @@
      "n": 1,
      "rumbo": 228,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.583672,
@@ -2464,7 +2610,8 @@
      "n": 2,
      "rumbo": 42,
      "tipo": "ENTRADA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2480,7 +2627,8 @@
    "punto": "Hurlingham",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje Hurlingham",
    "confianza": "alta",
-   "plaza": "Buen Ayre (Hurlingham)"
+   "plaza": "Buen Ayre (Hurlingham)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.582586,
@@ -2497,7 +2645,8 @@
      "n": 1,
      "rumbo": 92,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.582586,
@@ -2505,7 +2654,8 @@
      "n": 1,
      "rumbo": 295,
      "tipo": "SALIDA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2523,7 +2673,8 @@
    "confianza": "alta",
    "plaza": "General Rodríguez 5 (Acceso Oeste)",
    "calle": "Del Rodeo",
-   "nota": "Rampa: calle que cruza a 85 m (código oficial «General Rodríguez 5»)."
+   "nota": "Rampa: calle que cruza a 85 m (código oficial «General Rodríguez 5»).",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.579819,
@@ -2540,7 +2691,8 @@
      "n": 1,
      "rumbo": 111,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.579819,
@@ -2548,7 +2700,8 @@
      "n": 1,
      "rumbo": 282,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2563,7 +2716,8 @@
    "via_visible": "Autopista del Oeste",
    "punto": "Luján",
    "nombre_visible": "Autopista del Oeste - Peaje Luján",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.579313,
@@ -2582,7 +2736,8 @@
      "rumbo": 104,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2594,7 +2749,8 @@
    "punto": "Junín",
    "nombre_visible": "RN 7 - Peaje Junín",
    "confianza": "alta",
-   "plaza": "Junín (Saforcada)"
+   "plaza": "Junín (Saforcada)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.572911,
@@ -2612,7 +2768,8 @@
      "n": 1,
      "rumbo": 253,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.573051,
@@ -2620,7 +2777,8 @@
      "n": 1,
      "rumbo": 123,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.572911,
@@ -2628,23 +2786,23 @@
      "n": 1,
      "rumbo": 303,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
-     "lat": -34.571285,
-     "lon": -58.400648,
+     "lat": -34.571165,
+     "lon": -58.400975,
      "n": 1,
-     "rumbo": 284,
-     "tipo": "ENTRADA",
-     "ancho": 3.5
+     "rumbo": 303,
+     "ancho": 7.0
     }
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 35,
+    "antes_m": 43,
     "centro_plaza": [
-     -34.572644,
-     -58.398138
+     -34.572614,
+     -58.39822
     ]
    },
    "pais": "AR",
@@ -2652,7 +2810,8 @@
    "punto": "Retiro",
    "nombre_visible": "Autopista Illia - Pórtico Retiro",
    "confianza": "alta",
-   "plaza": "Retiro (Illia)"
+   "plaza": "Retiro (Illia)",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.568499,
@@ -2669,7 +2828,8 @@
      "n": 1,
      "rumbo": 230,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.568499,
@@ -2692,7 +2852,8 @@
    "punto": "San Miguel",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje San Miguel",
    "confianza": "alta",
-   "plaza": "Buen Ayre (San Miguel)"
+   "plaza": "Buen Ayre (San Miguel)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.568055,
@@ -2709,23 +2870,38 @@
      "n": 1,
      "rumbo": 14,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
+    },
+    {
+     "lat": -34.565983,
+     "lon": -58.641328,
+     "n": 1,
+     "rumbo": 190,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
+    "estado": "corregida",
+    "antes_m": 142,
+    "centro_plaza": [
+     -34.567019,
+     -58.640406
+    ]
    },
    "pais": "AR",
    "via_visible": "Autopista Camino del Buen Ayre",
    "punto": "Bella Vista",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje Bella Vista",
    "confianza": "alta",
-   "plaza": "Buen Ayre (Bella Vista)"
+   "plaza": "Buen Ayre (Bella Vista)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": -34.566753,
-   "lon": -58.406448,
+   "lat": -34.56723,
+   "lon": -58.4063,
    "nombre": "Salguero (Illia)",
    "tipo": "portico",
    "via": "Illia / Retiro II / Sarmiento / Salguero",
@@ -2733,12 +2909,13 @@
    "fuente": "oficial",
    "cabinas": [
     {
-     "lat": -34.566753,
-     "lon": -58.406448,
+     "lat": -34.56723,
+     "lon": -58.4063,
      "n": 1,
-     "rumbo": 128,
+     "rumbo": 203,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2750,7 +2927,8 @@
    "punto": "Salguero",
    "nombre_visible": "Autopista Illia - Pórtico Salguero",
    "confianza": "alta",
-   "plaza": "Salguero (Illia)"
+   "plaza": "Salguero (Illia)",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.56019,
@@ -2767,7 +2945,8 @@
      "n": 1,
      "rumbo": 213,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.56019,
@@ -2775,7 +2954,8 @@
      "n": 1,
      "rumbo": 5,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2791,7 +2971,8 @@
    "punto": "San Martín",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje San Martín",
    "confianza": "alta",
-   "plaza": "Buen Ayre (San Martín)"
+   "plaza": "Buen Ayre (San Martín)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.559398,
@@ -2818,7 +2999,8 @@
    "via_visible": "Doctor Pedro Ignacio Rivera",
    "punto": "Villa Maipú",
    "nombre_visible": "Doctor Pedro Ignacio Rivera - Pórtico Villa Maipú",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.532223,
@@ -2837,7 +3019,8 @@
      "rumbo": 225,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2849,7 +3032,8 @@
    "punto": "Agustín Roca",
    "nombre_visible": "RN 188 - Peaje Agustín Roca",
    "confianza": "alta",
-   "plaza": "Agustín Roca (RN 188)"
+   "plaza": "Agustín Roca (RN 188)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.531242,
@@ -2866,7 +3050,8 @@
      "n": 1,
      "rumbo": 203,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.531242,
@@ -2874,7 +3059,8 @@
      "n": 1,
      "rumbo": 19,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2890,7 +3076,8 @@
    "punto": "José León Suárez",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje José León Suárez",
    "confianza": "alta",
-   "plaza": "Buen Ayre (José León Suárez)"
+   "plaza": "Buen Ayre (José León Suárez)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.519849,
@@ -2908,7 +3095,8 @@
      "n": 1,
      "rumbo": 123,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.519764,
@@ -2916,7 +3104,8 @@
      "n": 1,
      "rumbo": 303,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2928,7 +3117,8 @@
    "punto": "Villa Espil",
    "nombre_visible": "RN 7 - Peaje Villa Espil",
    "confianza": "alta",
-   "plaza": "Villa Espil (Mediterráneo y Portuario Sur)"
+   "plaza": "Villa Espil (Mediterráneo y Portuario Sur)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.517807,
@@ -2945,7 +3135,8 @@
      "n": 1,
      "rumbo": 122,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -2957,7 +3148,8 @@
    "punto": "Buen Ayre (pórtico)",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje Buen Ayre (pórtico)",
    "confianza": "alta",
-   "plaza": "Buen Ayre (pórtico)"
+   "plaza": "Buen Ayre (pórtico)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.513156,
@@ -2974,7 +3166,8 @@
      "n": 1,
      "rumbo": 133,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.51296,
@@ -2982,7 +3175,8 @@
      "n": 1,
      "rumbo": 313,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2998,7 +3192,8 @@
    "punto": "Debenedetti",
    "nombre_visible": "Autopista Panamericana - Peaje Debenedetti",
    "confianza": "alta",
-   "plaza": "Debenedetti (Acceso Norte)"
+   "plaza": "Debenedetti (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.503424,
@@ -3015,7 +3210,8 @@
      "n": 1,
      "rumbo": 182,
      "tipo": "CENTRAL",
-     "ancho": 45.5
+     "ancho": 45.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3027,7 +3223,8 @@
    "punto": "Estación Norte",
    "nombre_visible": "Autopista Camino del Buen Ayre - Peaje Estación Norte",
    "confianza": "alta",
-   "plaza": "Buen Ayre – Estación Norte"
+   "plaza": "Buen Ayre – Estación Norte",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.497886,
@@ -3044,7 +3241,8 @@
      "n": 1,
      "rumbo": 119,
      "tipo": "ENTRADA",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.497886,
@@ -3067,7 +3265,8 @@
    "punto": "Márquez",
    "nombre_visible": "Autopista Panamericana - Peaje Márquez",
    "confianza": "alta",
-   "plaza": "Márquez (Acceso Norte)"
+   "plaza": "Márquez (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.491351,
@@ -3084,7 +3283,8 @@
      "n": 1,
      "rumbo": 112,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.490878,
@@ -3107,7 +3307,8 @@
    "punto": "San Martín",
    "nombre_visible": "Autopista Panamericana - Peaje San Martín",
    "confianza": "alta",
-   "plaza": "San Martín (Acceso Norte)"
+   "plaza": "San Martín (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.48813,
@@ -3124,7 +3325,8 @@
      "n": 1,
      "rumbo": 89,
      "tipo": "ENTRADA",
-     "ancho": 24.5
+     "ancho": 24.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.487488,
@@ -3147,7 +3349,8 @@
    "punto": "Buen Ayre",
    "nombre_visible": "Autopista Panamericana - Peaje Buen Ayre",
    "confianza": "alta",
-   "plaza": "Buen Ayre (Panamericana)"
+   "plaza": "Buen Ayre (Panamericana)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.488119,
@@ -3171,7 +3374,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "SALIDA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3187,7 +3391,8 @@
    "punto": "Camino Real",
    "nombre_visible": "Autopista Panamericana - Peaje Camino Real",
    "confianza": "alta",
-   "plaza": "Camino Real (Acceso Norte)"
+   "plaza": "Camino Real (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.486496,
@@ -3203,7 +3408,8 @@
      "lon": -58.60857,
      "n": 1,
      "rumbo": 98,
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.486201,
@@ -3211,7 +3417,8 @@
      "n": 1,
      "rumbo": 99,
      "tipo": "ENTRADA",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.485999,
@@ -3224,7 +3431,8 @@
      "n": 1,
      "rumbo": 277,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3240,7 +3448,8 @@
    "punto": "Tigre",
    "nombre_visible": "Autopista Panamericana - Peaje Tigre",
    "confianza": "alta",
-   "plaza": "Tigre (Acceso Norte)"
+   "plaza": "Tigre (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.486148,
@@ -3258,7 +3467,8 @@
      "n": 1,
      "rumbo": 162,
      "tipo": "CENTRAL",
-     "ancho": 31.5
+     "ancho": 31.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.486045,
@@ -3266,7 +3476,8 @@
      "n": 1,
      "rumbo": 344,
      "tipo": "CENTRAL",
-     "ancho": 28.0
+     "ancho": 28.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3282,7 +3493,8 @@
    "punto": "Panamericana San Isidro",
    "nombre_visible": "Autopista Panamericana - Peaje Panamericana San Isidro",
    "confianza": "alta",
-   "plaza": "Panamericana San Isidro (Acceso Norte)"
+   "plaza": "Panamericana San Isidro (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.483375,
@@ -3299,7 +3511,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "ENTRADA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.483375,
@@ -3322,7 +3535,8 @@
    "punto": "Tigre ramal",
    "nombre_visible": "Autopista Panamericana - Peaje Tigre ramal",
    "confianza": "alta",
-   "plaza": "Tigre ramal (Acceso Norte)"
+   "plaza": "Tigre ramal (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.477483,
@@ -3339,7 +3553,8 @@
      "n": 1,
      "rumbo": 108,
      "tipo": "ENTRADA",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": -34.476832,
@@ -3347,7 +3562,8 @@
      "n": 1,
      "rumbo": 287,
      "tipo": "SALIDA",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3363,7 +3579,8 @@
    "punto": "Tigre oeste",
    "nombre_visible": "Autopista Panamericana - Peaje Tigre oeste",
    "confianza": "alta",
-   "plaza": "Tigre oeste (Acceso Norte)"
+   "plaza": "Tigre oeste (Acceso Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.461049,
@@ -3381,7 +3598,8 @@
      "n": 1,
      "rumbo": 112,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.461049,
@@ -3389,14 +3607,16 @@
      "n": 1,
      "rumbo": 291,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -34.460157,
      "lon": -58.710664,
      "n": 1,
      "rumbo": 287,
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -3412,7 +3632,8 @@
    "punto": "Ramal Pilar",
    "nombre_visible": "Autopista Panamericana - Peaje Ramal Pilar",
    "confianza": "alta",
-   "plaza": "Ramal Pilar (RN8)"
+   "plaza": "Ramal Pilar (RN8)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.459133,
@@ -3430,7 +3651,8 @@
      "n": 1,
      "rumbo": 146,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.459133,
@@ -3438,7 +3660,8 @@
      "n": 1,
      "rumbo": 324,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.455918,
@@ -3446,7 +3669,8 @@
      "n": 1,
      "rumbo": 329,
      "tipo": "SALIDA",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3462,7 +3686,8 @@
    "punto": "Ramal Campana",
    "nombre_visible": "Autopista Panamericana - Peaje Ramal Campana",
    "confianza": "alta",
-   "plaza": "Ramal Campana (RN9)"
+   "plaza": "Ramal Campana (RN9)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.443338,
@@ -3480,7 +3705,8 @@
      "n": 2,
      "rumbo": 98,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.443293,
@@ -3488,7 +3714,8 @@
      "n": 2,
      "rumbo": 280,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3500,7 +3727,8 @@
    "punto": "Santa Lucía",
    "nombre_visible": "Ruta 11 - Peaje Santa Lucía",
    "confianza": "alta",
-   "plaza": "Santa Lucía (Ruta 11)"
+   "plaza": "Santa Lucía (Ruta 11)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.403233,
@@ -3518,7 +3746,8 @@
      "n": 1,
      "rumbo": 136,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.402795,
@@ -3526,7 +3755,8 @@
      "n": 1,
      "rumbo": 317,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3542,7 +3772,8 @@
    "punto": "Larena",
    "nombre_visible": "RN 8 - Peaje Larena",
    "confianza": "alta",
-   "plaza": "Larena (RN 8)"
+   "plaza": "Larena (RN 8)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.354985,
@@ -3560,7 +3791,8 @@
      "n": 1,
      "rumbo": 98,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.354931,
@@ -3568,7 +3800,8 @@
      "n": 1,
      "rumbo": 280,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3580,7 +3813,8 @@
    "punto": "Cufré",
    "nombre_visible": "Ruta 1 - Peaje Cufré",
    "confianza": "alta",
-   "plaza": "Cufré (Ruta 1)"
+   "plaza": "Cufré (Ruta 1)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.334824,
@@ -3598,7 +3832,8 @@
      "n": 1,
      "rumbo": 7,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.334819,
@@ -3606,7 +3841,8 @@
      "n": 1,
      "rumbo": 188,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3618,7 +3854,8 @@
    "punto": "Mendoza",
    "nombre_visible": "Ruta 5 - Peaje Mendoza",
    "confianza": "alta",
-   "plaza": "Mendoza (Ruta 5)"
+   "plaza": "Mendoza (Ruta 5)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -34.284531,
@@ -3636,7 +3873,8 @@
      "n": 1,
      "rumbo": 107,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.284469,
@@ -3644,7 +3882,8 @@
      "n": 1,
      "rumbo": 287,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3656,7 +3895,8 @@
    "punto": "Solís",
    "nombre_visible": "RN 8 - Peaje Solís",
    "confianza": "alta",
-   "plaza": "Solís (RN 8)"
+   "plaza": "Solís (RN 8)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.212304,
@@ -3681,7 +3921,8 @@
    "nombre_visible": "RP 6 - Peaje Exaltación de la Cruz",
    "confianza": "alta",
    "estado": "proximamente",
-   "nota": "OSM dice que todavía no cobra."
+   "nota": "OSM dice que todavía no cobra.",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.118083,
@@ -3699,7 +3940,8 @@
      "n": 1,
      "rumbo": 42,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.118042,
@@ -3707,7 +3949,8 @@
      "n": 1,
      "rumbo": 223,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3719,7 +3962,8 @@
    "punto": "Zárate",
    "nombre_visible": "RN 12 - Peaje Zárate",
    "confianza": "alta",
-   "plaza": "Zárate (RN 12)"
+   "plaza": "Zárate (RN 12)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -34.101173,
@@ -3737,7 +3981,8 @@
      "n": 1,
      "rumbo": 113,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -34.101052,
@@ -3745,7 +3990,8 @@
      "n": 1,
      "rumbo": 293,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3757,7 +4003,8 @@
    "punto": "Zárate",
    "nombre_visible": "RN 9 - Peaje Zárate",
    "confianza": "alta",
-   "plaza": "Zárate (RN 9)"
+   "plaza": "Zárate (RN 9)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.929741,
@@ -3776,7 +4023,8 @@
      "rumbo": 270,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3788,11 +4036,12 @@
    "punto": "Vicuña Mackenna",
    "nombre_visible": "RN 7 - Peaje Vicuña Mackenna",
    "confianza": "alta",
-   "plaza": "Vicuña Mackenna (Mediterráneo y Portuario Sur)"
+   "plaza": "Vicuña Mackenna (Mediterráneo y Portuario Sur)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.871032,
-   "lon": -65.331125,
+   "lon": -65.331123,
    "nombre": "Río Quinto (San Luis)",
    "tipo": "cabina",
    "via": "San Luis",
@@ -3801,32 +4050,35 @@
    "fuente": "oficial",
    "cabinas": [
     {
-     "lat": -33.87104,
-     "lon": -65.33104,
+     "lat": -33.871041,
+     "lon": -65.331039,
      "n": 1,
      "rumbo": 7,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.871023,
-     "lon": -65.331211,
+     "lon": -65.331208,
      "n": 1,
      "rumbo": 186,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 7.9
+    "distancia_m": 7.8
    },
    "pais": "AR",
    "via_visible": "Autopista por la Paz del Mundo",
    "punto": "Río Quinto",
    "nombre_visible": "Autopista por la Paz del Mundo - Peaje Río Quinto",
    "confianza": "alta",
-   "plaza": "Río Quinto (San Luis)"
+   "plaza": "Río Quinto (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.852107,
@@ -3844,7 +4096,8 @@
      "n": 1,
      "rumbo": 301,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.848416,
@@ -3852,7 +4105,8 @@
      "n": 1,
      "rumbo": 122,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3868,7 +4122,8 @@
    "punto": "Justo Daract",
    "nombre_visible": "Autopista de las Serranías Puntanas - Peaje Justo Daract",
    "confianza": "alta",
-   "plaza": "Justo Daract (San Luis)"
+   "plaza": "Justo Daract (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.837556,
@@ -3887,7 +4142,8 @@
      "rumbo": 356,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3899,7 +4155,8 @@
    "punto": "Cebollatí",
    "nombre_visible": "Ruta 8 - Peaje Cebollatí",
    "confianza": "alta",
-   "plaza": "Cebollatí (Ruta 8)"
+   "plaza": "Cebollatí (Ruta 8)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.691235,
@@ -3917,7 +4174,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.69119,
@@ -3925,7 +4183,8 @@
      "n": 1,
      "rumbo": 282,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3937,7 +4196,8 @@
    "punto": "Venado Tuerto",
    "nombre_visible": "RN 8 - Peaje Venado Tuerto",
    "confianza": "alta",
-   "plaza": "Venado Tuerto (RN 8)"
+   "plaza": "Venado Tuerto (RN 8)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.608216,
@@ -3955,7 +4215,8 @@
      "n": 1,
      "rumbo": 159,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.608188,
@@ -3963,7 +4224,8 @@
      "n": 1,
      "rumbo": 339,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -3975,7 +4237,8 @@
    "punto": "Villa Mercedes",
    "nombre_visible": "Autopista de los Comechingones - Peaje Villa Mercedes",
    "confianza": "alta",
-   "plaza": "Villa Mercedes (San Luis)"
+   "plaza": "Villa Mercedes (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.435842,
@@ -3993,7 +4256,8 @@
      "n": 1,
      "rumbo": 71,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.435799,
@@ -4001,7 +4265,8 @@
      "n": 1,
      "rumbo": 250,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4013,7 +4278,8 @@
    "punto": "La Paz",
    "nombre_visible": "RN 7 - Peaje La Paz",
    "confianza": "alta",
-   "plaza": "La Paz (Cuyo)"
+   "plaza": "La Paz (Cuyo)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.424162,
@@ -4032,7 +4298,8 @@
      "rumbo": 51,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4044,7 +4311,8 @@
    "punto": "Sampacho",
    "nombre_visible": "RN 8 - Peaje Sampacho",
    "confianza": "alta",
-   "plaza": "Sampacho (RN 8)"
+   "plaza": "Sampacho (RN 8)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.4129,
@@ -4062,7 +4330,8 @@
      "n": 1,
      "rumbo": 278,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.411755,
@@ -4070,7 +4339,8 @@
      "n": 1,
      "rumbo": 99,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4086,7 +4356,8 @@
    "punto": "Desaguadero",
    "nombre_visible": "Autopista de las Serranías Puntanas - Peaje Desaguadero",
    "confianza": "alta",
-   "plaza": "Desaguadero (San Luis)"
+   "plaza": "Desaguadero (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.359124,
@@ -4104,7 +4375,8 @@
      "n": 1,
      "rumbo": 109,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.359082,
@@ -4112,7 +4384,8 @@
      "n": 1,
      "rumbo": 290,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4124,7 +4397,8 @@
    "punto": "La Cumbre",
    "nombre_visible": "Autopista de las Serranías Puntanas - Peaje La Cumbre",
    "confianza": "alta",
-   "plaza": "La Cumbre (San Luis)"
+   "plaza": "La Cumbre (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.351153,
@@ -4143,7 +4417,8 @@
      "rumbo": 237,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4154,7 +4429,8 @@
    "via_visible": "RP 14",
    "punto": "Bigand",
    "nombre_visible": "RP 14 - Peaje Bigand",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.302653,
@@ -4173,7 +4449,8 @@
      "rumbo": 193,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4184,7 +4461,8 @@
    "via_visible": "RP 30",
    "punto": "El Volcán",
    "nombre_visible": "RP 30 - Peaje El Volcán",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.271424,
@@ -4202,7 +4480,8 @@
      "n": 1,
      "rumbo": 126,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.271387,
@@ -4210,7 +4489,8 @@
      "n": 1,
      "rumbo": 307,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4222,7 +4502,8 @@
    "punto": "Los Puquios",
    "nombre_visible": "Autopista Los Puquios - Peaje Los Puquios",
    "confianza": "alta",
-   "plaza": "Los Puquios (San Luis)"
+   "plaza": "Los Puquios (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.254113,
@@ -4240,7 +4521,8 @@
      "n": 1,
      "rumbo": 1,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.254111,
@@ -4248,7 +4530,8 @@
      "n": 1,
      "rumbo": 182,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4260,7 +4543,8 @@
    "punto": "Cruz de Piedra",
    "nombre_visible": "RP 9 - Peaje Cruz de Piedra",
    "confianza": "alta",
-   "plaza": "Cruz de Piedra (San Luis)"
+   "plaza": "Cruz de Piedra (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.21196,
@@ -4279,7 +4563,8 @@
      "rumbo": 302,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4291,7 +4576,8 @@
    "punto": "Mercedes",
    "nombre_visible": "Ruta 2 - Peaje Mercedes",
    "confianza": "alta",
-   "plaza": "Mercedes (Ruta 2)"
+   "plaza": "Mercedes (Ruta 2)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.1564,
@@ -4308,7 +4594,8 @@
      "n": 2,
      "rumbo": 32,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.156375,
@@ -4316,7 +4603,8 @@
      "n": 2,
      "rumbo": 213,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4327,7 +4615,8 @@
    "via_visible": "RP 18",
    "punto": "Coronel Domínguez",
    "nombre_visible": "RP 18 - Peaje Coronel Domínguez",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.128973,
@@ -4346,7 +4635,8 @@
      "rumbo": 292,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4358,7 +4648,8 @@
    "punto": "Paso del Puerto",
    "nombre_visible": "Ruta 3 - Peaje Paso del Puerto",
    "confianza": "alta",
-   "plaza": "Paso del Puerto (Ruta 3)"
+   "plaza": "Paso del Puerto (Ruta 3)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -33.128817,
@@ -4376,7 +4667,8 @@
      "n": 5,
      "rumbo": 135,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.128738,
@@ -4384,7 +4676,8 @@
      "n": 5,
      "rumbo": 315,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4396,7 +4689,8 @@
    "punto": "General Lagos",
    "nombre_visible": "RN 9 (Arco Portuario) - Peaje General Lagos",
    "confianza": "alta",
-   "plaza": "General Lagos"
+   "plaza": "General Lagos",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.120531,
@@ -4422,7 +4716,8 @@
      "n": 1,
      "rumbo": 228,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4434,7 +4729,8 @@
    "punto": "La Toma",
    "nombre_visible": "Autopista El Saladillo - Peaje La Toma",
    "confianza": "alta",
-   "plaza": "La Toma (Saladillo)"
+   "plaza": "La Toma (Saladillo)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.11967,
@@ -4458,7 +4754,8 @@
      "rumbo": 88,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4469,7 +4766,8 @@
    "via_visible": "RP 10",
    "punto": "La Punilla",
    "nombre_visible": "RP 10 - Peaje La Punilla",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.109647,
@@ -4485,7 +4783,8 @@
      "n": 1,
      "rumbo": 176,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -33.109631,
@@ -4493,7 +4792,8 @@
      "n": 1,
      "rumbo": 344,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4504,7 +4804,8 @@
    "via_visible": "Acceso a Puente Internacional",
    "punto": "CARU",
    "nombre_visible": "Acceso a Puente Internacional - Peaje CARU",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -33.091008,
@@ -4523,7 +4824,8 @@
      "rumbo": 213,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4535,7 +4837,8 @@
    "punto": "La Punilla",
    "nombre_visible": "RP 1 - Peaje La Punilla",
    "confianza": "alta",
-   "plaza": "La Punilla (San Luis)"
+   "plaza": "La Punilla (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.876168,
@@ -4553,7 +4856,8 @@
      "n": 1,
      "rumbo": 101,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.876168,
@@ -4561,7 +4865,8 @@
      "n": 1,
      "rumbo": 281,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4573,11 +4878,12 @@
     ]
    },
    "pais": "AR",
-   "via_visible": "Autopista Ernesto Guevara",
+   "via_visible": "Autopista Rosario - Córdoba",
    "punto": "Carcarañá",
-   "nombre_visible": "Autopista Ernesto Guevara - Peaje Carcarañá",
+   "nombre_visible": "Autopista Rosario - Córdoba - Peaje Carcarañá",
    "confianza": "alta",
-   "plaza": "Carcarañá (Centro)"
+   "plaza": "Carcarañá (Centro)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.86544,
@@ -4595,7 +4901,8 @@
      "n": 1,
      "rumbo": 80,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.865371,
@@ -4603,7 +4910,8 @@
      "n": 1,
      "rumbo": 262,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4615,7 +4923,8 @@
    "punto": "Puente Rosario–Victoria",
    "nombre_visible": "RN 174 (Puente Rosario – Victoria) - Peaje Puente Rosario–Victoria",
    "confianza": "alta",
-   "plaza": "Puente Rosario–Victoria"
+   "plaza": "Puente Rosario–Victoria",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.839941,
@@ -4634,7 +4943,8 @@
      "rumbo": 10,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.839941,
@@ -4643,7 +4953,8 @@
      "rumbo": 344,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4659,7 +4970,8 @@
    "punto": "Centenario",
    "nombre_visible": "Ruta 5 - Peaje Centenario",
    "confianza": "alta",
-   "plaza": "Centenario (Ruta 5)"
+   "plaza": "Centenario (Ruta 5)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -32.806321,
@@ -4677,7 +4989,8 @@
      "n": 1,
      "rumbo": 122,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.80626,
@@ -4685,7 +4998,8 @@
      "n": 1,
      "rumbo": 298,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4697,7 +5011,8 @@
    "punto": "Las Cuevas",
    "nombre_visible": "RN 7 - Peaje Las Cuevas",
    "confianza": "alta",
-   "plaza": "Las Cuevas (Cuyo)"
+   "plaza": "Las Cuevas (Cuyo)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.767179,
@@ -4732,7 +5047,8 @@
    "punto": "Acceso San Lorenzo Sur",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Acceso San Lorenzo Sur",
    "confianza": "alta",
-   "plaza": "Acceso San Lorenzo Sur (Accesos)"
+   "plaza": "Acceso San Lorenzo Sur (Accesos)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.748088,
@@ -4756,7 +5072,8 @@
      "n": 2,
      "rumbo": 337,
      "tipo": "SALIDA",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -4768,7 +5085,8 @@
    "punto": "Acceso San Lorenzo Centro",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Acceso San Lorenzo Centro",
    "confianza": "alta",
-   "plaza": "Acceso San Lorenzo Centro (Accesos)"
+   "plaza": "Acceso San Lorenzo Centro (Accesos)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.724458,
@@ -4785,7 +5103,8 @@
      "n": 3,
      "rumbo": 148,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.724427,
@@ -4793,7 +5112,8 @@
      "n": 2,
      "rumbo": 328,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4805,7 +5125,8 @@
    "punto": "Acceso San Lorenzo Norte",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Acceso San Lorenzo Norte",
    "confianza": "alta",
-   "plaza": "Acceso San Lorenzo Norte (Accesos)"
+   "plaza": "Acceso San Lorenzo Norte (Accesos)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.699593,
@@ -4845,7 +5166,8 @@
    "punto": "Puerto San Martín",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Puerto San Martín",
    "confianza": "alta",
-   "plaza": "Troncal Puerto San Martín"
+   "plaza": "Troncal Puerto San Martín",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.698989,
@@ -4863,7 +5185,8 @@
      "n": 1,
      "rumbo": 156,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.698954,
@@ -4871,7 +5194,8 @@
      "n": 1,
      "rumbo": 334,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4883,7 +5207,8 @@
    "punto": "Arroyo Tegua",
    "nombre_visible": "RN 36 - Peaje Arroyo Tegua",
    "confianza": "alta",
-   "plaza": "Arroyo Tegua (RN 36)"
+   "plaza": "Arroyo Tegua (RN 36)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.666996,
@@ -4901,7 +5226,8 @@
      "n": 1,
      "rumbo": 18,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.666968,
@@ -4909,7 +5235,8 @@
      "n": 1,
      "rumbo": 199,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4921,7 +5248,8 @@
    "punto": "Colonia Elía",
    "nombre_visible": "RN 14 - Peaje Colonia Elía",
    "confianza": "alta",
-   "plaza": "Colonia Elía (RN 14)"
+   "plaza": "Colonia Elía (RN 14)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.636343,
@@ -4938,7 +5266,8 @@
      "n": 2,
      "rumbo": 18,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.636328,
@@ -4946,7 +5275,8 @@
      "n": 2,
      "rumbo": 198,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4958,7 +5288,8 @@
    "punto": "Acceso Villa La Ribera",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Acceso Villa La Ribera",
    "confianza": "alta",
-   "plaza": "Acceso Villa La Ribera (Accesos)"
+   "plaza": "Acceso Villa La Ribera (Accesos)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.450614,
@@ -4988,7 +5319,8 @@
    "via_visible": "RN 14",
    "punto": "Concepción del Uruguay",
    "nombre_visible": "RN 14 - Pórtico Concepción del Uruguay",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -32.361368,
@@ -5006,7 +5338,8 @@
      "n": 1,
      "rumbo": 2,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.361363,
@@ -5014,7 +5347,8 @@
      "n": 1,
      "rumbo": 182,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5026,7 +5360,8 @@
    "punto": "Santa Rosa del Conlara",
    "nombre_visible": "Autopista de los Comechingones - Peaje Santa Rosa del Conlara",
    "confianza": "alta",
-   "plaza": "Santa Rosa del Conlara (San Luis)"
+   "plaza": "Santa Rosa del Conlara (San Luis)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.265881,
@@ -5044,7 +5379,8 @@
      "n": 1,
      "rumbo": 107,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.265838,
@@ -5052,7 +5388,8 @@
      "n": 1,
      "rumbo": 292,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5063,7 +5400,8 @@
    "via_visible": "Ruta 5",
    "punto": "Nuevo Paysandú",
    "nombre_visible": "Ruta 5 - Peaje Nuevo Paysandú",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -32.188691,
@@ -5081,7 +5419,8 @@
      "n": 1,
      "rumbo": 143,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.188633,
@@ -5089,7 +5428,8 @@
      "n": 1,
      "rumbo": 324,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5101,7 +5441,8 @@
    "punto": "James Craik",
    "nombre_visible": "Autopista Villa María - Córdoba - Peaje James Craik",
    "confianza": "alta",
-   "plaza": "James Craik (Centro)"
+   "plaza": "James Craik (Centro)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -32.145537,
@@ -5120,7 +5461,8 @@
      "rumbo": 29,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5132,7 +5474,8 @@
    "punto": "Queguay",
    "nombre_visible": "Ruta 3 - Peaje Queguay",
    "confianza": "alta",
-   "plaza": "Queguay (Ruta 3)"
+   "plaza": "Queguay (Ruta 3)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -32.132058,
@@ -5150,7 +5493,8 @@
      "n": 1,
      "rumbo": 124,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -32.131973,
@@ -5158,7 +5502,8 @@
      "n": 1,
      "rumbo": 304,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5170,7 +5515,8 @@
    "punto": "Piedras Moras",
    "nombre_visible": "RN 36 - Peaje Piedras Moras",
    "confianza": "alta",
-   "plaza": "Piedras Moras (RN 36)"
+   "plaza": "Piedras Moras (RN 36)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.792137,
@@ -5188,7 +5534,8 @@
      "n": 1,
      "rumbo": 12,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.792121,
@@ -5196,7 +5543,8 @@
      "n": 1,
      "rumbo": 195,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5208,7 +5556,8 @@
    "punto": "San Vicente",
    "nombre_visible": "RN 34 - Peaje San Vicente",
    "confianza": "alta",
-   "plaza": "San Vicente (RN 34)"
+   "plaza": "San Vicente (RN 34)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.747921,
@@ -5226,7 +5575,8 @@
      "n": 1,
      "rumbo": 108,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.74786,
@@ -5234,7 +5584,8 @@
      "n": 1,
      "rumbo": 288,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5246,7 +5597,8 @@
    "punto": "Calamuchita",
    "nombre_visible": "RP 5 - Peaje Calamuchita",
    "confianza": "alta",
-   "plaza": "Calamuchita (RP 5)"
+   "plaza": "Calamuchita (RP 5)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.735213,
@@ -5272,7 +5624,8 @@
    "punto": "Calamuchita (acceso)",
    "nombre_visible": "RP 5 - Peaje Calamuchita (acceso)",
    "confianza": "alta",
-   "plaza": "Calamuchita (RP 5, acceso)"
+   "plaza": "Calamuchita (RP 5, acceso)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.716593,
@@ -5290,7 +5643,8 @@
      "n": 1,
      "rumbo": 17,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.716565,
@@ -5298,7 +5652,8 @@
      "n": 1,
      "rumbo": 197,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5310,7 +5665,8 @@
    "punto": "Túnel Subfluvial",
    "nombre_visible": "Túnel Subfluvial Santa Fe – Paraná (RN 168) - Peaje Túnel Subfluvial",
    "confianza": "alta",
-   "plaza": "Túnel Subfluvial (Paraná)"
+   "plaza": "Túnel Subfluvial (Paraná)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.708658,
@@ -5328,7 +5684,8 @@
      "n": 1,
      "rumbo": 18,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.708636,
@@ -5336,7 +5693,8 @@
      "n": 1,
      "rumbo": 199,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5348,7 +5706,8 @@
    "punto": "Sauce Viejo",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Sauce Viejo",
    "confianza": "alta",
-   "plaza": "Troncal Sauce Viejo"
+   "plaza": "Troncal Sauce Viejo",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.690963,
@@ -5366,7 +5725,8 @@
      "rumbo": 102,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5378,7 +5738,8 @@
    "punto": "Acceso Sauce Viejo",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Acceso Sauce Viejo",
    "confianza": "alta",
-   "plaza": "Acceso Sauce Viejo (Accesos)"
+   "plaza": "Acceso Sauce Viejo (Accesos)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.687423,
@@ -5396,7 +5757,8 @@
      "n": 1,
      "rumbo": 91,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.687341,
@@ -5404,7 +5766,8 @@
      "n": 1,
      "rumbo": 270,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5416,7 +5779,8 @@
    "punto": "Túnel Subfluvial (acceso)",
    "nombre_visible": "Túnel Subfluvial Santa Fe – Paraná (RN 168) - Peaje Túnel Subfluvial (acceso)",
    "confianza": "alta",
-   "plaza": "Túnel Subfluvial (acceso)"
+   "plaza": "Túnel Subfluvial (acceso)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.666606,
@@ -5445,7 +5809,8 @@
    "punto": "Acceso Santo Tomé",
    "nombre_visible": "Autopista Rosario – Santa Fe - Peaje Acceso Santo Tomé",
    "confianza": "alta",
-   "plaza": "Acceso Santo Tomé (Accesos)"
+   "plaza": "Acceso Santo Tomé (Accesos)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.636511,
@@ -5463,7 +5828,8 @@
      "n": 1,
      "rumbo": 103,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.635997,
@@ -5471,7 +5837,8 @@
      "n": 1,
      "rumbo": 282,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5487,7 +5854,8 @@
    "punto": "Franck",
    "nombre_visible": "Autovía Santa Fe - Córdoba - Peaje Franck",
    "confianza": "alta",
-   "plaza": "Franck (Centro)"
+   "plaza": "Franck (Centro)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.569431,
@@ -5506,7 +5874,8 @@
      "rumbo": 319,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5518,7 +5887,8 @@
    "punto": "Toledo (acceso)",
    "nombre_visible": "RN 9 - Peaje Toledo (acceso)",
    "confianza": "alta",
-   "plaza": "Toledo (RN 9 Sur, acceso)"
+   "plaza": "Toledo (RN 9 Sur, acceso)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.546949,
@@ -5537,7 +5907,8 @@
      "rumbo": 15,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5548,7 +5919,8 @@
    "via_visible": "RP 6",
    "punto": "Franck",
    "nombre_visible": "RP 6 - Peaje Franck",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.546738,
@@ -5567,7 +5939,8 @@
      "rumbo": 60,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5579,7 +5952,8 @@
    "punto": "Manuel Díaz",
    "nombre_visible": "Ruta 5 - Peaje Manuel Díaz",
    "confianza": "alta",
-   "plaza": "Manuel Díaz (Ruta 5)"
+   "plaza": "Manuel Díaz (Ruta 5)",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -31.54044,
@@ -5597,7 +5971,8 @@
      "n": 1,
      "rumbo": 58,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.540436,
@@ -5610,7 +5985,8 @@
      "n": 1,
      "rumbo": 238,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5622,7 +5998,8 @@
    "punto": "Variante Ruta 5",
    "nombre_visible": "RP 5 - Peaje Variante Ruta 5",
    "confianza": "alta",
-   "plaza": "Variante Ruta 5 (Red de Accesos a Córdoba)"
+   "plaza": "Variante Ruta 5 (Red de Accesos a Córdoba)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.539955,
@@ -5640,7 +6017,8 @@
      "n": 1,
      "rumbo": 139,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.539883,
@@ -5648,7 +6026,8 @@
      "n": 1,
      "rumbo": 319,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5660,7 +6039,8 @@
    "punto": "Toledo",
    "nombre_visible": "RN 9 - Peaje Toledo",
    "confianza": "alta",
-   "plaza": "Toledo (RN 9 Sur)"
+   "plaza": "Toledo (RN 9 Sur)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.51971,
@@ -5678,7 +6058,8 @@
      "n": 1,
      "rumbo": 29,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.519675,
@@ -5686,7 +6067,8 @@
      "n": 1,
      "rumbo": 211,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5698,7 +6080,8 @@
    "punto": "Camino a 60 Cuadras",
    "nombre_visible": "RN 36 - Peaje Camino a 60 Cuadras",
    "confianza": "alta",
-   "plaza": "Camino a 60 Cuadras (Red de Accesos a Córdoba)"
+   "plaza": "Camino a 60 Cuadras (Red de Accesos a Córdoba)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.507616,
@@ -5716,7 +6099,8 @@
      "n": 1,
      "rumbo": 27,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.507584,
@@ -5724,7 +6108,8 @@
      "n": 1,
      "rumbo": 208,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5736,7 +6121,8 @@
    "punto": "Yeruá",
    "nombre_visible": "RN 14 - Peaje Yeruá",
    "confianza": "alta",
-   "plaza": "Yeruá (RN 14)"
+   "plaza": "Yeruá (RN 14)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.473781,
@@ -5755,7 +6141,8 @@
      "rumbo": 114,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5766,7 +6153,8 @@
    "via_visible": "RP 70",
    "punto": "Empalme San Carlos",
    "nombre_visible": "RP 70 - Peaje Empalme San Carlos",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.436378,
@@ -5784,7 +6172,8 @@
      "n": 1,
      "rumbo": 85,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.436378,
@@ -5792,7 +6181,8 @@
      "n": 1,
      "rumbo": 264,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5808,7 +6198,8 @@
    "punto": "Córdoba–Carlos Paz",
    "nombre_visible": "RN 20 - Peaje Córdoba–Carlos Paz",
    "confianza": "alta",
-   "plaza": "Córdoba–Carlos Paz (RN 20)"
+   "plaza": "Córdoba–Carlos Paz (RN 20)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.410869,
@@ -5826,7 +6217,8 @@
      "rumbo": 101,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5837,7 +6229,8 @@
    "via_visible": "RN 19",
    "punto": "Devoto",
    "nombre_visible": "RN 19 - Peaje Devoto",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.369953,
@@ -5855,7 +6248,8 @@
      "n": 1,
      "rumbo": 132,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.369953,
@@ -5863,7 +6257,8 @@
      "n": 1,
      "rumbo": 314,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5879,7 +6274,8 @@
    "punto": "La Calera",
    "nombre_visible": "RP E-55 - Peaje La Calera",
    "confianza": "alta",
-   "plaza": "La Calera (E-55)"
+   "plaza": "La Calera (E-55)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.330211,
@@ -5897,7 +6293,8 @@
      "n": 1,
      "rumbo": 103,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.330181,
@@ -5905,7 +6302,8 @@
      "n": 1,
      "rumbo": 282,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5916,7 +6314,8 @@
    "via_visible": "RP 70",
    "punto": "Nuevo Torino",
    "nombre_visible": "RP 70 - Peaje Nuevo Torino",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.327764,
@@ -5934,7 +6333,8 @@
      "n": 1,
      "rumbo": 74,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.327693,
@@ -5942,7 +6342,8 @@
      "n": 1,
      "rumbo": 254,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5954,7 +6355,8 @@
    "punto": "Monte Cristo",
    "nombre_visible": "RN 19 - Peaje Monte Cristo",
    "confianza": "alta",
-   "plaza": "Monte Cristo (RN 19)"
+   "plaza": "Monte Cristo (RN 19)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.312702,
@@ -5972,7 +6374,8 @@
      "n": 1,
      "rumbo": 157,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.312702,
@@ -5980,7 +6383,8 @@
      "n": 1,
      "rumbo": 336,
      "tipo": "CENTRAL",
-     "ancho": 17.5
+     "ancho": 17.5,
+     "funcion": "TRONCAL_COMPUESTA"
     },
     {
      "lat": -31.311531,
@@ -5988,7 +6392,8 @@
      "n": 1,
      "rumbo": 341,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL_COMPUESTA"
     }
    ],
    "posicion": {
@@ -6004,7 +6409,8 @@
    "punto": "Pajas Blancas",
    "nombre_visible": "RP E-53 - Peaje Pajas Blancas",
    "confianza": "alta",
-   "plaza": "Pajas Blancas (E-53)"
+   "plaza": "Pajas Blancas (E-53)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.298801,
@@ -6022,7 +6428,8 @@
      "n": 1,
      "rumbo": 162,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.298768,
@@ -6030,7 +6437,8 @@
      "n": 1,
      "rumbo": 342,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6042,7 +6450,8 @@
    "punto": "Punilla",
    "nombre_visible": "RN 38 - Peaje Punilla",
    "confianza": "alta",
-   "plaza": "Punilla (RN 38)"
+   "plaza": "Punilla (RN 38)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.280044,
@@ -6060,7 +6469,8 @@
      "n": 1,
      "rumbo": 78,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.279998,
@@ -6068,7 +6478,8 @@
      "n": 1,
      "rumbo": 260,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6080,7 +6491,8 @@
    "punto": "Juárez Celman",
    "nombre_visible": "RP C-46 - Peaje Juárez Celman",
    "confianza": "alta",
-   "plaza": "Juárez Celman (Red de Accesos a Córdoba)"
+   "plaza": "Juárez Celman (Red de Accesos a Córdoba)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -31.190798,
@@ -6098,7 +6510,8 @@
      "n": 1,
      "rumbo": 10,
      "tipo": "CENTRAL",
-     "ancho": 10.5
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -31.19078,
@@ -6106,7 +6519,8 @@
      "n": 1,
      "rumbo": 190,
      "tipo": "CENTRAL",
-     "ancho": 14.0
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6118,7 +6532,8 @@
    "punto": "Jesús María",
    "nombre_visible": "RN 9 - Peaje Jesús María",
    "confianza": "alta",
-   "plaza": "Jesús María (RN 9 Norte)"
+   "plaza": "Jesús María (RN 9 Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -30.936476,
@@ -6135,7 +6550,8 @@
      "rumbo": 331,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6146,7 +6562,8 @@
    "via_visible": "Camino Raúl Gaudín",
    "punto": "Control de Acceso a Termas del Arapey",
    "nombre_visible": "Camino Raúl Gaudín - Peaje Control de Acceso a Termas del Arapey",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "AUTOMATIC_BARRIER"
   },
   {
    "lat": -30.455746,
@@ -6164,7 +6581,8 @@
      "n": 1,
      "rumbo": 1,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -30.455742,
@@ -6172,7 +6590,8 @@
      "n": 1,
      "rumbo": 180,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6183,7 +6602,8 @@
    "via_visible": "RN 14",
    "punto": "Juan Pujol",
    "nombre_visible": "RN 14 - Peaje Juan Pujol",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -29.946023,
@@ -6202,7 +6622,8 @@
      "rumbo": 319,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6214,7 +6635,8 @@
    "punto": "Ceres",
    "nombre_visible": "RN 34 - Peaje Ceres",
    "confianza": "alta",
-   "plaza": "Ceres (Centro-Norte)"
+   "plaza": "Ceres (Centro-Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -28.589503,
@@ -6232,7 +6654,8 @@
      "rumbo": 144,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6243,7 +6666,8 @@
    "via_visible": "RN 121",
    "punto": "Ponte Internacional",
    "nombre_visible": "RN 121 - Peaje Ponte Internacional",
-   "confianza": "alta"
+   "confianza": "alta",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.94812,
@@ -6262,7 +6686,8 @@
      "rumbo": 302,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6274,7 +6699,8 @@
    "punto": "Fernández",
    "nombre_visible": "RN 34 - Peaje Fernández",
    "confianza": "alta",
-   "plaza": "Fernández (Centro-Norte)"
+   "plaza": "Fernández (Centro-Norte)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.644157,
@@ -6293,7 +6719,8 @@
      "rumbo": 356,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6305,7 +6732,8 @@
    "punto": "Fachinal",
    "nombre_visible": "RN 105 - Peaje Fachinal",
    "confianza": "alta",
-   "plaza": "Fachinal (Noreste)"
+   "plaza": "Fachinal (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.621226,
@@ -6324,7 +6752,8 @@
      "rumbo": 177,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6336,7 +6765,8 @@
    "punto": "Riachuelo",
    "nombre_visible": "RN 12 - Peaje Riachuelo",
    "confianza": "alta",
-   "plaza": "Riachuelo (Litoral)"
+   "plaza": "Riachuelo (Litoral)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.578655,
@@ -6355,7 +6785,8 @@
      "rumbo": 247,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6367,7 +6798,8 @@
    "punto": "Ituzaingó",
    "nombre_visible": "RN 12 - Peaje Ituzaingó",
    "confianza": "alta",
-   "plaza": "Ituzaingó (Noreste)"
+   "plaza": "Ituzaingó (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.446208,
@@ -6386,7 +6818,8 @@
      "rumbo": 315,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 3.5
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6398,7 +6831,8 @@
    "punto": "Puente General Belgrano",
    "nombre_visible": "RN 16 - Peaje Puente General Belgrano",
    "confianza": "alta",
-   "plaza": "Puente General Belgrano (Litoral)"
+   "plaza": "Puente General Belgrano (Litoral)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.42841,
@@ -6416,7 +6850,8 @@
      "n": 1,
      "rumbo": 59,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -27.428384,
@@ -6424,7 +6859,8 @@
      "n": 1,
      "rumbo": 240,
      "tipo": "CENTRAL",
-     "ancho": 21.0
+     "ancho": 21.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6436,7 +6872,8 @@
    "punto": "Santa Ana",
    "nombre_visible": "RN 12 - Peaje Santa Ana",
    "confianza": "alta",
-   "plaza": "Santa Ana (Noreste)"
+   "plaza": "Santa Ana (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.36355,
@@ -6455,7 +6892,8 @@
      "rumbo": 335,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6467,7 +6905,8 @@
    "punto": "La Florida",
    "nombre_visible": "RN 9 - Peaje La Florida",
    "confianza": "alta",
-   "plaza": "La Florida (Noroeste)"
+   "plaza": "La Florida (Noroeste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.186834,
@@ -6486,7 +6925,8 @@
      "rumbo": 135,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6498,7 +6938,8 @@
    "punto": "Makallé",
    "nombre_visible": "RN 16 - Peaje Makallé",
    "confianza": "alta",
-   "plaza": "Makallé (Litoral)"
+   "plaza": "Makallé (Litoral)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -27.153189,
@@ -6517,7 +6958,8 @@
      "n": 1,
      "rumbo": 94,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -27.153175,
@@ -6525,7 +6967,8 @@
      "n": 1,
      "rumbo": 274,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6536,7 +6979,8 @@
    "via_visible": "RP 2",
    "punto": "Derrubadas",
    "nombre_visible": "RP 2 - Peaje Derrubadas",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.82915,
@@ -6556,7 +7000,8 @@
      "rumbo": 170,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6567,7 +7012,8 @@
    "via_visible": "RN A16",
    "punto": "La Florida",
    "nombre_visible": "RN A16 - Peaje La Florida",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.336138,
@@ -6586,7 +7032,8 @@
      "rumbo": 198,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6598,7 +7045,8 @@
    "punto": "Colonia Victoria",
    "nombre_visible": "RN 12 - Peaje Colonia Victoria",
    "confianza": "alta",
-   "plaza": "Colonia Victoria (Noreste)"
+   "plaza": "Colonia Victoria (Noreste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -26.294699,
@@ -6616,7 +7064,8 @@
      "n": 1,
      "rumbo": 357,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -26.294699,
@@ -6624,7 +7073,8 @@
      "n": 1,
      "rumbo": 176,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6636,14 +7086,15 @@
    "punto": "Molle Yaco",
    "nombre_visible": "RN 9 - Peaje Molle Yaco",
    "confianza": "alta",
-   "plaza": "Molle Yaco (Noroeste)"
+   "plaza": "Molle Yaco (Noroeste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.842004,
    "lon": -65.477474,
-   "nombre": "Peaje cerca de General Alvarado",
+   "nombre": "Peaje cerca de Cerrillos",
    "tipo": "cabina",
-   "localidad": "General Alvarado",
+   "localidad": "Cerrillos",
    "fuente": "armado",
    "cabinas": [
     {
@@ -6652,7 +7103,8 @@
      "n": 1,
      "rumbo": 22,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.841964,
@@ -6660,7 +7112,8 @@
      "n": 1,
      "rumbo": 205,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6668,9 +7121,10 @@
     "distancia_m": 11.9
    },
    "pais": "AR",
-   "punto": "General Alvarado",
-   "nombre_visible": "Peaje General Alvarado",
-   "confianza": "media"
+   "punto": "Cerrillos",
+   "nombre_visible": "Peaje Cerrillos",
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.814269,
@@ -6689,7 +7143,8 @@
      "rumbo": 171,
      "doble": true,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.814262,
@@ -6706,7 +7161,8 @@
    "punto": "Cabeza de Buey",
    "nombre_visible": "RN 9 - Peaje Cabeza de Buey",
    "confianza": "alta",
-   "plaza": "Cabeza de Buey (Noroeste)"
+   "plaza": "Cabeza de Buey (Noroeste)",
+   "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -24.777564,
@@ -6724,7 +7180,8 @@
      "n": 1,
      "rumbo": 99,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": -24.7775,
@@ -6732,7 +7189,8 @@
      "n": 1,
      "rumbo": 279,
      "tipo": "CENTRAL",
-     "ancho": 7.0
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6743,8 +7201,9 @@
    "via_visible": "RN 9",
    "punto": "Salta",
    "nombre_visible": "RN 9 - Peaje Salta",
-   "confianza": "media"
+   "confianza": "media",
+   "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
- "generado": "2026-11-07T14:49Z"
+ "generado": "2026-12-23T00:20Z"
 }
