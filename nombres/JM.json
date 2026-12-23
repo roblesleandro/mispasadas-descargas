@@ -466,7 +466,7 @@
      "lat": 18.331491,
      "lon": -77.144208,
      "n": 1,
-     "rumbo": 254,
+     "rumbo": 252,
      "tipo": "SALIDA",
      "ancho": 3.5,
      "funcion": "SALIDA"
@@ -475,7 +475,7 @@
      "lat": 18.331608,
      "lon": -77.144254,
      "n": 1,
-     "rumbo": 73,
+     "rumbo": 72,
      "tipo": "ENTRADA",
      "ancho": 3.5,
      "funcion": "ENTRADA"
@@ -571,6 +571,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-15T01:04Z",
+ "generado": "2026-12-23T02:25Z",
  "alertas": []
 }
