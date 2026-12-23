@@ -36,10 +36,10 @@
    "corregidas": 80,
    "sin_referencia": 3,
    "corrida_anterior": {
-    "ok": 248,
+    "ok": 249,
     "a_mas_de_15_m": 0,
     "sin_referencia": 3,
-    "total": 251
+    "total": 252
    }
   }
  },
@@ -47,7 +47,7 @@
   {
    "lat": -41.723446,
    "lon": -73.374003,
-   "nombre": "Peaje Ruta 5 Sur (47)",
+   "nombre": "Peaje Ruta 5 Sur (38)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -78,7 +78,7 @@
   {
    "lat": -41.617039,
    "lon": -73.273783,
-   "nombre": "Peaje Ruta 5 Sur (43)",
+   "nombre": "Peaje Ruta 5 Sur (34)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -119,7 +119,7 @@
   {
    "lat": -41.58903,
    "lon": -73.233472,
-   "nombre": "Peaje Ruta 5 Sur (42)",
+   "nombre": "Peaje Ruta 5 Sur (33)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -164,7 +164,7 @@
   {
    "lat": -41.516688,
    "lon": -73.078186,
-   "nombre": "Peaje Ruta 5 Sur (44)",
+   "nombre": "Peaje Ruta 5 Sur (35)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -206,11 +206,10 @@
   {
    "lat": -41.438476,
    "lon": -72.956522,
-   "nombre": "Peaje Ruta 5 Sur km 1019",
+   "nombre": "Peaje Ruta 5 Sur",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
-   "km": "1019",
    "localidad": "Puerto Montt",
    "fuente": "armado",
    "cabinas": [
@@ -279,7 +278,7 @@
   {
    "lat": -41.319802,
    "lon": -73.007608,
-   "nombre": "Peaje Ruta 5 Sur (13)",
+   "nombre": "Peaje Ruta 5 Sur (4)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -413,10 +412,8 @@
   {
    "lat": -41.219311,
    "lon": -73.052557,
-   "nombre": "Peaje Ruta 5 Sur (6)",
+   "nombre": "Peaje cerca de Los Pellines",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Los Pellines",
    "fuente": "armado",
    "cabinas": [
@@ -483,7 +480,7 @@
   {
    "lat": -41.009143,
    "lon": -73.120332,
-   "nombre": "Peaje Ruta 5 Sur (29)",
+   "nombre": "Peaje Ruta 5 Sur (20)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -512,7 +509,7 @@
   {
    "lat": -40.959105,
    "lon": -73.133928,
-   "nombre": "Peaje Ruta 5 Sur (28)",
+   "nombre": "Peaje Ruta 5 Sur (19)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -552,7 +549,7 @@
   {
    "lat": -40.901401,
    "lon": -73.152246,
-   "nombre": "Peaje Ruta 5 Sur (35)",
+   "nombre": "Peaje Ruta 5 Sur (26)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -583,10 +580,8 @@
   {
    "lat": -40.808509,
    "lon": -73.167507,
-   "nombre": "Peaje Ruta 5 Sur (5)",
+   "nombre": "Peaje cerca de Río Negro",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Río Negro",
    "fuente": "armado",
    "cabinas": [
@@ -614,10 +609,8 @@
   {
    "lat": -40.594831,
    "lon": -73.09911,
-   "nombre": "Peaje Ruta 5 Sur (4)",
+   "nombre": "Peaje cerca de Osorno (2)",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Osorno",
    "fuente": "armado",
    "cabinas": [
@@ -659,10 +652,8 @@
   {
    "lat": -40.579419,
    "lon": -73.098143,
-   "nombre": "Peaje Ruta 5 Sur (3)",
+   "nombre": "Peaje cerca de Osorno",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Osorno",
    "fuente": "armado",
    "cabinas": [
@@ -704,10 +695,9 @@
   {
    "lat": -40.561913,
    "lon": -73.10036,
-   "nombre": "Peaje Pilauco km 917",
+   "nombre": "Peaje Pilauco",
    "tipo": "cabina",
    "via": "Pilauco",
-   "km": "917",
    "localidad": "Osorno",
    "fuente": "armado",
    "cabinas": [
@@ -736,7 +726,7 @@
   {
    "lat": -40.413107,
    "lon": -73.001714,
-   "nombre": "Peaje Ruta 5 Sur (27)",
+   "nombre": "Peaje Ruta 5 Sur (18)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -834,7 +824,7 @@
   {
    "lat": -40.087391,
    "lon": -72.864659,
-   "nombre": "Peaje Ruta 5 Sur (19)",
+   "nombre": "Peaje Ruta 5 Sur (10)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -865,7 +855,7 @@
   {
    "lat": -39.480385,
    "lon": -72.806435,
-   "nombre": "Peaje Ruta 5 Sur (26)",
+   "nombre": "Peaje Ruta 5 Sur (17)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -939,7 +929,7 @@
   {
    "lat": -39.359334,
    "lon": -72.620928,
-   "nombre": "Peaje Ruta 5 Sur (40)",
+   "nombre": "Peaje Ruta 5 Sur (31)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -971,7 +961,7 @@
   {
    "lat": -39.358835,
    "lon": -72.639728,
-   "nombre": "Peaje Ruta 5 Sur (22)",
+   "nombre": "Peaje Ruta 5 Sur (13)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -1001,7 +991,7 @@
   {
    "lat": -38.991293,
    "lon": -72.646876,
-   "nombre": "Peaje Ruta 5 Sur (18)",
+   "nombre": "Peaje Ruta 5 Sur (9)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -1258,7 +1248,7 @@
   {
    "lat": -38.522351,
    "lon": -72.456262,
-   "nombre": "Peaje Ruta 5 Sur (37)",
+   "nombre": "Peaje Ruta 5 Sur (28)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -1395,7 +1385,7 @@
   {
    "lat": -37.853471,
    "lon": -72.396516,
-   "nombre": "Peaje Ruta 5 Sur (46)",
+   "nombre": "Peaje Ruta 5 Sur (37)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -1465,7 +1455,7 @@
   {
    "lat": -37.704223,
    "lon": -72.257473,
-   "nombre": "Peaje Ruta 5 Sur (34)",
+   "nombre": "Peaje Ruta 5 Sur (25)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -1613,7 +1603,7 @@
   {
    "lat": -37.531878,
    "lon": -72.32802,
-   "nombre": "Peaje Ruta 5 Sur (23)",
+   "nombre": "Peaje Ruta 5 Sur (14)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -2271,10 +2261,8 @@
   {
    "lat": -36.755814,
    "lon": -72.29531,
-   "nombre": "Peaje Ruta 5 Sur (8)",
+   "nombre": "Peaje cerca de Bulnes",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Bulnes",
    "fuente": "armado",
    "cabinas": [
@@ -2334,7 +2322,7 @@
   {
    "lat": -36.747784,
    "lon": -72.285426,
-   "nombre": "Peaje Ruta 5 Sur (39)",
+   "nombre": "Peaje Ruta 5 Sur (30)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -2397,7 +2385,7 @@
    "lon": -72.855746,
    "nombre": "Peaje Troncal Agua Amarilla",
    "tipo": "portico",
-   "via": "Autopista del Itata",
+   "via": "Ruta del Itata",
    "ref": "152",
    "fuente": "osm",
    "cabinas": [
@@ -2425,9 +2413,9 @@
     "distancia_m": 4.8
    },
    "pais": "CL",
-   "via_visible": "Autopista del Itata",
+   "via_visible": "Ruta del Itata",
    "punto": "Troncal Agua Amarilla",
-   "nombre_visible": "Autopista del Itata - Pórtico TAG Troncal Agua Amarilla",
+   "nombre_visible": "Ruta del Itata - Pórtico TAG Troncal Agua Amarilla",
    "confianza": "alta",
    "modalidad": "FREE_FLOW"
   },
@@ -2495,7 +2483,7 @@
   {
    "lat": -36.722996,
    "lon": -72.274406,
-   "nombre": "Peaje Ruta 5 Sur (21)",
+   "nombre": "Peaje Ruta 5 Sur (12)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -2527,9 +2515,9 @@
   {
    "lat": -36.65835,
    "lon": -72.457709,
-   "nombre": "Peaje Autopista del Itata (152)",
+   "nombre": "Peaje Ruta del Itata (152)",
    "tipo": "cabina",
-   "via": "Autopista del Itata",
+   "via": "Ruta del Itata",
    "ref": "152",
    "localidad": "Quinchamalí",
    "fuente": "armado",
@@ -2562,18 +2550,17 @@
     ]
    },
    "pais": "CL",
-   "via_visible": "Autopista del Itata",
+   "via_visible": "Ruta del Itata",
    "punto": "Quinchamalí",
-   "nombre_visible": "Autopista del Itata - Peaje Quinchamalí",
+   "nombre_visible": "Ruta del Itata - Peaje Quinchamalí",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": -36.625933,
    "lon": -72.160539,
-   "nombre": "Peaje Avenida Libertador Bernardo O'Higgins",
+   "nombre": "Peaje cerca de Chillán Viejo",
    "tipo": "cabina",
-   "via": "Avenida Libertador Bernardo O'Higgins",
    "localidad": "Chillán Viejo",
    "fuente": "armado",
    "cabinas": [
@@ -2590,9 +2577,9 @@
     "distancia_m": 0.0
    },
    "pais": "CL",
-   "via_visible": "Avenida Libertador Bernardo O'Higgins",
+   "via_visible": "Ruta 5",
    "punto": "Chillán Viejo",
-   "nombre_visible": "Avenida Libertador Bernardo O'Higgins - Peaje Chillán Viejo",
+   "nombre_visible": "Ruta 5 - Peaje Chillán Viejo",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2684,11 +2671,8 @@
   {
    "lat": -36.414122,
    "lon": -71.94597,
-   "nombre": "Peaje Ruta 5 Sur km 375",
+   "nombre": "Peaje cerca de San Carlos",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
-   "km": "375",
    "localidad": "San Carlos",
    "fuente": "armado",
    "cabinas": [
@@ -2748,7 +2732,7 @@
   {
    "lat": -36.00928,
    "lon": -71.732288,
-   "nombre": "Peaje Ruta 5 Sur (48)",
+   "nombre": "Peaje Ruta 5 Sur (39)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -2823,7 +2807,7 @@
   {
    "lat": -35.694987,
    "lon": -71.68617,
-   "nombre": "Peaje Ruta 5 Sur (36)",
+   "nombre": "Peaje Ruta 5 Sur (27)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3003,7 +2987,7 @@
   {
    "lat": -35.521282,
    "lon": -71.676707,
-   "nombre": "Peaje Ruta 5 Sur (14)",
+   "nombre": "Peaje Ruta 5 Sur (5)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3034,7 +3018,7 @@
   {
    "lat": -35.489366,
    "lon": -71.659271,
-   "nombre": "Peaje Ruta 5 Sur (20)",
+   "nombre": "Peaje Ruta 5 Sur (11)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3109,7 +3093,7 @@
   {
    "lat": -35.133437,
    "lon": -71.35469,
-   "nombre": "Peaje Ruta 5 Sur (38)",
+   "nombre": "Peaje Ruta 5 Sur (29)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3140,7 +3124,7 @@
   {
    "lat": -35.093077,
    "lon": -71.318112,
-   "nombre": "Peaje Ruta 5 Sur (30)",
+   "nombre": "Peaje Ruta 5 Sur (21)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3182,10 +3166,8 @@
   {
    "lat": -35.050782,
    "lon": -71.282286,
-   "nombre": "Peaje Ruta 5 Sur (7)",
+   "nombre": "Peaje cerca de Lontué",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Lontué",
    "fuente": "armado",
    "cabinas": [
@@ -3226,11 +3208,8 @@
   {
    "lat": -34.99396,
    "lon": -71.232402,
-   "nombre": "Peaje Ruta 5 Sur km 191,7",
+   "nombre": "Peaje cerca de Curicó",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
-   "km": "191,7",
    "localidad": "Curicó",
    "fuente": "armado",
    "cabinas": [
@@ -3259,11 +3238,8 @@
   {
    "lat": -34.982717,
    "lon": -71.215052,
-   "nombre": "Peaje Ruta 5 Sur km 188,5",
+   "nombre": "Peaje cerca de Curicó (2)",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
-   "km": "188,5",
    "localidad": "Curicó",
    "fuente": "armado",
    "cabinas": [
@@ -3324,7 +3300,7 @@
   {
    "lat": -34.883785,
    "lon": -71.150528,
-   "nombre": "Peaje Ruta 5 Sur (12)",
+   "nombre": "Peaje Ruta 5 Sur (3)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3355,7 +3331,7 @@
   {
    "lat": -34.796163,
    "lon": -71.048048,
-   "nombre": "Peaje Ruta 5 Sur (45)",
+   "nombre": "Peaje Ruta 5 Sur (36)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3440,7 +3416,7 @@
   {
    "lat": -34.60568,
    "lon": -70.983124,
-   "nombre": "Peaje Ruta 5 Sur (24)",
+   "nombre": "Peaje Ruta 5 Sur (15)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3485,7 +3461,7 @@
   {
    "lat": -34.594025,
    "lon": -70.973092,
-   "nombre": "Peaje Ruta 5 Sur (41)",
+   "nombre": "Peaje Ruta 5 Sur (32)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3544,10 +3520,8 @@
   {
    "lat": -34.574384,
    "lon": -70.972747,
-   "nombre": "Peaje Ruta 5 Sur",
+   "nombre": "Peaje cerca de San Fernando",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "San Fernando",
    "fuente": "armado",
    "cabinas": [
@@ -3585,7 +3559,7 @@
   {
    "lat": -34.551701,
    "lon": -70.961434,
-   "nombre": "Peaje Ruta 5 Sur (17)",
+   "nombre": "Peaje Ruta 5 Sur (8)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3630,7 +3604,7 @@
   {
    "lat": -34.465564,
    "lon": -70.898352,
-   "nombre": "Peaje Ruta 5 Sur (16)",
+   "nombre": "Peaje Ruta 5 Sur (7)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3674,7 +3648,7 @@
   {
    "lat": -34.400011,
    "lon": -70.871746,
-   "nombre": "Peaje Ruta 5 Sur (25)",
+   "nombre": "Peaje Ruta 5 Sur (16)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3718,7 +3692,7 @@
   {
    "lat": -34.34597,
    "lon": -70.840755,
-   "nombre": "Peaje Ruta 5 Sur (31)",
+   "nombre": "Peaje Ruta 5 Sur (22)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3762,7 +3736,7 @@
   {
    "lat": -34.288986,
    "lon": -70.821905,
-   "nombre": "Peaje Ruta 5 Sur (33)",
+   "nombre": "Peaje Ruta 5 Sur (24)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3794,7 +3768,7 @@
   {
    "lat": -34.281973,
    "lon": -70.818679,
-   "nombre": "Peaje Ruta 5 Sur (32)",
+   "nombre": "Peaje Ruta 5 Sur (23)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3855,7 +3829,7 @@
   {
    "lat": -34.18092,
    "lon": -70.790648,
-   "nombre": "Peaje Ruta 5 Sur (15)",
+   "nombre": "Peaje Ruta 5 Sur (6)",
    "tipo": "cabina",
    "via": "Ruta 5 Sur",
    "ref": "5",
@@ -3930,10 +3904,8 @@
   {
    "lat": -34.037618,
    "lon": -70.705914,
-   "nombre": "Peaje Ruta 5 Sur (11)",
+   "nombre": "Peaje cerca de Graneros",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Graneros",
    "fuente": "armado",
    "cabinas": [
@@ -4003,10 +3975,8 @@
   {
    "lat": -33.852205,
    "lon": -70.748769,
-   "nombre": "Peaje Ruta 5 Sur (10)",
+   "nombre": "Peaje cerca de Hospital",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Hospital",
    "fuente": "armado",
    "cabinas": [
@@ -4063,10 +4033,8 @@
   {
    "lat": -33.818407,
    "lon": -70.751252,
-   "nombre": "Peaje Ruta 5 Sur (9)",
+   "nombre": "Peaje Rutas del Maipo",
    "tipo": "cabina",
-   "via": "Ruta 5 Sur",
-   "ref": "5",
    "localidad": "Paine",
    "fuente": "armado",
    "cabinas": [
@@ -7298,7 +7266,7 @@
   {
    "lat": -33.369045,
    "lon": -71.303257,
-   "nombre": "Peaje Ruta 68 (2)",
+   "nombre": "Peaje Ruta 68",
    "tipo": "cabina",
    "via": "Ruta 68",
    "ref": "68",
@@ -7406,27 +7374,26 @@
    "modalidad": "FREE_FLOW"
   },
   {
-   "lat": -33.365639,
-   "lon": -70.801676,
-   "nombre": "Pórtico Diego Barros Ortíz (G-182)",
+   "lat": -33.365623,
+   "lon": -70.801697,
+   "nombre": "Pórtico Diego Barros Ortíz",
    "tipo": "portico",
    "via": "Diego Barros Ortíz",
-   "ref": "G-182",
    "localidad": "El Cambucho",
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -33.365656,
-     "lon": -70.801689,
+     "lat": -33.365639,
+     "lon": -70.801713,
      "n": 1,
-     "rumbo": 127,
+     "rumbo": 129,
      "tipo": "CENTRAL",
      "ancho": 3.5,
      "funcion": "TRONCAL"
     },
     {
-     "lat": -33.365621,
-     "lon": -70.801663,
+     "lat": -33.365606,
+     "lon": -70.801681,
      "n": 1,
      "rumbo": 307,
      "tipo": "CENTRAL",
@@ -7436,12 +7403,12 @@
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 2.2
+    "distancia_m": 2.3
    },
    "pais": "CL",
-   "via_visible": "Ruta G-182",
+   "via_visible": "Diego Barros Ortíz",
    "punto": "El Cambucho",
-   "nombre_visible": "Ruta G-182 - Pórtico TAG El Cambucho",
+   "nombre_visible": "Diego Barros Ortíz - Pórtico TAG El Cambucho",
    "confianza": "media",
    "modalidad": "FREE_FLOW"
   },
@@ -7489,7 +7456,7 @@
   {
    "lat": -33.340624,
    "lon": -71.366673,
-   "nombre": "Peaje Ruta 68 (5)",
+   "nombre": "Peaje Ruta 68 (2)",
    "tipo": "cabina",
    "via": "Ruta 68",
    "ref": "68",
@@ -7560,10 +7527,8 @@
   {
    "lat": -33.328601,
    "lon": -71.390358,
-   "nombre": "Peaje Ruta 68 (4)",
+   "nombre": "Peaje cerca de Casablanca (2)",
    "tipo": "cabina",
-   "via": "Ruta 68",
-   "ref": "68",
    "localidad": "Casablanca",
    "fuente": "armado",
    "cabinas": [
@@ -7771,10 +7736,8 @@
   {
    "lat": -33.30552,
    "lon": -71.411215,
-   "nombre": "Peaje Ruta 68 (3)",
+   "nombre": "Peaje cerca de Casablanca",
    "tipo": "cabina",
-   "via": "Ruta 68",
-   "ref": "68",
    "localidad": "Casablanca",
    "fuente": "armado",
    "cabinas": [
@@ -7840,10 +7803,8 @@
   {
    "lat": -33.282971,
    "lon": -70.702656,
-   "nombre": "Peaje Autopista Los Libertadores (57)",
+   "nombre": "Peaje cerca de Las Canteras",
    "tipo": "cabina",
-   "via": "Autopista Los Libertadores",
-   "ref": "57",
    "localidad": "Las Canteras",
    "fuente": "armado",
    "cabinas": [
@@ -7990,7 +7951,7 @@
   {
    "lat": -33.208953,
    "lon": -70.668045,
-   "nombre": "Peaje Autopista Los Libertadores (57) (2)",
+   "nombre": "Peaje Autopista Los Libertadores (57)",
    "tipo": "cabina",
    "via": "Autopista Los Libertadores",
    "ref": "57",
@@ -8019,10 +7980,8 @@
   {
    "lat": -33.1615,
    "lon": -71.542052,
-   "nombre": "Peaje Ruta 68",
+   "nombre": "Peaje cerca de Placilla de Peñuelas",
    "tipo": "cabina",
-   "via": "Ruta 68",
-   "ref": "68",
    "localidad": "Placilla de Peñuelas",
    "fuente": "armado",
    "cabinas": [
@@ -8109,10 +8068,8 @@
   {
    "lat": -33.061846,
    "lon": -71.457493,
-   "nombre": "Peaje Autopista Troncal Sur (60)",
+   "nombre": "Peaje cerca de Quilpué",
    "tipo": "cabina",
-   "via": "Autopista Troncal Sur",
-   "ref": "60",
    "localidad": "Quilpué",
    "fuente": "armado",
    "cabinas": [
@@ -8184,7 +8141,7 @@
   {
    "lat": -32.972114,
    "lon": -71.300955,
-   "nombre": "Peaje Autopista Los Andes (60)",
+   "nombre": "Peaje Autopista Los Andes (60) (2)",
    "tipo": "cabina",
    "via": "Autopista Los Andes",
    "ref": "60",
@@ -8229,11 +8186,10 @@
   {
    "lat": -32.934977,
    "lon": -71.288306,
-   "nombre": "Peaje Autopista Los Andes (60) km 1",
+   "nombre": "Peaje Autopista Los Andes (60)",
    "tipo": "cabina",
    "via": "Autopista Los Andes",
    "ref": "60",
-   "km": "1",
    "localidad": "San Pedro",
    "fuente": "armado",
    "cabinas": [
@@ -8378,7 +8334,7 @@
   {
    "lat": -32.875537,
    "lon": -71.231631,
-   "nombre": "Peaje Autopista Los Andes (60) (2)",
+   "nombre": "Peaje Autopista Los Andes (60) (3)",
    "tipo": "cabina",
    "via": "Autopista Los Andes",
    "ref": "60",
@@ -8525,7 +8481,7 @@
   {
    "lat": -32.769255,
    "lon": -70.703584,
-   "nombre": "Peaje Autopista Los Andes (60) (3)",
+   "nombre": "Peaje Autopista Los Andes (60) (4)",
    "tipo": "cabina",
    "via": "Autopista Los Andes",
    "ref": "60",
@@ -9471,6 +9427,8 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-14T23:58Z",
- "alertas": []
+ "generado": "2026-12-23T01:04Z",
+ "alertas": [
+  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
+ ]
 }
