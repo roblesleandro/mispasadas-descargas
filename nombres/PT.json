@@ -13,10 +13,8 @@
     "MIXED": 17
    },
    "funcion": {
-    "TRONCAL": 134,
-    "sin_funcion": 152,
-    "SALIDA": 68,
-    "ENTRADA": 69,
+    "TRONCAL": 130,
+    "sin_funcion": 293,
     "TRONCAL_COMPUESTA": 2
    },
    "compuestas": 1
@@ -25,10 +23,10 @@
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
-   "CENTRAL": 135,
-   "SALIDA": 68,
-   "ENTRADA": 69,
-   "sin_tipo": 153
+   "CENTRAL": 131,
+   "SALIDA": 0,
+   "ENTRADA": 0,
+   "sin_tipo": 294
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -135,18 +133,14 @@
      "lon": -8.175414,
      "n": 2,
      "rumbo": 96,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 37.520843,
      "lon": -8.17539,
      "n": 2,
      "rumbo": 277,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -171,18 +165,14 @@
      "lon": -8.154583,
      "n": 2,
      "rumbo": 33,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 37.667716,
      "lon": -8.154782,
      "n": 2,
      "rumbo": 214,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -209,18 +199,14 @@
      "lon": -8.235922,
      "n": 2,
      "rumbo": 359,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 37.89543,
      "lon": -8.236054,
      "n": 2,
      "rumbo": 179,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -285,18 +271,14 @@
      "lon": -8.525125,
      "n": 3,
      "rumbo": 70,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     },
     {
      "lat": 38.223244,
      "lon": -8.525189,
      "n": 3,
      "rumbo": 250,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -325,9 +307,7 @@
      "lon": -8.514023,
      "n": 2,
      "rumbo": 45,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.416235,
@@ -367,9 +347,7 @@
      "lon": -8.88721,
      "n": 1,
      "rumbo": 56,
-     "tipo": "SALIDA",
-     "ancho": 3.5,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -501,18 +479,14 @@
      "lon": -8.888617,
      "n": 2,
      "rumbo": 112,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.584493,
      "lon": -8.888557,
      "n": 2,
      "rumbo": 292,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -618,9 +592,7 @@
      "lon": -8.023241,
      "n": 2,
      "rumbo": 162,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 38.59882,
@@ -736,18 +708,14 @@
      "lon": -7.855352,
      "n": 2,
      "rumbo": 154,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 38.643563,
      "lon": -7.855197,
      "n": 2,
      "rumbo": 335,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -774,9 +742,7 @@
      "lon": -8.433053,
      "n": 2,
      "rumbo": 2,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 38.652431,
@@ -902,8 +868,9 @@
   {
    "lat": 38.664444,
    "lon": -8.231155,
-   "nombre": "Peaje Brisa (3)",
+   "nombre": "Peaje EN 114 (2)",
    "tipo": "cabina",
+   "ref": "EN 114",
    "localidad": "Montemor-o-Novo",
    "fuente": "armado",
    "cabinas": [
@@ -912,9 +879,7 @@
      "lon": -8.231199,
      "n": 3,
      "rumbo": 143,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 38.664485,
@@ -929,10 +894,10 @@
     "distancia_m": 4.9
    },
    "pais": "PT",
+   "via_visible": "EN114",
    "punto": "Montemor-o-Novo",
-   "nombre_visible": "Portagem Montemor-o-Novo",
+   "nombre_visible": "EN114 - Portagem Montemor-o-Novo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -948,9 +913,7 @@
      "lon": -8.166939,
      "n": 2,
      "rumbo": 115,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 38.665259,
@@ -968,7 +931,6 @@
    "punto": "Montemor-o-Novo",
    "nombre_visible": "Portagem Montemor-o-Novo",
    "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -1046,18 +1008,14 @@
      "lon": -8.636337,
      "n": 3,
      "rumbo": 51,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 38.686081,
      "lon": -8.636439,
      "n": 2,
      "rumbo": 231,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -1074,9 +1032,8 @@
   {
    "lat": 38.706322,
    "lon": -9.171898,
-   "nombre": "Peaje Avenida de Ceuta",
+   "nombre": "Peaje cerca de Alcântara",
    "tipo": "cabina",
-   "via": "Avenida de Ceuta",
    "localidad": "Alcântara",
    "fuente": "armado",
    "cabinas": [
@@ -1116,9 +1073,7 @@
      "lon": -9.340833,
      "n": 1,
      "rumbo": 183,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 38.70545,
@@ -1165,8 +1120,10 @@
   {
    "lat": 38.711679,
    "lon": -9.301729,
-   "nombre": "Peaje Brisa (5)",
+   "nombre": "Peaje Autoestrada da Costa do Estoril (A 5) (2)",
    "tipo": "cabina",
+   "via": "Autoestrada da Costa do Estoril",
+   "ref": "A 5",
    "localidad": "Porto Salvo",
    "fuente": "armado",
    "cabinas": [
@@ -1230,8 +1187,10 @@
   {
    "lat": 38.716353,
    "lon": -9.389463,
-   "nombre": "Peaje cerca de Estoril",
+   "nombre": "Peaje Autoestrada da Costa do Estoril (A 5) (3)",
    "tipo": "cabina",
+   "via": "Autoestrada da Costa do Estoril",
+   "ref": "A 5;IC 15",
    "localidad": "Estoril",
    "fuente": "armado",
    "cabinas": [
@@ -1240,9 +1199,7 @@
      "lon": -9.38957,
      "n": 1,
      "rumbo": 189,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 38.716431,
@@ -1518,18 +1475,14 @@
      "lon": -7.474434,
      "n": 3,
      "rumbo": 171,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 38.815467,
      "lon": -7.474249,
      "n": 3,
      "rumbo": 351,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -1606,9 +1559,7 @@
      "lon": -9.187122,
      "n": 1,
      "rumbo": 328,
-     "tipo": "ENTRADA",
-     "ancho": 21.0,
-     "funcion": "ENTRADA"
+     "ancho": 21.0
     }
    ],
    "posicion": {
@@ -1635,18 +1586,14 @@
      "lon": -7.608542,
      "n": 2,
      "rumbo": 153,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.823654,
      "lon": -7.608387,
      "n": 2,
      "rumbo": 333,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -1672,18 +1619,14 @@
      "lon": -8.727837,
      "n": 2,
      "rumbo": 143,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.840823,
      "lon": -8.727721,
      "n": 3,
      "rumbo": 322,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -1743,8 +1686,9 @@
   {
    "lat": 38.86409,
    "lon": -9.110124,
-   "nombre": "Peaje cerca de São Julião do Tojal",
+   "nombre": "Peaje EN 115-5",
    "tipo": "cabina",
+   "ref": "EN 115-5;ER 19",
    "localidad": "São Julião do Tojal",
    "fuente": "armado",
    "cabinas": [
@@ -1759,8 +1703,9 @@
     "distancia_m": 0.0
    },
    "pais": "PT",
+   "via_visible": "EN 115-5",
    "punto": "São Julião do Tojal",
-   "nombre_visible": "Portagem São Julião do Tojal",
+   "nombre_visible": "EN 115-5 - Portagem São Julião do Tojal",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -1780,18 +1725,14 @@
      "lon": -9.138539,
      "n": 1,
      "rumbo": 91,
-     "tipo": "SALIDA",
-     "ancho": 14.0,
-     "funcion": "SALIDA"
+     "ancho": 14.0
     },
     {
      "lat": 38.866298,
      "lon": -9.138529,
      "n": 1,
      "rumbo": 269,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -1917,9 +1858,7 @@
      "lon": -9.047909,
      "n": 4,
      "rumbo": 355,
-     "tipo": "ENTRADA",
-     "ancho": 14.0,
-     "funcion": "ENTRADA"
+     "ancho": 14.0
     }
    ],
    "posicion": {
@@ -1982,18 +1921,14 @@
      "lon": -9.219915,
      "n": 2,
      "rumbo": 154,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 38.928443,
      "lon": -9.219786,
      "n": 2,
      "rumbo": 332,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2020,18 +1955,14 @@
      "lon": -9.304629,
      "n": 2,
      "rumbo": 160,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.936657,
      "lon": -9.30446,
      "n": 2,
      "rumbo": 339,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2061,9 +1992,7 @@
      "lon": -9.001986,
      "n": 1,
      "rumbo": 28,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -2092,18 +2021,14 @@
      "lon": -9.353053,
      "n": 2,
      "rumbo": 65,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 38.942685,
      "lon": -9.353126,
      "n": 2,
      "rumbo": 245,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2132,18 +2057,14 @@
      "lon": -9.248121,
      "n": 2,
      "rumbo": 98,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.94332,
      "lon": -9.248095,
      "n": 2,
      "rumbo": 278,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2173,18 +2094,14 @@
      "lon": -8.997981,
      "n": 2,
      "rumbo": 47,
-     "tipo": "SALIDA",
-     "ancho": 17.5,
-     "funcion": "SALIDA"
+     "ancho": 17.5
     },
     {
      "lat": 38.944946,
      "lon": -8.998095,
      "n": 3,
      "rumbo": 228,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -2218,9 +2135,7 @@
      "lon": -8.824755,
      "n": 2,
      "rumbo": 209,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2319,18 +2234,14 @@
      "lon": -9.060595,
      "n": 2,
      "rumbo": 22,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 38.96472,
      "lon": -9.060742,
      "n": 2,
      "rumbo": 202,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2453,8 +2364,10 @@
   {
    "lat": 39.004549,
    "lon": -8.962764,
-   "nombre": "Peaje cerca de Castanheira do Ribatejo",
+   "nombre": "Peaje Estrada dos Fidalgos km 27,2",
    "tipo": "cabina",
+   "via": "Estrada dos Fidalgos",
+   "km": "27,2",
    "localidad": "Castanheira do Ribatejo",
    "fuente": "armado",
    "cabinas": [
@@ -2483,16 +2396,19 @@
     "distancia_m": 5.3
    },
    "pais": "PT",
+   "via_visible": "Estrada dos Fidalgos",
    "punto": "Castanheira do Ribatejo",
-   "nombre_visible": "Portagem Castanheira do Ribatejo",
+   "nombre_visible": "Estrada dos Fidalgos - Portagem Castanheira do Ribatejo",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.02546,
    "lon": -8.967176,
-   "nombre": "Peaje Brisa (4)",
+   "nombre": "Peaje IC 2 km 31,9",
    "tipo": "cabina",
+   "ref": "IC 2",
+   "km": "31,9",
    "localidad": "Carregado",
    "fuente": "armado",
    "cabinas": [
@@ -2516,9 +2432,9 @@
     "distancia_m": 8.8
    },
    "pais": "PT",
-   "via_visible": "IC 2",
+   "via_visible": "IC2",
    "punto": "Carregado",
-   "nombre_visible": "IC 2 - Portagem Carregado",
+   "nombre_visible": "IC2 - Portagem Carregado",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2661,18 +2577,14 @@
      "lon": -8.892197,
      "n": 2,
      "rumbo": 115,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 39.14326,
      "lon": -8.892092,
      "n": 2,
      "rumbo": 294,
-     "tipo": "SALIDA",
-     "ancho": 14.0,
-     "funcion": "SALIDA"
+     "ancho": 14.0
     }
    ],
    "posicion": {
@@ -2764,8 +2676,11 @@
   {
    "lat": 39.202034,
    "lon": -8.79118,
-   "nombre": "Peaje Brisa (6)",
+   "nombre": "Peaje Autoestrada do Norte (A 1) km 57,4",
    "tipo": "cabina",
+   "via": "Autoestrada do Norte",
+   "ref": "A 1",
+   "km": "57,4",
    "localidad": "Vila Chã de Ourique",
    "fuente": "armado",
    "cabinas": [
@@ -2774,18 +2689,14 @@
      "lon": -8.791136,
      "n": 2,
      "rumbo": 58,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 39.202086,
      "lon": -8.791224,
      "n": 2,
      "rumbo": 238,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2879,8 +2790,10 @@
   {
    "lat": 39.29754,
    "lon": -8.829322,
-   "nombre": "Peaje cerca de Malaqueijo",
+   "nombre": "Peaje Autoestrada do Atlântico (A 15) (3)",
    "tipo": "cabina",
+   "via": "Autoestrada do Atlântico",
+   "ref": "A 15;IP 6",
    "localidad": "Malaqueijo",
    "fuente": "armado",
    "cabinas": [
@@ -2889,18 +2802,14 @@
      "lon": -8.829287,
      "n": 2,
      "rumbo": 58,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 39.297585,
      "lon": -8.829357,
      "n": 2,
      "rumbo": 238,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2908,8 +2817,9 @@
     "distancia_m": 5.7
    },
    "pais": "PT",
+   "via_visible": "Autoestrada do Atlântico",
    "punto": "Malaqueijo",
-   "nombre_visible": "Portagem Malaqueijo",
+   "nombre_visible": "Autoestrada do Atlântico - Portagem Malaqueijo",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2927,18 +2837,14 @@
      "lon": -8.913406,
      "n": 2,
      "rumbo": 85,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 39.307477,
      "lon": -8.913421,
      "n": 2,
      "rumbo": 266,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -2974,9 +2880,7 @@
      "lon": -8.943708,
      "n": 2,
      "rumbo": 298,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -3006,18 +2910,14 @@
      "lon": -9.001789,
      "n": 2,
      "rumbo": 117,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 39.332688,
      "lon": -9.001725,
      "n": 2,
      "rumbo": 297,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -3153,8 +3053,10 @@
   {
    "lat": 39.50058,
    "lon": -9.092038,
-   "nombre": "Peaje cerca de Alfeizerão",
+   "nombre": "Peaje Autoestrada do Oeste (A 8) (3)",
    "tipo": "cabina",
+   "via": "Autoestrada do Oeste",
+   "ref": "A 8",
    "localidad": "Alfeizerão",
    "fuente": "armado",
    "cabinas": [
@@ -3170,9 +3072,7 @@
      "lon": -9.091967,
      "n": 1,
      "rumbo": 354,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -3444,10 +3344,11 @@
   {
    "lat": 39.72759,
    "lon": -8.783057,
-   "nombre": "Pórtico Circular Sul de Leiria (A 8)",
+   "nombre": "Pórtico Circular Sul de Leiria (A 8) km 0",
    "tipo": "portico",
    "via": "Circular Sul de Leiria",
    "ref": "A 8",
+   "km": "0",
    "localidad": "Pousos",
    "fuente": "armado",
    "cabinas": [
@@ -3496,9 +3397,7 @@
      "lon": -8.745544,
      "n": 1,
      "rumbo": 67,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 39.738009,
@@ -3524,7 +3423,7 @@
   {
    "lat": 39.73807,
    "lon": -8.857475,
-   "nombre": "Peaje Autoestrada do Oeste (A 8) (3)",
+   "nombre": "Peaje Autoestrada do Oeste (A 8) (4)",
    "tipo": "cabina",
    "via": "Autoestrada do Oeste",
    "ref": "A 8",
@@ -3573,18 +3472,14 @@
      "lon": -8.87569,
      "n": 1,
      "rumbo": 100,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     },
     {
      "lat": 39.744422,
      "lon": -8.875673,
      "n": 1,
      "rumbo": 278,
-     "tipo": "SALIDA",
-     "ancho": 14.0,
-     "funcion": "SALIDA"
+     "ancho": 14.0
     }
    ],
    "posicion": {
@@ -3617,9 +3512,7 @@
      "lon": -8.842259,
      "n": 1,
      "rumbo": 198,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -3677,18 +3570,14 @@
      "lon": -8.810726,
      "n": 1,
      "rumbo": 21,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     },
     {
      "lat": 39.893258,
      "lon": -8.810905,
      "n": 1,
      "rumbo": 201,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -3704,8 +3593,9 @@
   {
    "lat": 39.940079,
    "lon": -8.674707,
-   "nombre": "Peaje cerca de Pombal",
+   "nombre": "Peaje IC 8 (2)",
    "tipo": "cabina",
+   "ref": "IC 8",
    "localidad": "Pombal",
    "fuente": "armado",
    "cabinas": [
@@ -3714,18 +3604,14 @@
      "lon": -8.674653,
      "n": 2,
      "rumbo": 48,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 39.940118,
      "lon": -8.674761,
      "n": 2,
      "rumbo": 226,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -3733,17 +3619,19 @@
     "distancia_m": 6.3
    },
    "pais": "PT",
-   "via_visible": "IC 8",
+   "via_visible": "IC8",
    "punto": "Pombal",
-   "nombre_visible": "IC 8 - Portagem Pombal",
+   "nombre_visible": "IC8 - Portagem Pombal",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
    "lat": 39.942777,
    "lon": -8.774449,
-   "nombre": "Peaje cerca de Guia",
+   "nombre": "Peaje Rua da Pedrogueira (EN 237-1)",
    "tipo": "cabina",
+   "via": "Rua da Pedrogueira",
+   "ref": "EN 237-1",
    "localidad": "Guia",
    "fuente": "armado",
    "cabinas": [
@@ -3752,18 +3640,14 @@
      "lon": -8.77437,
      "n": 1,
      "rumbo": 34,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 39.942811,
      "lon": -8.774529,
      "n": 1,
      "rumbo": 215,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -3771,8 +3655,9 @@
     "distancia_m": 7.7
    },
    "pais": "PT",
+   "via_visible": "EN 237-1",
    "punto": "Guia",
-   "nombre_visible": "Portagem Guia",
+   "nombre_visible": "EN 237-1 - Portagem Guia",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -3816,8 +3701,10 @@
   {
    "lat": 40.039137,
    "lon": -8.577172,
-   "nombre": "Peaje cerca de Tapéus",
+   "nombre": "Peaje Autoestrada do Norte (A 1) (3)",
    "tipo": "cabina",
+   "via": "Autoestrada do Norte",
+   "ref": "A 1",
    "localidad": "Tapéus",
    "fuente": "armado",
    "cabinas": [
@@ -3833,9 +3720,7 @@
      "lon": -8.577234,
      "n": 2,
      "rumbo": 227,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -3863,9 +3748,7 @@
      "lon": -8.814462,
      "n": 2,
      "rumbo": 2,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 40.047458,
@@ -4007,18 +3890,14 @@
      "lon": -8.671574,
      "n": 2,
      "rumbo": 147,
-     "tipo": "SALIDA",
-     "ancho": 15.0,
-     "funcion": "SALIDA"
+     "ancho": 15.0
     },
     {
      "lat": 40.200575,
      "lon": -8.671456,
      "n": 2,
      "rumbo": 328,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4059,9 +3938,7 @@
      "lon": -8.488477,
      "n": 2,
      "rumbo": 354,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4100,9 +3977,7 @@
      "lon": -8.805103,
      "n": 1,
      "rumbo": 244,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4130,18 +4005,14 @@
      "lon": -8.633184,
      "n": 2,
      "rumbo": 76,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 40.26108,
      "lon": -8.633231,
      "n": 2,
      "rumbo": 256,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4208,18 +4079,14 @@
      "lon": -8.525575,
      "n": 1,
      "rumbo": 183,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 40.282599,
      "lon": -8.525443,
      "n": 1,
      "rumbo": 359,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4249,18 +4116,14 @@
      "lon": -8.72524,
      "n": 2,
      "rumbo": 173,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     },
     {
      "lat": 40.329319,
      "lon": -8.725084,
      "n": 2,
      "rumbo": 349,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -4287,18 +4150,14 @@
      "lon": -8.487569,
      "n": 2,
      "rumbo": 93,
-     "tipo": "SALIDA",
-     "ancho": 14.0,
-     "funcion": "SALIDA"
+     "ancho": 14.0
     },
     {
      "lat": 40.37388,
      "lon": -8.487562,
      "n": 2,
      "rumbo": 275,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4403,18 +4262,14 @@
      "lon": -8.705198,
      "n": 1,
      "rumbo": 28,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 40.413985,
      "lon": -8.705347,
      "n": 1,
      "rumbo": 210,
-     "tipo": "ENTRADA",
-     "ancho": 10.5,
-     "funcion": "ENTRADA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -4574,18 +4429,14 @@
      "lon": -8.564836,
      "n": 2,
      "rumbo": 86,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 40.570507,
      "lon": -8.564827,
      "n": 2,
      "rumbo": 266,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -4610,9 +4461,7 @@
      "lon": -6.952389,
      "n": 1,
      "rumbo": 269,
-     "tipo": "CENTRAL",
-     "ancho": 7.0,
-     "funcion": "TRONCAL"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5054,9 +4903,7 @@
      "lon": -8.445138,
      "n": 2,
      "rumbo": 16,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 40.856061,
@@ -5086,9 +4933,10 @@
   {
    "lat": 40.876864,
    "lon": -8.429402,
-   "nombre": "Peaje A 32",
+   "nombre": "Peaje A 32 km 4",
    "tipo": "cabina",
    "ref": "A 32",
+   "km": "4",
    "localidad": "Pindelo",
    "fuente": "armado",
    "cabinas": [
@@ -5218,9 +5066,7 @@
      "lon": -8.473827,
      "n": 3,
      "rumbo": 166,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 40.940785,
@@ -5232,9 +5078,7 @@
      "lon": -8.473684,
      "n": 2,
      "rumbo": 346,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5292,9 +5136,7 @@
      "lon": -8.466678,
      "n": 2,
      "rumbo": 96,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 40.989442,
@@ -5440,18 +5282,14 @@
      "lon": -8.474038,
      "n": 3,
      "rumbo": 109,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 41.014775,
      "lon": -8.473995,
      "n": 2,
      "rumbo": 288,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5521,9 +5359,7 @@
      "lon": -8.49966,
      "n": 2,
      "rumbo": 144,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.029971,
@@ -5624,10 +5460,11 @@
   {
    "lat": 41.070976,
    "lon": -8.453003,
-   "nombre": "Peaje Via Verde (A 41)",
+   "nombre": "Peaje Via Verde (A 41) km 18",
    "tipo": "cabina",
    "via": "Via Verde",
    "ref": "A 41",
+   "km": "18",
    "localidad": "Lever",
    "fuente": "armado",
    "cabinas": [
@@ -5636,18 +5473,14 @@
      "lon": -8.453078,
      "n": 2,
      "rumbo": 181,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.070979,
      "lon": -8.452928,
      "n": 2,
      "rumbo": 2,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5707,10 +5540,11 @@
   {
    "lat": 41.098275,
    "lon": -8.475395,
-   "nombre": "Peaje Radial de Gondomar (A 43)",
+   "nombre": "Peaje Radial de Gondomar (A 43) km 14",
    "tipo": "cabina",
    "via": "Radial de Gondomar",
    "ref": "A 43",
+   "km": "14",
    "localidad": "Covelo",
    "fuente": "armado",
    "cabinas": [
@@ -5757,18 +5591,14 @@
      "lon": -8.42239,
      "n": 2,
      "rumbo": 151,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.136032,
      "lon": -8.42226,
      "n": 2,
      "rumbo": 333,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5795,18 +5625,14 @@
      "lon": -8.444012,
      "n": 3,
      "rumbo": 66,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 41.165346,
      "lon": -8.444074,
      "n": 2,
      "rumbo": 246,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5839,9 +5665,7 @@
      "lon": -8.388411,
      "n": 2,
      "rumbo": 206,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5867,18 +5691,14 @@
      "lon": -8.454826,
      "n": 2,
      "rumbo": 175,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.183702,
      "lon": -8.45469,
      "n": 2,
      "rumbo": 356,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -5914,9 +5734,7 @@
      "lon": -8.504657,
      "n": 1,
      "rumbo": 171,
-     "tipo": "SALIDA",
-     "ancho": 3.5,
-     "funcion": "SALIDA"
+     "ancho": 3.5
     }
    ],
    "posicion": {
@@ -6039,18 +5857,14 @@
      "lon": -8.337691,
      "n": 2,
      "rumbo": 17,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.201666,
      "lon": -8.337808,
      "n": 2,
      "rumbo": 197,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -6124,9 +5938,7 @@
      "lon": -8.314374,
      "n": 2,
      "rumbo": 85,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.202346,
@@ -6206,9 +6018,7 @@
      "lon": -8.287572,
      "n": 2,
      "rumbo": 33,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.214029,
@@ -6220,9 +6030,7 @@
      "lon": -8.287641,
      "n": 1,
      "rumbo": 213,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -6421,18 +6229,14 @@
      "lon": -8.203027,
      "n": 2,
      "rumbo": 107,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 41.237153,
      "lon": -8.202981,
      "n": 2,
      "rumbo": 287,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -6736,18 +6540,14 @@
      "lon": -8.214082,
      "n": 2,
      "rumbo": 46,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.257002,
      "lon": -8.214171,
      "n": 2,
      "rumbo": 225,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -6951,9 +6751,7 @@
      "lon": -8.234663,
      "n": 1,
      "rumbo": 192,
-     "tipo": "CENTRAL",
-     "ancho": 14.0,
-     "funcion": "TRONCAL"
+     "ancho": 14.0
     }
    ],
    "posicion": {
@@ -6983,18 +6781,14 @@
      "lon": -8.506488,
      "n": 2,
      "rumbo": 8,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.337656,
      "lon": -8.50661,
      "n": 2,
      "rumbo": 189,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7022,18 +6816,14 @@
      "lon": -8.262759,
      "n": 1,
      "rumbo": 45,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 41.351079,
      "lon": -8.26284,
      "n": 1,
      "rumbo": 225,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7050,8 +6840,11 @@
   {
    "lat": 41.388085,
    "lon": -8.518006,
-   "nombre": "Peaje cerca de Esmeriz",
+   "nombre": "Peaje Variante Nascente de Famalicão (EN 14) km 20",
    "tipo": "cabina",
+   "via": "Variante Nascente de Famalicão",
+   "ref": "EN 14",
+   "km": "20",
    "localidad": "Esmeriz",
    "fuente": "armado",
    "cabinas": [
@@ -7079,8 +6872,9 @@
     ]
    },
    "pais": "PT",
+   "via_visible": "EN14",
    "punto": "Esmeriz",
-   "nombre_visible": "Portagem Esmeriz",
+   "nombre_visible": "EN14 - Portagem Esmeriz",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -7156,18 +6950,14 @@
      "lon": -8.457986,
      "n": 1,
      "rumbo": 92,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 41.400374,
      "lon": -8.45798,
      "n": 1,
      "rumbo": 271,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7195,18 +6985,14 @@
      "lon": -8.37396,
      "n": 1,
      "rumbo": 151,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.406617,
      "lon": -8.373839,
      "n": 1,
      "rumbo": 332,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7368,8 +7154,10 @@
   {
    "lat": 41.447469,
    "lon": -8.341213,
-   "nombre": "Peaje cerca de Silvares",
+   "nombre": "Peaje Rua 25 de Abril (ER 206)",
    "tipo": "cabina",
+   "via": "Rua 25 de Abril",
+   "ref": "ER 206",
    "localidad": "Silvares",
    "fuente": "armado",
    "cabinas": [
@@ -7378,9 +7166,7 @@
      "lon": -8.341213,
      "n": 2,
      "rumbo": 63,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7388,9 +7174,9 @@
     "distancia_m": 0.0
    },
    "pais": "PT",
-   "via_visible": "Rua 25 de Abril",
+   "via_visible": "ER206",
    "punto": "Silvares",
-   "nombre_visible": "Rua 25 de Abril - Portagem Silvares",
+   "nombre_visible": "ER206 - Portagem Silvares",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -7406,18 +7192,14 @@
      "lon": -8.491027,
      "n": 1,
      "rumbo": 123,
-     "tipo": "ENTRADA",
-     "ancho": 3.5,
-     "funcion": "ENTRADA"
+     "ancho": 3.5
     },
     {
      "lat": 41.456507,
      "lon": -8.490947,
      "n": 1,
      "rumbo": 302,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7444,18 +7226,14 @@
      "lon": -7.948829,
      "n": 1,
      "rumbo": 137,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.476123,
      "lon": -7.948695,
      "n": 1,
      "rumbo": 317,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -7523,18 +7301,14 @@
      "lon": -8.701945,
      "n": 1,
      "rumbo": 146,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.492641,
      "lon": -8.70187,
      "n": 1,
      "rumbo": 327,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7580,18 +7354,14 @@
      "lon": -7.802883,
      "n": 1,
      "rumbo": 175,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.500271,
      "lon": -7.802706,
      "n": 1,
      "rumbo": 357,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7789,10 +7559,8 @@
   {
    "lat": 41.566052,
    "lon": -8.430222,
-   "nombre": "Peaje Avenida Olímpica (EN 205-4)",
+   "nombre": "Peaje cerca de Dume",
    "tipo": "cabina",
-   "via": "Avenida Olímpica",
-   "ref": "EN 205-4",
    "localidad": "Dume",
    "fuente": "armado",
    "cabinas": [
@@ -7807,9 +7575,9 @@
     "distancia_m": 0.0
    },
    "pais": "PT",
-   "via_visible": "EN 205-4",
+   "via_visible": "Avenida Olímpica",
    "punto": "Dume",
-   "nombre_visible": "EN 205-4 - Portagem Dume",
+   "nombre_visible": "Avenida Olímpica - Portagem Dume",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -7869,18 +7637,14 @@
      "lon": -8.5346,
      "n": 2,
      "rumbo": 7,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.69068,
      "lon": -8.534716,
      "n": 2,
      "rumbo": 187,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -7938,36 +7702,28 @@
      "lon": -8.561761,
      "n": 2,
      "rumbo": 146,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     },
     {
      "lat": 41.769742,
      "lon": -8.561685,
      "n": 2,
      "rumbo": 326,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.771707,
      "lon": -8.556544,
      "n": 2,
      "rumbo": 107,
-     "tipo": "SALIDA",
-     "ancho": 7.0,
-     "funcion": "SALIDA"
+     "ancho": 7.0
     },
     {
      "lat": 41.771807,
      "lon": -8.556532,
      "n": 2,
      "rumbo": 287,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -8120,18 +7876,14 @@
      "lon": -8.654935,
      "n": 3,
      "rumbo": 179,
-     "tipo": "SALIDA",
-     "ancho": 10.5,
-     "funcion": "SALIDA"
+     "ancho": 10.5
     },
     {
      "lat": 41.924673,
      "lon": -8.654785,
      "n": 2,
      "rumbo": 359,
-     "tipo": "ENTRADA",
-     "ancho": 7.0,
-     "funcion": "ENTRADA"
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -8160,18 +7912,14 @@
      "lon": -8.654263,
      "n": 2,
      "rumbo": 46,
-     "tipo": "CENTRAL",
-     "ancho": 14.0,
-     "funcion": "TRONCAL"
+     "ancho": 14.0
     },
     {
      "lat": 41.978791,
      "lon": -8.654344,
      "n": 2,
      "rumbo": 227,
-     "tipo": "CENTRAL",
-     "ancho": 10.5,
-     "funcion": "TRONCAL"
+     "ancho": 10.5
     }
    ],
    "posicion": {
@@ -8187,8 +7935,9 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-07T13:33Z",
+ "generado": "2026-12-23T03:00Z",
  "alertas": [
-  "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
+  "PT: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo.",
+  "Alrededores: falló un lote de 2 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
  ]
 }
