@@ -1,7 +1,7 @@
 {
- "version": "ec-2026-12-15",
+ "version": "ec-2026-12-23",
  "pais": "EC",
- "generado": "2026-12-15T12:55:59+00:00",
+ "generado": "2026-12-23T08:57:46+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Fotorradares de la AMT (Quito): solo prensa.",
@@ -12,28 +12,28 @@
   "oficiales": 0,
   "osm": 300,
   "por_tipo": {
-   "FIXED_SPEED": 297,
+   "FIXED_SPEED": 300,
    "AVERAGE_SPEED_SECTION": 0,
-   "RED_LIGHT_CAMERA": 1,
-   "VEHICLE_CAMERA": 2
+   "RED_LIGHT_CAMERA": 0,
+   "VEHICLE_CAMERA": 0
   },
   "con_limite": 266,
   "limite_revisar": 3,
   "limite_desconocido": 34,
   "revisados_esta_corrida": 0,
-  "sin_via": 1,
-  "via_completada_esta_corrida": 0,
+  "sin_via": 0,
+  "via_completada_esta_corrida": 6,
   "limites_dudosos_sacados": 0,
   "por_control": {
-   "VELOCIDAD": 297,
+   "VELOCIDAD": 300,
    "VELOCIDAD_PROMEDIO": 0,
-   "SEMAFORO": 2,
+   "SEMAFORO": 1,
    "CINTURON": 0,
    "CELULAR": 0,
    "SENDA": 0,
    "INFRACCIONES": 0
   },
-  "monitoreo": 2,
+  "monitoreo": 0,
   "posicion": {
    "umbral_m": 15.0,
    "radio_busqueda_m": 150.0,
@@ -52,7 +52,7 @@
   }
  },
  "alertas": [
-  "EC: falló un lote de vías (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
+  "EC: falló un lote de límites (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
  ],
  "radars": [
   {
@@ -64,7 +64,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765627675",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -92,7 +92,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765627676",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -120,7 +120,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6582791650",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -148,7 +148,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7576539679",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -176,7 +176,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7576555729",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -204,7 +204,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7576555730",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -232,7 +232,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7289711352",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -258,7 +258,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4854495718",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -284,7 +284,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537126",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -310,7 +310,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537125",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -336,7 +336,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537124",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -362,7 +362,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545821",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -388,7 +388,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537132",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -414,7 +414,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5158787272",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -440,7 +440,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537123",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -466,7 +466,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537122",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -492,7 +492,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545727",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -520,7 +520,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545826",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -548,7 +548,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545921",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -576,7 +576,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545728",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -604,7 +604,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537127",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -632,7 +632,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537129",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -660,7 +660,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3214371257",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -686,7 +686,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545722",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -714,7 +714,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545723",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -742,7 +742,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545724",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -770,7 +770,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545725",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -798,7 +798,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537130",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -824,7 +824,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545823",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -850,7 +850,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545824",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -876,7 +876,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12468257749",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -902,7 +902,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11417753902",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -928,7 +928,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537131",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -956,7 +956,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13176118520",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -982,7 +982,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6399536858",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1008,7 +1008,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/2761656079",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1034,7 +1034,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7631609857",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1060,7 +1060,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7631609858",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1086,7 +1086,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10110144091",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1112,7 +1112,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7658934120",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1138,7 +1138,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12468257750",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1158,32 +1158,6 @@
    "country": "EC"
   },
   {
-   "radar_id": "osm-ec-n14285179620",
-   "name": "Avenida Enrique Arízaga Toral - Radar",
-   "radar_type": "FIXED_SPEED",
-   "latitude": -2.900364,
-   "longitude": -79.046174,
-   "status": "UNVERIFIED",
-   "source": "OSM",
-   "source_reference": "node/14285179620",
-   "source_version": "ec-2026-12-15",
-   "confidence_score": 50,
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_ETIQUETA",
-   "speed_limit_status": "VALIDO",
-   "controls": [
-    "VELOCIDAD"
-   ],
-   "position_check": {
-    "status": "OK",
-    "offset_m": 0.0,
-    "reference": "node/14285179620"
-   },
-   "road_label": "Avenida Enrique Arízaga Toral",
-   "display_name": "Avenida Enrique Arízaga Toral - Radar",
-   "country": "EC"
-  },
-  {
    "radar_id": "osm-ec-n6031231196",
    "name": "Avenida González Suárez - Radar",
    "radar_type": "FIXED_SPEED",
@@ -1192,7 +1166,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6031231196",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1218,7 +1192,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6135264086",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1246,7 +1220,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6031231197",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1272,7 +1246,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4023666343",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1298,7 +1272,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10110144089",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1324,7 +1298,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11426002835",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 55,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1350,7 +1324,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6382103821",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1376,7 +1350,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5993564337",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1404,7 +1378,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5993564336",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 65,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1432,7 +1406,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3556484489",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1458,7 +1432,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9589963977",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1486,7 +1460,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6382103711",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1512,7 +1486,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12057591693",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1538,7 +1512,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9328226440",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1564,7 +1538,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11426087575",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1592,7 +1566,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6119575457",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1620,7 +1594,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9328226444",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1646,7 +1620,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9328226443",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1672,7 +1646,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3101322806",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1698,7 +1672,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3079573440",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1724,7 +1698,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3989353457",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1750,7 +1724,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11426087574",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1776,7 +1750,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6384002047",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1802,7 +1776,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4404490715",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1828,7 +1802,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6382103632",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1854,7 +1828,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/321424585",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1880,7 +1854,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11522995262",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1906,7 +1880,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614645",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1932,7 +1906,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614644",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1958,7 +1932,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614643",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1984,7 +1958,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545729",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2012,7 +1986,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537133",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2040,7 +2014,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614641",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2066,7 +2040,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545731",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2094,7 +2068,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712546021",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2122,7 +2096,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614639",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2148,7 +2122,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614638",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2174,7 +2148,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614637",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2200,7 +2174,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712546125",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2228,7 +2202,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537134",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2256,7 +2230,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740614627",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2282,7 +2256,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712546421",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2310,7 +2284,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12313034344",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2338,7 +2312,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12313034343",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2366,7 +2340,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537135",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2394,7 +2368,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4969526900",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2422,7 +2396,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4969525035",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2450,7 +2424,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551215511",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2476,7 +2450,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551208587",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2502,7 +2476,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551213775",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2528,7 +2502,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551208588",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2554,7 +2528,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047520712",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2580,7 +2554,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551208868",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2606,7 +2580,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047520139",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2632,7 +2606,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551208867",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2658,7 +2632,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545828",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2684,7 +2658,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4969519401",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2710,7 +2684,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545830",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2736,7 +2710,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11417729860",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2762,7 +2736,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551206068",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2788,7 +2762,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4551193591",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2814,7 +2788,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4525146744",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2840,7 +2814,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4529476940",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -2866,7 +2840,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712546121",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2894,7 +2868,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712537136",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2922,7 +2896,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545923",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2950,7 +2924,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712546124",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -2978,7 +2952,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12143074759",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3006,7 +2980,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047514823",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3032,7 +3006,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047518806",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3058,7 +3032,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712546122",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3086,7 +3060,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047517464",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3112,7 +3086,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047518035",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3138,7 +3112,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6047521419",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3164,7 +3138,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4525115344",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3190,7 +3164,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5712545922",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3210,84 +3184,6 @@
    "country": "EC"
   },
   {
-   "radar_id": "osm-ec-n14181715612",
-   "name": "Avenida Nicolás Lapentti C. - Radar",
-   "radar_type": "FIXED_SPEED",
-   "latitude": -2.174638,
-   "longitude": -79.831126,
-   "status": "UNVERIFIED",
-   "source": "OSM",
-   "source_reference": "node/14181715612",
-   "source_version": "ec-2026-12-15",
-   "confidence_score": 50,
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_ETIQUETA",
-   "speed_limit_status": "VALIDO",
-   "controls": [
-    "VELOCIDAD"
-   ],
-   "position_check": {
-    "status": "OK",
-    "offset_m": 0.0,
-    "reference": "node/14181715612"
-   },
-   "road_label": "Avenida Nicolás Lapentti C.",
-   "display_name": "Avenida Nicolás Lapentti C. - Radar",
-   "country": "EC"
-  },
-  {
-   "radar_id": "osm-ec-n14400649601",
-   "name": "Libano - Cámara de tránsito",
-   "radar_type": "VEHICLE_CAMERA",
-   "latitude": -2.139068,
-   "longitude": -79.8713,
-   "status": "UNVERIFIED",
-   "source": "OSM",
-   "source_reference": "node/14400649601",
-   "source_version": "ec-2026-12-15",
-   "confidence_score": 50,
-   "controls": [],
-   "heading_min": 325.0,
-   "heading_max": 35.0,
-   "position_check": {
-    "status": "OK",
-    "offset_m": 0.0,
-    "reference": "node/14400649601"
-   },
-   "road_label": "Libano",
-   "speed_limit_status": "SIN_LIMITE",
-   "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-11-25",
-   "speed_limit_road_class": "residential",
-   "display_name": "Libano - Cámara de tránsito",
-   "country": "EC"
-  },
-  {
-   "radar_id": "osm-ec-n14400649101",
-   "name": "Cámara de tránsito",
-   "radar_type": "VEHICLE_CAMERA",
-   "latitude": -2.139048,
-   "longitude": -79.871949,
-   "status": "UNVERIFIED",
-   "source": "OSM",
-   "source_reference": "node/14400649101",
-   "source_version": "ec-2026-12-15",
-   "confidence_score": 50,
-   "controls": [],
-   "heading_min": 325.0,
-   "heading_max": 35.0,
-   "position_check": {
-    "status": "OK",
-    "offset_m": 0.0,
-    "reference": "node/14400649101"
-   },
-   "speed_limit_status": "SIN_VIA",
-   "speed_limit_detail": "No hay vía de OSM a menos de 40 m",
-   "speed_limit_checked": "2026-11-25",
-   "display_name": "Cámara de tránsito",
-   "country": "EC"
-  },
-  {
    "radar_id": "osm-ec-n12793452568",
    "name": "Vial 8 - Radar",
    "radar_type": "FIXED_SPEED",
@@ -3296,7 +3192,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793452568",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3324,7 +3220,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793542993",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3352,7 +3248,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793542995",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3380,7 +3276,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793570819",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3408,7 +3304,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12838774903",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3436,7 +3332,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12838774904",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3464,7 +3360,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12838774929",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3492,7 +3388,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12839000266",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3520,7 +3416,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12839076223",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3548,7 +3444,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12839111449",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3576,7 +3472,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12839172738",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3604,7 +3500,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12839172704",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3632,7 +3528,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793699712",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3660,7 +3556,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793689121",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3688,7 +3584,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12793689120",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3716,7 +3612,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6704972210",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3744,7 +3640,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6655915186",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3772,7 +3668,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609991",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3798,7 +3694,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10828217655",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3824,7 +3720,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3916881788",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3850,7 +3746,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6655911193",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3878,7 +3774,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609990",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3904,7 +3800,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/2392884369",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -3932,7 +3828,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609989",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3958,7 +3854,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609988",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -3976,6 +3872,89 @@
    "country": "EC"
   },
   {
+   "radar_id": "osm-ec-n5135038422",
+   "name": "E35 - Radar",
+   "radar_type": "FIXED_SPEED",
+   "latitude": -1.341012,
+   "longitude": -78.644981,
+   "status": "UNVERIFIED",
+   "source": "OSM",
+   "source_reference": "node/5135038422",
+   "source_version": "ec-2026-12-23",
+   "confidence_score": 50,
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_ETIQUETA",
+   "speed_limit_status": "VALIDO",
+   "controls": [
+    "VELOCIDAD"
+   ],
+   "heading_min": 340.0,
+   "heading_max": 50.0,
+   "position_check": {
+    "status": "OK",
+    "offset_m": 0.0,
+    "reference": "node/5135038422"
+   },
+   "road_label": "E35",
+   "display_name": "E35 - Radar",
+   "country": "EC"
+  },
+  {
+   "radar_id": "osm-ec-n4017007568",
+   "name": "E35 - Radar",
+   "radar_type": "FIXED_SPEED",
+   "latitude": -1.338993,
+   "longitude": -78.644604,
+   "status": "UNVERIFIED",
+   "source": "OSM",
+   "source_reference": "node/4017007568",
+   "source_version": "ec-2026-12-23",
+   "confidence_score": 50,
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_ETIQUETA",
+   "speed_limit_status": "VALIDO",
+   "controls": [
+    "VELOCIDAD"
+   ],
+   "heading_min": 155.0,
+   "heading_max": 225.0,
+   "position_check": {
+    "status": "OK",
+    "offset_m": 0.0,
+    "reference": "node/4017007568"
+   },
+   "road_label": "E35",
+   "display_name": "E35 - Radar",
+   "country": "EC"
+  },
+  {
+   "radar_id": "osm-ec-n3516551001",
+   "name": "E35 - Radar",
+   "radar_type": "FIXED_SPEED",
+   "latitude": -1.337277,
+   "longitude": -78.644271,
+   "status": "UNVERIFIED",
+   "source": "OSM",
+   "source_reference": "node/3516551001",
+   "source_version": "ec-2026-12-23",
+   "confidence_score": 50,
+   "controls": [
+    "VELOCIDAD"
+   ],
+   "position_check": {
+    "status": "OK",
+    "offset_m": 0.0,
+    "reference": "node/3516551001"
+   },
+   "speed_limit_kmh": 30,
+   "speed_limit_source": "OSM_ETIQUETA",
+   "speed_limit_status": "VALIDO",
+   "speed_limit_detail": "Límite del radar de OSM node/9394839207",
+   "road_label": "E35",
+   "display_name": "E35 - Radar",
+   "country": "EC"
+  },
+  {
    "radar_id": "osm-ec-n9740609987",
    "name": "E35 - Radar",
    "radar_type": "FIXED_SPEED",
@@ -3984,7 +3963,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609987",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4010,7 +3989,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4016563957",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4038,7 +4017,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4403580631",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4058,6 +4037,52 @@
    "country": "EC"
   },
   {
+   "radar_id": "osm-ec-n4322632966",
+   "name": "Avenida Atahualpa - Radar",
+   "radar_type": "FIXED_SPEED",
+   "latitude": -1.291192,
+   "longitude": -78.634043,
+   "status": "UNVERIFIED",
+   "source": "OSM",
+   "source_reference": "node/4322632966",
+   "source_version": "ec-2026-12-23",
+   "confidence_score": 50,
+   "controls": [
+    "VELOCIDAD"
+   ],
+   "position_check": {
+    "status": "OK",
+    "offset_m": 0.0,
+    "reference": "node/4322632966"
+   },
+   "road_label": "Avenida Atahualpa",
+   "display_name": "Avenida Atahualpa - Radar",
+   "country": "EC"
+  },
+  {
+   "radar_id": "osm-ec-n8199741493",
+   "name": "Avenida Atahualpa - Radar",
+   "radar_type": "FIXED_SPEED",
+   "latitude": -1.290247,
+   "longitude": -78.63387,
+   "status": "UNVERIFIED",
+   "source": "OSM",
+   "source_reference": "node/8199741493",
+   "source_version": "ec-2026-12-23",
+   "confidence_score": 50,
+   "controls": [
+    "VELOCIDAD"
+   ],
+   "position_check": {
+    "status": "OK",
+    "offset_m": 0.0,
+    "reference": "node/8199741493"
+   },
+   "road_label": "Avenida Atahualpa",
+   "display_name": "Avenida Atahualpa - Radar",
+   "country": "EC"
+  },
+  {
    "radar_id": "osm-ec-n8082575996",
    "name": "Avenida Bolivariana - Radar",
    "radar_type": "FIXED_SPEED",
@@ -4066,7 +4091,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/8082575996",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4092,7 +4117,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006291",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4120,7 +4145,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3646434341",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4146,7 +4171,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5597337945",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4174,7 +4199,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4988812148",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4202,7 +4227,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5597337947",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4230,7 +4255,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3646431085",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4256,7 +4281,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6426109382",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4286,7 +4311,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4988812147",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4314,7 +4339,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5182861062",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4342,7 +4367,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5182862521",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4370,7 +4395,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6426109381",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4396,7 +4421,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7015776489",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4424,7 +4449,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394839204",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4452,7 +4477,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394839205",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4480,7 +4505,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7015776488",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4508,7 +4533,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394839203",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4536,7 +4561,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394839202",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4564,7 +4589,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6773298588",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4592,7 +4617,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006588",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4620,7 +4645,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994175",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4648,7 +4673,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7015776487",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4676,7 +4701,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609986",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4702,7 +4727,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6981929587",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4729,7 +4754,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994184",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4757,7 +4782,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6981929586",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -4784,7 +4809,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12058037905",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4812,7 +4837,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994186",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4840,7 +4865,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394735113",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4868,7 +4893,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394735114",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4896,7 +4921,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9740609985",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4922,7 +4947,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994178",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4950,7 +4975,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994188",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -4978,7 +5003,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006591",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5004,7 +5029,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/360674187",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5032,7 +5057,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994191",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5060,7 +5085,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994193",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5088,7 +5113,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3232361620",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5116,7 +5141,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994196",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5144,7 +5169,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006592",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5170,7 +5195,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6043906885",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5198,7 +5223,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6043906585",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5226,7 +5251,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006296",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5252,7 +5277,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394724229",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5280,7 +5305,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7015776485",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5308,7 +5333,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006298",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5334,7 +5359,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3690070121",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5362,7 +5387,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13665750897",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 30,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5388,7 +5413,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006604",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5414,7 +5439,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10152079176",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5440,7 +5465,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006608",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5466,7 +5491,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11069994199",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5494,7 +5519,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5921647217",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5522,7 +5547,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9394720022",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5550,7 +5575,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4276970164",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5578,7 +5603,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3574851715",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5604,7 +5629,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5921648521",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5632,7 +5657,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12964551022",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5658,7 +5683,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/8842199917",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5685,7 +5710,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5921650579",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5713,7 +5738,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5921656055",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5741,7 +5766,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9727329739",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5769,7 +5794,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6659006309",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5797,7 +5822,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5921656063",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5817,34 +5842,6 @@
    "country": "EC"
   },
   {
-   "radar_id": "osm-ec-n1785495694",
-   "name": "Avenida de los Colonos - Cámara de semáforo",
-   "radar_type": "RED_LIGHT_CAMERA",
-   "latitude": -0.238037,
-   "longitude": -79.181952,
-   "status": "UNVERIFIED",
-   "source": "OSM",
-   "source_reference": "node/1785495694",
-   "source_version": "ec-2026-12-15",
-   "confidence_score": 50,
-   "controls": [
-    "SEMAFORO"
-   ],
-   "position_check": {
-    "status": "OK",
-    "offset_m": 0.0,
-    "reference": "node/1785495694"
-   },
-   "road_label": "Avenida de los Colonos",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
-   "speed_limit_status": "VALIDO",
-   "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
-   "display_name": "Avenida de los Colonos - Cámara de semáforo",
-   "country": "EC"
-  },
-  {
    "radar_id": "osm-ec-n9724742144",
    "name": "Avenida Napo - Radar",
    "radar_type": "FIXED_SPEED",
@@ -5853,7 +5850,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9724742144",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5882,7 +5879,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9724742153",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5911,7 +5908,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9725814376",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5939,7 +5936,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9771159295",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -5967,7 +5964,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4334164707",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -5993,7 +5990,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4530364927",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6021,7 +6018,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4530366032",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6049,7 +6046,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9734133949",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6077,7 +6074,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9731375614",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6105,7 +6102,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9419524028",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6131,7 +6128,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4781516480",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6159,7 +6156,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9494307976",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6187,7 +6184,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9499104523",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6213,7 +6210,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9428831179",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6239,7 +6236,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9731321712",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6267,7 +6264,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9147171801",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6293,7 +6290,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9787115836",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6321,7 +6318,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9467583992",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6347,7 +6344,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9467583975",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6375,7 +6372,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9731916090",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6403,7 +6400,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9389479666",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6429,7 +6426,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9762209485",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -6457,7 +6454,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9165132625",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -6483,7 +6480,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9771058901",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6504,12 +6501,12 @@
    "radar_id": "osm-ec-n9429844609",
    "name": "Gaspar de Carvajal - Radar",
    "radar_type": "FIXED_SPEED",
-   "latitude": -0.197704,
-   "longitude": -78.502173,
+   "latitude": -0.197683,
+   "longitude": -78.502185,
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9429844609",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6520,9 +6517,6 @@
     "reference": "node/9429844609"
    },
    "road_label": "Gaspar de Carvajal",
-   "speed_limit_status": "SIN_LIMITE",
-   "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
    "display_name": "Gaspar de Carvajal - Radar",
    "country": "EC"
   },
@@ -6535,7 +6529,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9322475892",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6563,7 +6557,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9397832903",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6591,7 +6585,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9758444425",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -6619,7 +6613,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9395418816",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6647,7 +6641,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9165875202",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6677,7 +6671,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9473153574",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6705,7 +6699,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9480281289",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6733,7 +6727,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9170530050",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6761,7 +6755,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9167740368",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6789,7 +6783,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9170435049",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6815,7 +6809,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12084034567",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -6841,7 +6835,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9170149178",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6867,7 +6861,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9173262423",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6895,7 +6889,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9167740356",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6923,7 +6917,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9172832861",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6951,7 +6945,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9172832876",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -6979,7 +6973,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9435109474",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7007,7 +7001,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9094545109",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7033,7 +7027,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9171898875",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7061,7 +7055,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9445191404",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7087,7 +7081,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9431925291",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7115,7 +7109,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4781515459",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7143,7 +7137,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9652796618",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7171,7 +7165,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9601960939",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7199,7 +7193,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9431371340",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7227,7 +7221,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9728455515",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7253,7 +7247,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9728429451",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7281,7 +7275,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9627030145",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7307,7 +7301,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9167956657",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7333,7 +7327,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12084045101",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7359,7 +7353,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9168371822",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7385,7 +7379,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9718433370",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7411,7 +7405,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9731319207",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7439,7 +7433,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9165947040",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7467,7 +7461,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4530353967",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7495,7 +7489,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9769892791",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7523,7 +7517,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9733606917",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7549,7 +7543,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4530350708",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7579,7 +7573,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4530351275",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7609,7 +7603,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4530347312",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7637,7 +7631,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4367119918",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7665,7 +7659,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6645243778",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7693,7 +7687,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765665326",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7721,7 +7715,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3328641762",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7749,7 +7743,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9756075832",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7777,7 +7771,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3674257525",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -7805,7 +7799,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765665327",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7833,7 +7827,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765665329",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7861,7 +7855,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765665330",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7889,7 +7883,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6585455129",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7915,7 +7909,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/4493495221",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7941,7 +7935,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6585426174",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7967,7 +7961,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11071518559",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -7993,7 +7987,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765665331",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8021,7 +8015,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9765665332",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 90,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8049,7 +8043,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7413144393",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8077,7 +8071,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7551774333",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8106,7 +8100,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7551795332",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8134,7 +8128,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10245949715",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8162,7 +8156,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7551800595",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -8190,7 +8184,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7551807458",
-   "source_version": "ec-2026-12-15",
+   "source_version": "ec-2026-12-23",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
