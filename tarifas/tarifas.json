@@ -901,8 +901,8 @@
      }
     }
    },
-   "desactualizado": false,
-   "vigencia": "fines de octubre de 2026"
+   "vigencia": "fines de octubre de 2026",
+   "desactualizado": false
   },
   "CORRESUR Rutas": {
    "nombre": "Corresur (rutas nacionales 3, 205 y 226)",
@@ -1028,8 +1028,8 @@
      }
     }
    },
-   "desactualizado": false,
-   "vigencia": "fines de octubre de 2026"
+   "vigencia": "fines de octubre de 2026",
+   "desactualizado": false
   },
   "PENTAVIA": {
    "nombre": "Pentavía (Ruta Nacional 5)",
@@ -13101,5 +13101,5 @@
    "tipo": "cabina"
   }
  ],
- "generado": "2026-12-23T13:36Z"
+ "generado": "2026-12-24T10:20Z"
 }
