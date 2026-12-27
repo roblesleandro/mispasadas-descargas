@@ -4,24 +4,24 @@
  "moneda": "CLP",
  "resumen": {
   "oficial": 3,
-  "osm": 136,
+  "osm": 137,
   "armado": 113,
   "geoceldas6": {
    "modalidad": {
     "TRADITIONAL_BARRIER": 154,
-    "FREE_FLOW": 94,
+    "FREE_FLOW": 95,
     "MIXED": 4
    },
    "funcion": {
     "ENTRADA": 21,
-    "TRONCAL": 246,
+    "TRONCAL": 248,
     "SALIDA": 88,
     "sin_funcion": 44,
-    "TRONCAL_COMPUESTA": 16
+    "TRONCAL_COMPUESTA": 14
    },
-   "compuestas": 6
+   "compuestas": 5
   },
-  "total": 252,
+  "total": 253,
   "confianza_baja": 0,
   "excluidas": 2,
   "tipos_filas": {
@@ -32,8 +32,8 @@
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 171,
-   "corregidas": 80,
+   "ok": 173,
+   "corregidas": 79,
    "sin_referencia": 3,
    "corrida_anterior": {
     "ok": 249,
@@ -5967,6 +5967,75 @@
    "modalidad": "FREE_FLOW"
   },
   {
+   "lat": -33.426515,
+   "lon": -70.668895,
+   "nombre": "PA15 - 14 de la Fama - Río Mapocho",
+   "tipo": "portico",
+   "via": "Autopista Central",
+   "ref": "5",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -33.426515,
+     "lon": -70.668895,
+     "n": 1,
+     "rumbo": 113,
+     "tipo": "CENTRAL",
+     "ancho": 17.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "CL",
+   "via_visible": "Autopista Central",
+   "punto": "PA15 - 14 de la Fama - Río Mapocho",
+   "nombre_visible": "Autopista Central - Pórtico TAG PA15 - 14 de la Fama - Río Mapocho",
+   "confianza": "alta",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": -33.42644,
+   "lon": -70.669987,
+   "nombre": "P05 Vivaceta - Carrascal",
+   "tipo": "portico",
+   "via": "Autopista Costanera Norte",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -33.426442,
+     "lon": -70.67014,
+     "n": 1,
+     "rumbo": 115,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": -33.426438,
+     "lon": -70.669833,
+     "n": 1,
+     "rumbo": 295,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 14.2
+   },
+   "pais": "CL",
+   "via_visible": "Autopista Costanera Norte",
+   "punto": "P05 Vivaceta - Carrascal",
+   "nombre_visible": "Autopista Costanera Norte - Pórtico TAG P05 Vivaceta - Carrascal",
+   "confianza": "alta",
+   "nota": "Posible duplicado de «Autopista Central - Pórtico TAG PA15 - 14 de la Fama - Río Mapocho».",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -33.42597,
    "lon": -70.575685,
    "nombre": "Pórtico Autopista Vespucio Oriente (70)",
@@ -6018,58 +6087,6 @@
    "nombre_visible": "Autopista Vespucio Oriente - Pórtico TAG Santiago",
    "confianza": "media",
    "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
-   "modalidad": "FREE_FLOW"
-  },
-  {
-   "lat": -33.426438,
-   "lon": -70.669833,
-   "nombre": "P05 Vivaceta - Carrascal",
-   "tipo": "portico",
-   "via": "Autopista Costanera Norte",
-   "ref": "5",
-   "fuente": "osm",
-   "cabinas": [
-    {
-     "lat": -33.426515,
-     "lon": -70.668895,
-     "n": 1,
-     "rumbo": 113,
-     "tipo": "CENTRAL",
-     "ancho": 17.5,
-     "funcion": "TRONCAL_COMPUESTA"
-    },
-    {
-     "lat": -33.426442,
-     "lon": -70.67014,
-     "n": 1,
-     "rumbo": 115,
-     "tipo": "CENTRAL",
-     "ancho": 10.5,
-     "funcion": "TRONCAL_COMPUESTA"
-    },
-    {
-     "lat": -33.426438,
-     "lon": -70.669833,
-     "n": 1,
-     "rumbo": 295,
-     "tipo": "CENTRAL",
-     "ancho": 10.5,
-     "funcion": "TRONCAL"
-    }
-   ],
-   "posicion": {
-    "estado": "corregida",
-    "antes_m": 20,
-    "centro_plaza": [
-     -33.426465,
-     -70.669623
-    ]
-   },
-   "pais": "CL",
-   "via_visible": "Autopista Costanera Norte",
-   "punto": "P05 Vivaceta - Carrascal",
-   "nombre_visible": "Autopista Costanera Norte - Pórtico TAG P05 Vivaceta - Carrascal",
-   "confianza": "alta",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -6680,6 +6697,51 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -33.396604,
+   "lon": -70.588756,
+   "nombre": "Pórtico Autopista Vespucio Oriente (70) (3)",
+   "tipo": "portico",
+   "via": "Autopista Vespucio Oriente",
+   "ref": "70",
+   "localidad": "Santiago",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -33.396604,
+     "lon": -70.588756,
+     "n": 1,
+     "rumbo": 333,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    },
+    {
+     "lat": -33.392756,
+     "lon": -70.592471,
+     "n": 1,
+     "rumbo": 129,
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
+    }
+   ],
+   "posicion": {
+    "estado": "corregida",
+    "antes_m": 274,
+    "centro_plaza": [
+     -33.39468,
+     -70.590613
+    ]
+   },
+   "pais": "CL",
+   "via_visible": "Autopista Vespucio Oriente",
+   "punto": "Santiago",
+   "nombre_visible": "Autopista Vespucio Oriente - Pórtico TAG Santiago",
+   "confianza": "media",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -33.396148,
    "lon": -70.604134,
    "nombre": "P2.2 Puente Lo Saldes - Centenario",
@@ -6738,51 +6800,6 @@
    "punto": "P2.2 Puente Lo Saldes - Centenario",
    "nombre_visible": "Autopista Costanera Norte - Pórtico TAG P2.2 Puente Lo Saldes - Centenario",
    "confianza": "alta",
-   "modalidad": "FREE_FLOW"
-  },
-  {
-   "lat": -33.396604,
-   "lon": -70.588756,
-   "nombre": "Pórtico Autopista Vespucio Oriente (70) (3)",
-   "tipo": "portico",
-   "via": "Autopista Vespucio Oriente",
-   "ref": "70",
-   "localidad": "Santiago",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": -33.396604,
-     "lon": -70.588756,
-     "n": 1,
-     "rumbo": 333,
-     "tipo": "SALIDA",
-     "ancho": 3.5,
-     "funcion": "SALIDA"
-    },
-    {
-     "lat": -33.392756,
-     "lon": -70.592471,
-     "n": 1,
-     "rumbo": 129,
-     "tipo": "SALIDA",
-     "ancho": 3.5,
-     "funcion": "SALIDA"
-    }
-   ],
-   "posicion": {
-    "estado": "corregida",
-    "antes_m": 274,
-    "centro_plaza": [
-     -33.39468,
-     -70.590613
-    ]
-   },
-   "pais": "CL",
-   "via_visible": "Autopista Vespucio Oriente",
-   "punto": "Santiago",
-   "nombre_visible": "Autopista Vespucio Oriente - Pórtico TAG Santiago",
-   "confianza": "media",
-   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -7234,36 +7251,6 @@
    "modalidad": "FREE_FLOW"
   },
   {
-   "lat": -33.368877,
-   "lon": -70.704343,
-   "nombre": "P9 Lo Echevers - Ruta 5 Norte",
-   "tipo": "portico",
-   "via": "Autopista Vespucio Norte",
-   "ref": "70",
-   "fuente": "osm",
-   "cabinas": [
-    {
-     "lat": -33.368877,
-     "lon": -70.704343,
-     "n": 1,
-     "rumbo": 52,
-     "tipo": "CENTRAL",
-     "ancho": 10.5,
-     "funcion": "TRONCAL"
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "CL",
-   "via_visible": "Autopista Vespucio Norte",
-   "punto": "P9 Lo Echevers - Ruta 5 Norte",
-   "nombre_visible": "Autopista Vespucio Norte - Pórtico TAG P9 Lo Echevers - Ruta 5 Norte",
-   "confianza": "alta",
-   "modalidad": "FREE_FLOW"
-  },
-  {
    "lat": -33.369045,
    "lon": -71.303257,
    "nombre": "Peaje Ruta 68",
@@ -7312,6 +7299,36 @@
    "punto": "La Vinilla Norte",
    "nombre_visible": "Ruta 68 - Peaje La Vinilla Norte",
    "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
+   "lat": -33.368877,
+   "lon": -70.704343,
+   "nombre": "P9 Lo Echevers - Ruta 5 Norte",
+   "tipo": "portico",
+   "via": "Autopista Vespucio Norte",
+   "ref": "70",
+   "fuente": "osm",
+   "cabinas": [
+    {
+     "lat": -33.368877,
+     "lon": -70.704343,
+     "n": 1,
+     "rumbo": 52,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "CL",
+   "via_visible": "Autopista Vespucio Norte",
+   "punto": "P9 Lo Echevers - Ruta 5 Norte",
+   "nombre_visible": "Autopista Vespucio Norte - Pórtico TAG P9 Lo Echevers - Ruta 5 Norte",
+   "confianza": "alta",
    "modalidad": "FREE_FLOW"
   },
   {
@@ -9427,7 +9444,7 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T01:04Z",
+ "generado": "2026-12-27T22:51Z",
  "alertas": [
   "Alrededores: falló un lote de 25 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
  ]
