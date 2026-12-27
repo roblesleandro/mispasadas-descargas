@@ -7,8 +7,8 @@
  "resumen": {
   "oficial": 151,
   "osm": 8,
-  "armado": 22,
-  "total": 181,
+  "armado": 21,
+  "total": 180,
   "sin_ruta": 2
  },
  "alertas": [],
@@ -2973,34 +2973,6 @@
    "confianza": "alta",
    "plaza": "Buen Ayre (San Martín)",
    "modalidad": "TRADITIONAL_BARRIER"
-  },
-  {
-   "lat": -34.559398,
-   "lon": -58.465727,
-   "nombre": "Pórtico Doctor Pedro Ignacio Rivera",
-   "tipo": "portico",
-   "via": "Doctor Pedro Ignacio Rivera",
-   "localidad": "Villa Maipú",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": -34.559398,
-     "lon": -58.465727,
-     "n": 1,
-     "rumbo": 236,
-     "ancho": 7.0
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "AR",
-   "via_visible": "Doctor Pedro Ignacio Rivera",
-   "punto": "Villa Maipú",
-   "nombre_visible": "Doctor Pedro Ignacio Rivera - Pórtico Villa Maipú",
-   "confianza": "media",
-   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.532223,
@@ -7205,5 +7177,5 @@
    "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
- "generado": "2026-12-23T00:20Z"
+ "generado": "2026-12-27T16:35Z"
 }
