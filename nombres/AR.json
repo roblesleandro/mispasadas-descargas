@@ -5,15 +5,15 @@
  "resumen": {
   "oficial": 136,
   "osm": 6,
-  "armado": 20,
+  "armado": 19,
   "geoceldas6": {
    "modalidad": {
     "TRADITIONAL_BARRIER": 143,
     "MIXED": 11,
-    "FREE_FLOW": 8
+    "FREE_FLOW": 7
    },
    "funcion": {
-    "sin_funcion": 43,
+    "sin_funcion": 42,
     "ENTRADA": 38,
     "SALIDA": 25,
     "TRONCAL": 175,
@@ -22,25 +22,25 @@
    },
    "compuestas": 7
   },
-  "total": 162,
+  "total": 161,
   "confianza_baja": 1,
-  "excluidas": 4,
+  "excluidas": 5,
   "tipos_filas": {
    "CENTRAL": 181,
    "SALIDA": 28,
    "ENTRADA": 41,
-   "sin_tipo": 45
+   "sin_tipo": 44
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 112,
+   "ok": 111,
    "corregidas": 54,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 161,
+    "ok": 160,
     "a_mas_de_15_m": 1,
     "sin_referencia": 0,
-    "total": 162
+    "total": 161
    }
   }
  },
@@ -2720,34 +2720,6 @@
    "confianza": "alta",
    "plaza": "Buen Ayre (San Martín)",
    "modalidad": "TRADITIONAL_BARRIER"
-  },
-  {
-   "lat": -34.559398,
-   "lon": -58.465727,
-   "nombre": "Pórtico Doctor Pedro Ignacio Rivera",
-   "tipo": "portico",
-   "via": "Doctor Pedro Ignacio Rivera",
-   "localidad": "Villa Maipú",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": -34.559398,
-     "lon": -58.465727,
-     "n": 1,
-     "rumbo": 236,
-     "ancho": 7.0
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "AR",
-   "via_visible": "Doctor Pedro Ignacio Rivera",
-   "punto": "Villa Maipú",
-   "nombre_visible": "Doctor Pedro Ignacio Rivera - Pórtico Villa Maipú",
-   "confianza": "media",
-   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -34.531242,
@@ -6616,8 +6588,37 @@
     "distancia_m": 3.2
    },
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
+  },
+  {
+   "lat": -34.559398,
+   "lon": -58.465727,
+   "nombre": "Pórtico Doctor Pedro Ignacio Rivera",
+   "tipo": "portico",
+   "via": "Doctor Pedro Ignacio Rivera",
+   "localidad": "Villa Maipú",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -34.559398,
+     "lon": -58.465727,
+     "n": 1,
+     "rumbo": 236,
+     "ancho": 7.0
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "AR",
+   "via_visible": "Doctor Pedro Ignacio Rivera",
+   "punto": "Villa Maipú",
+   "nombre_visible": "Doctor Pedro Ignacio Rivera - Pórtico Villa Maipú",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW",
+   "motivo": "No es un peaje: calle Rivera y Crámer (Belgrano), sin concesionaria ni cobro (revisado el 27/12/2026)."
   }
  ],
- "generado": "2026-12-23T00:20Z",
+ "generado": "2026-12-27T16:35Z",
  "alertas": []
 }
