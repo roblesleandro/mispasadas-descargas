@@ -37,8 +37,8 @@
    "corregidas": 54,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 160,
-    "a_mas_de_15_m": 1,
+    "ok": 161,
+    "a_mas_de_15_m": 0,
     "sin_referencia": 0,
     "total": 161
    }
@@ -6606,19 +6606,9 @@
      "ancho": 7.0
     }
    ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "AR",
-   "via_visible": "Doctor Pedro Ignacio Rivera",
-   "punto": "Villa Maipú",
-   "nombre_visible": "Doctor Pedro Ignacio Rivera - Pórtico Villa Maipú",
-   "confianza": "media",
-   "modalidad": "FREE_FLOW",
    "motivo": "No es un peaje: calle Rivera y Crámer (Belgrano), sin concesionaria ni cobro (revisado el 27/12/2026)."
   }
  ],
- "generado": "2026-12-27T16:35Z",
+ "generado": "2026-12-28T20:33Z",
  "alertas": []
 }
