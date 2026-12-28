@@ -5,29 +5,29 @@
  "resumen": {
   "oficial": 0,
   "osm": 89,
-  "armado": 29,
+  "armado": 28,
   "geoceldas6": {
    "modalidad": {
-    "TRADITIONAL_BARRIER": 113,
+    "TRADITIONAL_BARRIER": 112,
     "UNKNOWN": 5
    },
    "funcion": {
     "TRONCAL": 123,
-    "sin_funcion": 24,
+    "sin_funcion": 23,
     "ENTRADA": 10,
     "TRONCAL_COMPUESTA": 11,
     "SALIDA": 4
    },
    "compuestas": 3
   },
-  "total": 118,
+  "total": 117,
   "confianza_baja": 0,
-  "excluidas": 0,
+  "excluidas": 1,
   "tipos_filas": {
    "CENTRAL": 133,
    "SALIDA": 4,
    "ENTRADA": 10,
-   "sin_tipo": 25
+   "sin_tipo": 24
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -35,10 +35,10 @@
    "corregidas": 8,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 117,
+    "ok": 118,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 117
+    "total": 118
    }
   }
  },
@@ -483,30 +483,6 @@
    "punto": "Unidad de peaje Variante de Uchumayo",
    "nombre_visible": "Carretera Interoceánica Sur - Peaje Unidad de peaje Variante de Uchumayo",
    "confianza": "alta",
-   "modalidad": "TRADITIONAL_BARRIER"
-  },
-  {
-   "lat": -16.345318,
-   "lon": -71.567082,
-   "nombre": "Peaje cerca de Peruarboo",
-   "tipo": "cabina",
-   "localidad": "Peruarboo",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": -16.345318,
-     "lon": -71.567082,
-     "n": 1
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "PE",
-   "punto": "Peruarboo",
-   "nombre_visible": "Peaje Peruarboo",
-   "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -1545,8 +1521,11 @@
   {
    "lat": -12.539953,
    "lon": -76.718585,
-   "nombre": "Peaje cerca de Las Salinas",
+   "nombre": "Peaje Carretera Panamericana Sur (PE-1S) km 67",
    "tipo": "cabina",
+   "via": "Carretera Panamericana Sur",
+   "ref": "PE-1S",
+   "km": "67",
    "localidad": "Las Salinas",
    "fuente": "armado",
    "cabinas": [
@@ -1566,9 +1545,9 @@
     "distancia_m": 0.0
    },
    "pais": "PE",
-   "via_visible": "Carretera Panamericana Sur",
+   "via_visible": "PE-1S",
    "punto": "Las Salinas",
-   "nombre_visible": "Carretera Panamericana Sur - Peaje Las Salinas",
+   "nombre_visible": "PE-1S - Peaje Las Salinas",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2058,8 +2037,9 @@
   {
    "lat": -12.129576,
    "lon": -77.017848,
-   "nombre": "Peaje cerca de Lima",
+   "nombre": "Peaje Avenida República de Panamá",
    "tipo": "cabina",
+   "via": "Avenida República de Panamá",
    "localidad": "Lima",
    "fuente": "armado",
    "cabinas": [
@@ -2487,8 +2467,9 @@
   {
    "lat": -12.01826,
    "lon": -77.101642,
-   "nombre": "Peaje cerca de Callao",
+   "nombre": "Peaje Avenida Alejandro Bertello Bollati",
    "tipo": "cabina",
+   "via": "Avenida Alejandro Bertello Bollati",
    "localidad": "Callao",
    "fuente": "armado",
    "cabinas": [
@@ -4096,9 +4077,29 @@
    "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
- "excluidas": [],
- "generado": "2026-12-23T01:21Z",
- "alertas": [
-  "Alrededores: falló un lote de 4 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
- ]
+ "excluidas": [
+  {
+   "lat": -16.345318,
+   "lon": -71.567082,
+   "nombre": "Peaje Avenida Aeropuerto",
+   "tipo": "cabina",
+   "via": "Avenida Aeropuerto",
+   "localidad": "Peruarboo",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -16.345318,
+     "lon": -71.567082,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
+  }
+ ],
+ "generado": "2026-12-28T20:49Z",
+ "alertas": []
 }
