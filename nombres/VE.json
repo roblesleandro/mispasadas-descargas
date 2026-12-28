@@ -1743,9 +1743,9 @@
     "distancia_m": 0.0
    },
    "pais": "VE",
-   "via_visible": "Avenida Universidad",
+   "via_visible": "Distribuidor La Victoria",
    "punto": "La Victoria",
-   "nombre_visible": "Avenida Universidad - Peaje La Victoria",
+   "nombre_visible": "Distribuidor La Victoria - Peaje La Victoria",
    "confianza": "alta",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -2776,6 +2776,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T02:13Z",
+ "generado": "2026-12-28T21:01Z",
  "alertas": []
 }
