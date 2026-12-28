@@ -11,8 +11,9 @@
     "TRADITIONAL_BARRIER": 171
    },
    "funcion": {
-    "TRONCAL": 188,
-    "sin_funcion": 23
+    "TRONCAL": 189,
+    "sin_funcion": 21,
+    "ENTRADA": 1
    },
    "compuestas": 0
   },
@@ -20,10 +21,10 @@
   "confianza_baja": 0,
   "excluidas": 4,
   "tipos_filas": {
-   "CENTRAL": 188,
+   "CENTRAL": 189,
    "SALIDA": 0,
-   "ENTRADA": 0,
-   "sin_tipo": 23
+   "ENTRADA": 1,
+   "sin_tipo": 21
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -1047,7 +1048,9 @@
      "lon": -65.719904,
      "n": 1,
      "rumbo": 195,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1291,7 +1294,9 @@
      "lon": -65.291747,
      "n": 1,
      "rumbo": 313,
-     "ancho": 7.0
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -5703,8 +5708,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T01:15Z",
- "alertas": [
-  "BO: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-28T20:48Z",
+ "alertas": []
 }
