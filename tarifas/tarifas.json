@@ -2332,42 +2332,6 @@
    },
    "pais": "UY"
   },
-  "CL-RUTA-INTERPORTUARIA": {
-   "nombre": "Ruta Interportuaria",
-   "fuente": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/INTERPORTUARIA.pdf",
-   "automatico": true,
-   "moneda": "CLP",
-   "pico": {
-    "habiles": [],
-    "finde": []
-   },
-   "nota": "Dirección General de Concesiones (MOP). Columnas del PDF: Columna 1, Columna 1. Horario punta: ver el PDF (la app usa la tarifa normal).",
-   "tramos": {
-    "Columna 1": {
-     "telepase": {
-      "auto": [
-       1750.0,
-       1750.0
-      ],
-      "pesado2": [
-       3200.0,
-       3200.0
-      ]
-     },
-     "manual": {
-      "auto": [
-       1750.0,
-       1750.0
-      ],
-      "pesado2": [
-       3200.0,
-       3200.0
-      ]
-     }
-    }
-   },
-   "pais": "CL"
-  },
   "CO-INVIAS": {
    "nombre": "INVÍAS (peajes del Instituto Nacional de Vías)",
    "fuente": "https://www.datos.gov.co/resource/68qj-5xux.json",
@@ -9066,6 +9030,42 @@
     }
    },
    "pais": "CO"
+  },
+  "CL-RUTA-INTERPORTUARIA": {
+   "nombre": "Ruta Interportuaria",
+   "fuente": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/INTERPORTUARIA.pdf",
+   "automatico": true,
+   "moneda": "CLP",
+   "pico": {
+    "habiles": [],
+    "finde": []
+   },
+   "nota": "Dirección General de Concesiones (MOP). Columnas del PDF: Columna 1, Columna 1. Horario punta: ver el PDF (la app usa la tarifa normal).",
+   "tramos": {
+    "Columna 1": {
+     "telepase": {
+      "auto": [
+       1750.0,
+       1750.0
+      ],
+      "pesado2": [
+       3200.0,
+       3200.0
+      ]
+     },
+     "manual": {
+      "auto": [
+       1750.0,
+       1750.0
+      ],
+      "pesado2": [
+       3200.0,
+       3200.0
+      ]
+     }
+    }
+   },
+   "pais": "CL"
   }
  },
  "plazas": [
@@ -10434,33 +10434,6 @@
    "radio": 1200,
    "empresa": "CVU",
    "tramo": "Uruguay",
-   "tipo": "cabina"
-  },
-  {
-   "nombre": "Penco",
-   "lat": -36.757901,
-   "lon": -73.011269,
-   "radio": 700,
-   "empresa": "CL-RUTA-INTERPORTUARIA",
-   "tramo": "Columna 1",
-   "tipo": "cabina"
-  },
-  {
-   "nombre": "Colón",
-   "lat": -36.732743,
-   "lon": -73.088165,
-   "radio": 700,
-   "empresa": "CL-RUTA-INTERPORTUARIA",
-   "tramo": "Columna 1",
-   "tipo": "cabina"
-  },
-  {
-   "nombre": "Alessandri",
-   "lat": -36.769319,
-   "lon": -73.050679,
-   "radio": 700,
-   "empresa": "CL-RUTA-INTERPORTUARIA",
-   "tramo": "Columna 1",
    "tipo": "cabina"
   },
   {
@@ -13099,7 +13072,34 @@
    "empresa": "CO-ANI",
    "tramo": "ZARAGOZA",
    "tipo": "cabina"
+  },
+  {
+   "nombre": "Penco",
+   "lat": -36.757901,
+   "lon": -73.011269,
+   "radio": 700,
+   "empresa": "CL-RUTA-INTERPORTUARIA",
+   "tramo": "Columna 1",
+   "tipo": "cabina"
+  },
+  {
+   "nombre": "Colón",
+   "lat": -36.732743,
+   "lon": -73.088165,
+   "radio": 700,
+   "empresa": "CL-RUTA-INTERPORTUARIA",
+   "tramo": "Columna 1",
+   "tipo": "cabina"
+  },
+  {
+   "nombre": "Alessandri",
+   "lat": -36.769319,
+   "lon": -73.050679,
+   "radio": 700,
+   "empresa": "CL-RUTA-INTERPORTUARIA",
+   "tramo": "Columna 1",
+   "tipo": "cabina"
   }
  ],
- "generado": "2026-12-24T10:20Z"
+ "generado": "2026-12-28T20:33Z"
 }
