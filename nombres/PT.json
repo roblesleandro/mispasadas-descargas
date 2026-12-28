@@ -13,8 +13,10 @@
     "MIXED": 17
    },
    "funcion": {
-    "TRONCAL": 130,
-    "sin_funcion": 293,
+    "TRONCAL": 134,
+    "sin_funcion": 152,
+    "SALIDA": 68,
+    "ENTRADA": 69,
     "TRONCAL_COMPUESTA": 2
    },
    "compuestas": 1
@@ -23,10 +25,10 @@
   "confianza_baja": 0,
   "excluidas": 0,
   "tipos_filas": {
-   "CENTRAL": 131,
-   "SALIDA": 0,
-   "ENTRADA": 0,
-   "sin_tipo": 294
+   "CENTRAL": 135,
+   "SALIDA": 68,
+   "ENTRADA": 69,
+   "sin_tipo": 153
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -133,14 +135,18 @@
      "lon": -8.175414,
      "n": 2,
      "rumbo": 96,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.520843,
      "lon": -8.17539,
      "n": 2,
      "rumbo": 277,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -165,14 +171,18 @@
      "lon": -8.154583,
      "n": 2,
      "rumbo": 33,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.667716,
      "lon": -8.154782,
      "n": 2,
      "rumbo": 214,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -199,14 +209,18 @@
      "lon": -8.235922,
      "n": 2,
      "rumbo": 359,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 37.89543,
      "lon": -8.236054,
      "n": 2,
      "rumbo": 179,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -271,14 +285,18 @@
      "lon": -8.525125,
      "n": 3,
      "rumbo": 70,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.223244,
      "lon": -8.525189,
      "n": 3,
      "rumbo": 250,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -307,7 +325,9 @@
      "lon": -8.514023,
      "n": 2,
      "rumbo": 45,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.416235,
@@ -347,7 +367,9 @@
      "lon": -8.88721,
      "n": 1,
      "rumbo": 56,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -479,14 +501,18 @@
      "lon": -8.888617,
      "n": 2,
      "rumbo": 112,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.584493,
      "lon": -8.888557,
      "n": 2,
      "rumbo": 292,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -592,7 +618,9 @@
      "lon": -8.023241,
      "n": 2,
      "rumbo": 162,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.59882,
@@ -708,14 +736,18 @@
      "lon": -7.855352,
      "n": 2,
      "rumbo": 154,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.643563,
      "lon": -7.855197,
      "n": 2,
      "rumbo": 335,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -742,7 +774,9 @@
      "lon": -8.433053,
      "n": 2,
      "rumbo": 2,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.652431,
@@ -879,7 +913,9 @@
      "lon": -8.231199,
      "n": 3,
      "rumbo": 143,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.664485,
@@ -913,7 +949,9 @@
      "lon": -8.166939,
      "n": 2,
      "rumbo": 115,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.665259,
@@ -1008,14 +1046,18 @@
      "lon": -8.636337,
      "n": 3,
      "rumbo": 51,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.686081,
      "lon": -8.636439,
      "n": 2,
      "rumbo": 231,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1032,8 +1074,9 @@
   {
    "lat": 38.706322,
    "lon": -9.171898,
-   "nombre": "Peaje cerca de Alcântara",
+   "nombre": "Peaje Avenida de Ceuta",
    "tipo": "cabina",
+   "via": "Avenida de Ceuta",
    "localidad": "Alcântara",
    "fuente": "armado",
    "cabinas": [
@@ -1073,7 +1116,9 @@
      "lon": -9.340833,
      "n": 1,
      "rumbo": 183,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.70545,
@@ -1199,7 +1244,9 @@
      "lon": -9.38957,
      "n": 1,
      "rumbo": 189,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.716431,
@@ -1475,14 +1522,18 @@
      "lon": -7.474434,
      "n": 3,
      "rumbo": 171,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.815467,
      "lon": -7.474249,
      "n": 3,
      "rumbo": 351,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1559,7 +1610,9 @@
      "lon": -9.187122,
      "n": 1,
      "rumbo": 328,
-     "ancho": 21.0
+     "tipo": "ENTRADA",
+     "ancho": 21.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1586,14 +1639,18 @@
      "lon": -7.608542,
      "n": 2,
      "rumbo": 153,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.823654,
      "lon": -7.608387,
      "n": 2,
      "rumbo": 333,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1619,14 +1676,18 @@
      "lon": -8.727837,
      "n": 2,
      "rumbo": 143,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.840823,
      "lon": -8.727721,
      "n": 3,
      "rumbo": 322,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1725,14 +1786,18 @@
      "lon": -9.138539,
      "n": 1,
      "rumbo": 91,
-     "ancho": 14.0
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.866298,
      "lon": -9.138529,
      "n": 1,
      "rumbo": 269,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1858,7 +1923,9 @@
      "lon": -9.047909,
      "n": 4,
      "rumbo": 355,
-     "ancho": 14.0
+     "tipo": "ENTRADA",
+     "ancho": 14.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1921,14 +1988,18 @@
      "lon": -9.219915,
      "n": 2,
      "rumbo": 154,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.928443,
      "lon": -9.219786,
      "n": 2,
      "rumbo": 332,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -1955,14 +2026,18 @@
      "lon": -9.304629,
      "n": 2,
      "rumbo": 160,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.936657,
      "lon": -9.30446,
      "n": 2,
      "rumbo": 339,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -1992,7 +2067,9 @@
      "lon": -9.001986,
      "n": 1,
      "rumbo": 28,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2021,14 +2098,18 @@
      "lon": -9.353053,
      "n": 2,
      "rumbo": 65,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.942685,
      "lon": -9.353126,
      "n": 2,
      "rumbo": 245,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2057,14 +2138,18 @@
      "lon": -9.248121,
      "n": 2,
      "rumbo": 98,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.94332,
      "lon": -9.248095,
      "n": 2,
      "rumbo": 278,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2094,14 +2179,18 @@
      "lon": -8.997981,
      "n": 2,
      "rumbo": 47,
-     "ancho": 17.5
+     "tipo": "SALIDA",
+     "ancho": 17.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 38.944946,
      "lon": -8.998095,
      "n": 3,
      "rumbo": 228,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2135,7 +2224,9 @@
      "lon": -8.824755,
      "n": 2,
      "rumbo": 209,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2234,14 +2325,18 @@
      "lon": -9.060595,
      "n": 2,
      "rumbo": 22,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 38.96472,
      "lon": -9.060742,
      "n": 2,
      "rumbo": 202,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2577,14 +2672,18 @@
      "lon": -8.892197,
      "n": 2,
      "rumbo": 115,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.14326,
      "lon": -8.892092,
      "n": 2,
      "rumbo": 294,
-     "ancho": 14.0
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2689,14 +2788,18 @@
      "lon": -8.791136,
      "n": 2,
      "rumbo": 58,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.202086,
      "lon": -8.791224,
      "n": 2,
      "rumbo": 238,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2802,14 +2905,18 @@
      "lon": -8.829287,
      "n": 2,
      "rumbo": 58,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.297585,
      "lon": -8.829357,
      "n": 2,
      "rumbo": 238,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2837,14 +2944,18 @@
      "lon": -8.913406,
      "n": 2,
      "rumbo": 85,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.307477,
      "lon": -8.913421,
      "n": 2,
      "rumbo": 266,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -2880,7 +2991,9 @@
      "lon": -8.943708,
      "n": 2,
      "rumbo": 298,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -2910,14 +3023,18 @@
      "lon": -9.001789,
      "n": 2,
      "rumbo": 117,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 39.332688,
      "lon": -9.001725,
      "n": 2,
      "rumbo": 297,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3072,7 +3189,9 @@
      "lon": -9.091967,
      "n": 1,
      "rumbo": 354,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3397,7 +3516,9 @@
      "lon": -8.745544,
      "n": 1,
      "rumbo": 67,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.738009,
@@ -3472,14 +3593,18 @@
      "lon": -8.87569,
      "n": 1,
      "rumbo": 100,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.744422,
      "lon": -8.875673,
      "n": 1,
      "rumbo": 278,
-     "ancho": 14.0
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3512,7 +3637,9 @@
      "lon": -8.842259,
      "n": 1,
      "rumbo": 198,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3570,14 +3697,18 @@
      "lon": -8.810726,
      "n": 1,
      "rumbo": 21,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.893258,
      "lon": -8.810905,
      "n": 1,
      "rumbo": 201,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3604,14 +3735,18 @@
      "lon": -8.674653,
      "n": 2,
      "rumbo": 48,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 39.940118,
      "lon": -8.674761,
      "n": 2,
      "rumbo": 226,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3640,14 +3775,18 @@
      "lon": -8.77437,
      "n": 1,
      "rumbo": 34,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 39.942811,
      "lon": -8.774529,
      "n": 1,
      "rumbo": 215,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3720,7 +3859,9 @@
      "lon": -8.577234,
      "n": 2,
      "rumbo": 227,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -3748,7 +3889,9 @@
      "lon": -8.814462,
      "n": 2,
      "rumbo": 2,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.047458,
@@ -3890,14 +4033,18 @@
      "lon": -8.671574,
      "n": 2,
      "rumbo": 147,
-     "ancho": 15.0
+     "tipo": "SALIDA",
+     "ancho": 15.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.200575,
      "lon": -8.671456,
      "n": 2,
      "rumbo": 328,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3938,7 +4085,9 @@
      "lon": -8.488477,
      "n": 2,
      "rumbo": 354,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -3977,7 +4126,9 @@
      "lon": -8.805103,
      "n": 1,
      "rumbo": 244,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -4005,14 +4156,18 @@
      "lon": -8.633184,
      "n": 2,
      "rumbo": 76,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.26108,
      "lon": -8.633231,
      "n": 2,
      "rumbo": 256,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -4079,14 +4234,18 @@
      "lon": -8.525575,
      "n": 1,
      "rumbo": 183,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.282599,
      "lon": -8.525443,
      "n": 1,
      "rumbo": 359,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4116,14 +4275,18 @@
      "lon": -8.72524,
      "n": 2,
      "rumbo": 173,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.329319,
      "lon": -8.725084,
      "n": 2,
      "rumbo": 349,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -4150,14 +4313,18 @@
      "lon": -8.487569,
      "n": 2,
      "rumbo": 93,
-     "ancho": 14.0
+     "tipo": "SALIDA",
+     "ancho": 14.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.37388,
      "lon": -8.487562,
      "n": 2,
      "rumbo": 275,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4262,14 +4429,18 @@
      "lon": -8.705198,
      "n": 1,
      "rumbo": 28,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.413985,
      "lon": -8.705347,
      "n": 1,
      "rumbo": 210,
-     "ancho": 10.5
+     "tipo": "ENTRADA",
+     "ancho": 10.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -4429,14 +4600,18 @@
      "lon": -8.564836,
      "n": 2,
      "rumbo": 86,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.570507,
      "lon": -8.564827,
      "n": 2,
      "rumbo": 266,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -4461,7 +4636,9 @@
      "lon": -6.952389,
      "n": 1,
      "rumbo": 269,
-     "ancho": 7.0
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -4903,7 +5080,9 @@
      "lon": -8.445138,
      "n": 2,
      "rumbo": 16,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.856061,
@@ -5066,7 +5245,9 @@
      "lon": -8.473827,
      "n": 3,
      "rumbo": 166,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 40.940785,
@@ -5078,7 +5259,9 @@
      "lon": -8.473684,
      "n": 2,
      "rumbo": 346,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5136,7 +5319,9 @@
      "lon": -8.466678,
      "n": 2,
      "rumbo": 96,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 40.989442,
@@ -5282,14 +5467,18 @@
      "lon": -8.474038,
      "n": 3,
      "rumbo": 109,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.014775,
      "lon": -8.473995,
      "n": 2,
      "rumbo": 288,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5359,7 +5548,9 @@
      "lon": -8.49966,
      "n": 2,
      "rumbo": 144,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.029971,
@@ -5473,14 +5664,18 @@
      "lon": -8.453078,
      "n": 2,
      "rumbo": 181,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.070979,
      "lon": -8.452928,
      "n": 2,
      "rumbo": 2,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5591,14 +5786,18 @@
      "lon": -8.42239,
      "n": 2,
      "rumbo": 151,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.136032,
      "lon": -8.42226,
      "n": 2,
      "rumbo": 333,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5625,14 +5824,18 @@
      "lon": -8.444012,
      "n": 3,
      "rumbo": 66,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.165346,
      "lon": -8.444074,
      "n": 2,
      "rumbo": 246,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5665,7 +5868,9 @@
      "lon": -8.388411,
      "n": 2,
      "rumbo": 206,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5691,14 +5896,18 @@
      "lon": -8.454826,
      "n": 2,
      "rumbo": 175,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.183702,
      "lon": -8.45469,
      "n": 2,
      "rumbo": 356,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5734,7 +5943,9 @@
      "lon": -8.504657,
      "n": 1,
      "rumbo": 171,
-     "ancho": 3.5
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -5857,14 +6068,18 @@
      "lon": -8.337691,
      "n": 2,
      "rumbo": 17,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.201666,
      "lon": -8.337808,
      "n": 2,
      "rumbo": 197,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -5938,7 +6153,9 @@
      "lon": -8.314374,
      "n": 2,
      "rumbo": 85,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.202346,
@@ -6018,7 +6235,9 @@
      "lon": -8.287572,
      "n": 2,
      "rumbo": 33,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.214029,
@@ -6030,7 +6249,9 @@
      "lon": -8.287641,
      "n": 1,
      "rumbo": 213,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6229,14 +6450,18 @@
      "lon": -8.203027,
      "n": 2,
      "rumbo": 107,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.237153,
      "lon": -8.202981,
      "n": 2,
      "rumbo": 287,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6540,14 +6765,18 @@
      "lon": -8.214082,
      "n": 2,
      "rumbo": 46,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.257002,
      "lon": -8.214171,
      "n": 2,
      "rumbo": 225,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6751,7 +6980,9 @@
      "lon": -8.234663,
      "n": 1,
      "rumbo": 192,
-     "ancho": 14.0
+     "tipo": "CENTRAL",
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -6781,14 +7012,18 @@
      "lon": -8.506488,
      "n": 2,
      "rumbo": 8,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.337656,
      "lon": -8.50661,
      "n": 2,
      "rumbo": 189,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6816,14 +7051,18 @@
      "lon": -8.262759,
      "n": 1,
      "rumbo": 45,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.351079,
      "lon": -8.26284,
      "n": 1,
      "rumbo": 225,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6950,14 +7189,18 @@
      "lon": -8.457986,
      "n": 1,
      "rumbo": 92,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.400374,
      "lon": -8.45798,
      "n": 1,
      "rumbo": 271,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -6985,14 +7228,18 @@
      "lon": -8.37396,
      "n": 1,
      "rumbo": 151,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.406617,
      "lon": -8.373839,
      "n": 1,
      "rumbo": 332,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7166,7 +7413,9 @@
      "lon": -8.341213,
      "n": 2,
      "rumbo": 63,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -7192,14 +7441,18 @@
      "lon": -8.491027,
      "n": 1,
      "rumbo": 123,
-     "ancho": 3.5
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.456507,
      "lon": -8.490947,
      "n": 1,
      "rumbo": 302,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -7226,14 +7479,18 @@
      "lon": -7.948829,
      "n": 1,
      "rumbo": 137,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.476123,
      "lon": -7.948695,
      "n": 1,
      "rumbo": 317,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -7301,14 +7558,18 @@
      "lon": -8.701945,
      "n": 1,
      "rumbo": 146,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.492641,
      "lon": -8.70187,
      "n": 1,
      "rumbo": 327,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7354,14 +7615,18 @@
      "lon": -7.802883,
      "n": 1,
      "rumbo": 175,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.500271,
      "lon": -7.802706,
      "n": 1,
      "rumbo": 357,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     }
    ],
    "posicion": {
@@ -7559,8 +7824,10 @@
   {
    "lat": 41.566052,
    "lon": -8.430222,
-   "nombre": "Peaje cerca de Dume",
+   "nombre": "Peaje Avenida Olímpica (EN 205-4)",
    "tipo": "cabina",
+   "via": "Avenida Olímpica",
+   "ref": "EN 205-4",
    "localidad": "Dume",
    "fuente": "armado",
    "cabinas": [
@@ -7575,9 +7842,9 @@
     "distancia_m": 0.0
    },
    "pais": "PT",
-   "via_visible": "Avenida Olímpica",
+   "via_visible": "EN 205-4",
    "punto": "Dume",
-   "nombre_visible": "Avenida Olímpica - Portagem Dume",
+   "nombre_visible": "EN 205-4 - Portagem Dume",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -7637,14 +7904,18 @@
      "lon": -8.5346,
      "n": 2,
      "rumbo": 7,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.69068,
      "lon": -8.534716,
      "n": 2,
      "rumbo": 187,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7702,28 +7973,36 @@
      "lon": -8.561761,
      "n": 2,
      "rumbo": 146,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 41.769742,
      "lon": -8.561685,
      "n": 2,
      "rumbo": 326,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.771707,
      "lon": -8.556544,
      "n": 2,
      "rumbo": 107,
-     "ancho": 7.0
+     "tipo": "SALIDA",
+     "ancho": 7.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.771807,
      "lon": -8.556532,
      "n": 2,
      "rumbo": 287,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7876,14 +8155,18 @@
      "lon": -8.654935,
      "n": 3,
      "rumbo": 179,
-     "ancho": 10.5
+     "tipo": "SALIDA",
+     "ancho": 10.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 41.924673,
      "lon": -8.654785,
      "n": 2,
      "rumbo": 359,
-     "ancho": 7.0
+     "tipo": "ENTRADA",
+     "ancho": 7.0,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -7912,14 +8195,18 @@
      "lon": -8.654263,
      "n": 2,
      "rumbo": 46,
-     "ancho": 14.0
+     "tipo": "CENTRAL",
+     "ancho": 14.0,
+     "funcion": "TRONCAL"
     },
     {
      "lat": 41.978791,
      "lon": -8.654344,
      "n": 2,
      "rumbo": 227,
-     "ancho": 10.5
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -7935,9 +8222,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-23T03:00Z",
- "alertas": [
-  "PT: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo.",
-  "Alrededores: falló un lote de 2 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
- ]
+ "generado": "2026-12-28T21:16Z",
+ "alertas": []
 }
