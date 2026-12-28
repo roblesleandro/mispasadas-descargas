@@ -13,8 +13,10 @@
    },
    "funcion": {
     "TRONCAL": 7,
-    "sin_funcion": 19,
-    "TRONCAL_COMPUESTA": 6
+    "sin_funcion": 14,
+    "TRONCAL_COMPUESTA": 6,
+    "ENTRADA": 4,
+    "SALIDA": 1
    },
    "compuestas": 2
   },
@@ -23,9 +25,9 @@
   "excluidas": 0,
   "tipos_filas": {
    "CENTRAL": 9,
-   "SALIDA": 0,
-   "ENTRADA": 0,
-   "sin_tipo": 23
+   "SALIDA": 2,
+   "ENTRADA": 4,
+   "sin_tipo": 17
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -217,6 +219,7 @@
      "lon": -90.542506,
      "n": 1,
      "rumbo": 220,
+     "tipo": "SALIDA",
      "ancho": 7.0,
      "funcion": "TRONCAL_COMPUESTA"
     },
@@ -256,7 +259,9 @@
      "lon": -90.58578,
      "n": 1,
      "rumbo": 152,
-     "ancho": 3.5
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 14.492639,
@@ -349,7 +354,9 @@
      "lon": -90.575504,
      "n": 1,
      "rumbo": 93,
-     "ancho": 3.5
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     },
     {
      "lat": 14.497482,
@@ -361,7 +368,9 @@
      "lon": -90.576607,
      "n": 1,
      "rumbo": 300,
-     "ancho": 3.5
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -423,7 +432,9 @@
      "lon": -90.601665,
      "n": 1,
      "rumbo": 120,
-     "ancho": 3.5
+     "tipo": "SALIDA",
+     "ancho": 3.5,
+     "funcion": "SALIDA"
     },
     {
      "lat": 14.499141,
@@ -442,7 +453,9 @@
      "lon": -90.599924,
      "n": 1,
      "rumbo": 239,
-     "ancho": 3.5
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -617,8 +630,6 @@
   }
  ],
  "excluidas": [],
- "generado": "2026-12-23T01:48Z",
- "alertas": [
-  "GT: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-28T20:56Z",
+ "alertas": []
 }
