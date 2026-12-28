@@ -12,7 +12,10 @@
     "MIXED": 1
    },
    "funcion": {
-    "sin_funcion": 22
+    "TRONCAL": 31,
+    "SALIDA": 1,
+    "ENTRADA": 1,
+    "sin_funcion": 4
    },
    "compuestas": 0
   },
@@ -20,15 +23,15 @@
   "confianza_baja": 0,
   "excluidas": 1,
   "tipos_filas": {
-   "CENTRAL": 0,
-   "SALIDA": 0,
-   "ENTRADA": 0,
-   "sin_tipo": 22
+   "CENTRAL": 31,
+   "SALIDA": 1,
+   "ENTRADA": 1,
+   "sin_tipo": 4
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 22,
-   "corregidas": 0,
+   "ok": 20,
+   "corregidas": 2,
    "sin_referencia": 0,
    "corrida_anterior": {
     "ok": 19,
@@ -50,7 +53,12 @@
     {
      "lat": 18.091082,
      "lon": -71.644906,
-     "n": 1
+     "n": 1,
+     "rumbo": 44,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -76,7 +84,12 @@
     {
      "lat": 18.275461,
      "lon": -70.384335,
-     "n": 1
+     "n": 1,
+     "rumbo": 343,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -100,14 +113,27 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.426538,
-     "lon": -70.008764,
-     "n": 3
+     "lat": 18.426501,
+     "lon": -70.008702,
+     "n": 1,
+     "rumbo": 45,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.426557,
+     "lon": -70.008795,
+     "n": 2,
+     "rumbo": 219,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 3.9
    },
    "pais": "DO",
    "via_visible": "Avenida Independencia",
@@ -127,14 +153,27 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.428937,
-     "lon": -70.000912,
-     "n": 2
+     "lat": 18.428843,
+     "lon": -70.000942,
+     "n": 1,
+     "rumbo": 118,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.429031,
+     "lon": -70.000883,
+     "n": 1,
+     "rumbo": 299,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 10.8
    },
    "pais": "DO",
    "via_visible": "Autopista 30 de Mayo",
@@ -155,12 +194,20 @@
     {
      "lat": 18.430825,
      "lon": -69.637937,
-     "n": 10
+     "n": 10,
+     "rumbo": 88,
+     "tipo": "SALIDA",
+     "ancho": 35.0,
+     "funcion": "SALIDA"
     },
     {
      "lat": 18.43117,
      "lon": -69.636653,
-     "n": 1
+     "n": 1,
+     "rumbo": 267,
+     "tipo": "ENTRADA",
+     "ancho": 3.5,
+     "funcion": "ENTRADA"
     }
    ],
    "posicion": {
@@ -186,7 +233,12 @@
     {
      "lat": 18.435113,
      "lon": -70.77219,
-     "n": 1
+     "n": 1,
+     "rumbo": 321,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -201,8 +253,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 18.443153,
-   "lon": -70.001499,
+   "lat": 18.443044,
+   "lon": -70.00137,
    "nombre": "Peaje Autopista 6 de Noviembre (RD-6)",
    "tipo": "cabina",
    "via": "Autopista 6 de Noviembre",
@@ -211,14 +263,31 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.443153,
-     "lon": -70.001499,
-     "n": 2
+     "lat": 18.443044,
+     "lon": -70.00137,
+     "n": 1,
+     "rumbo": 45,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.443263,
+     "lon": -70.001629,
+     "n": 1,
+     "rumbo": 219,
+     "tipo": "CENTRAL",
+     "ancho": 10.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
+    "estado": "corregida",
+    "antes_m": 18,
+    "centro_plaza": [
+     18.443153,
+     -70.001499
+    ]
    },
    "pais": "DO",
    "via_visible": "Autopista 6 de Noviembre",
@@ -237,14 +306,23 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 18.452655,
-     "lon": -69.690997,
-     "n": 2
+     "lat": 18.452643,
+     "lon": -69.691009,
+     "n": 1,
+     "rumbo": 112,
+     "tipo": "CENTRAL",
+     "ancho": 35.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.452666,
+     "lon": -69.690985,
+     "n": 1
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 1.8
    },
    "pais": "DO",
    "via_visible": "Autopista Las Américas",
@@ -264,14 +342,27 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.453095,
-     "lon": -68.984231,
-     "n": 2
+     "lat": 18.453033,
+     "lon": -68.984272,
+     "n": 1,
+     "rumbo": 117,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.453158,
+     "lon": -68.984189,
+     "n": 1,
+     "rumbo": 298,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 8.1
    },
    "pais": "DO",
    "via_visible": "Circunvalación de La Romana",
@@ -292,7 +383,12 @@
     {
      "lat": 18.464445,
      "lon": -69.724648,
-     "n": 1
+     "n": 1,
+     "rumbo": 0,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -315,14 +411,32 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 18.467551,
-     "lon": -70.050652,
-     "n": 3
+     "lat": 18.46753,
+     "lon": -70.050598,
+     "n": 1,
+     "rumbo": 31,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.467531,
+     "lon": -70.05062,
+     "n": 1
+    },
+    {
+     "lat": 18.467592,
+     "lon": -70.050738,
+     "n": 1,
+     "rumbo": 211,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 4.0
    },
    "pais": "DO",
    "via_visible": "Circunvalación de Santo Domingo",
@@ -342,14 +456,27 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.474755,
-     "lon": -68.824796,
-     "n": 2
+     "lat": 18.474752,
+     "lon": -68.824905,
+     "n": 1,
+     "rumbo": 180,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.474759,
+     "lon": -68.824687,
+     "n": 1,
+     "rumbo": 0,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 11.5
    },
    "pais": "DO",
    "via_visible": "Autopista del Coral",
@@ -371,7 +498,11 @@
     {
      "lat": 18.567227,
      "lon": -70.086938,
-     "n": 1
+     "n": 1,
+     "rumbo": 250,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -397,14 +528,27 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.568355,
-     "lon": -68.49471,
-     "n": 2
+     "lat": 18.568278,
+     "lon": -68.494666,
+     "n": 1,
+     "rumbo": 63,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.568433,
+     "lon": -68.494753,
+     "n": 1,
+     "rumbo": 244,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 9.7
    },
    "pais": "DO",
    "via_visible": "Autopista del Coral",
@@ -422,14 +566,32 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 18.572212,
-     "lon": -69.780194,
-     "n": 3
+     "lat": 18.572071,
+     "lon": -69.780346,
+     "n": 1,
+     "rumbo": 136,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.572204,
+     "lon": -69.780203,
+     "n": 1
+    },
+    {
+     "lat": 18.57236,
+     "lon": -69.780034,
+     "n": 1,
+     "rumbo": 316,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 1.3
    },
    "pais": "DO",
    "via_visible": "Circunvalación de Santo Domingo",
@@ -450,7 +612,12 @@
     {
      "lat": 18.580046,
      "lon": -69.768767,
-     "n": 1
+     "n": 1,
+     "rumbo": 359,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -465,8 +632,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 18.584849,
-   "lon": -70.117415,
+   "lat": 18.584997,
+   "lon": -70.117296,
    "nombre": "Peaje Autopista Duarte (RD-1) (2)",
    "tipo": "cabina",
    "via": "Autopista Duarte",
@@ -475,14 +642,31 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 18.584849,
-     "lon": -70.117415,
-     "n": 2
+     "lat": 18.5847,
+     "lon": -70.117534,
+     "n": 1,
+     "rumbo": 128,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.584997,
+     "lon": -70.117296,
+     "n": 1,
+     "rumbo": 308,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
+    "estado": "corregida",
+    "antes_m": 21,
+    "centro_plaza": [
+     18.584849,
+     -70.117415
+    ]
    },
    "pais": "DO",
    "via_visible": "Autopista Duarte",
@@ -501,14 +685,32 @@
    "fuente": "osm",
    "cabinas": [
     {
-     "lat": 18.590176,
-     "lon": -70.008077,
-     "n": 3
+     "lat": 18.590061,
+     "lon": -70.008111,
+     "n": 1,
+     "rumbo": 101,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 18.590159,
+     "lon": -70.008055,
+     "n": 1
+    },
+    {
+     "lat": 18.590308,
+     "lon": -70.008066,
+     "n": 1,
+     "rumbo": 281,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 3.0
    },
    "pais": "DO",
    "via_visible": "Circunvalación de Santo Domingo",
@@ -529,7 +731,12 @@
     {
      "lat": 19.116489,
      "lon": -69.834527,
-     "n": 1
+     "n": 1,
+     "rumbo": 352,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -555,7 +762,12 @@
     {
      "lat": 19.256149,
      "lon": -69.729266,
-     "n": 1
+     "n": 1,
+     "rumbo": 277,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
@@ -579,14 +791,27 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": 19.521084,
+     "lat": 19.521035,
      "lon": -70.744074,
-     "n": 2
+     "n": 1,
+     "rumbo": 94,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    },
+    {
+     "lat": 19.521132,
+     "lon": -70.744075,
+     "n": 1,
+     "rumbo": 275,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
     }
    ],
    "posicion": {
     "estado": "ok",
-    "distancia_m": 0.0
+    "distancia_m": 5.3
    },
    "pais": "DO",
    "via_visible": "Avenida Circunvalación Norte",
@@ -609,7 +834,10 @@
     {
      "lat": 19.753848,
      "lon": -70.561411,
-     "n": 1
+     "n": 1,
+     "rumbo": 354,
+     "doble": true,
+     "ancho": 7.0
     }
    ],
    "posicion": {
@@ -619,9 +847,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T02:07Z",
- "alertas": [
-  "DO: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo.",
-  "DO: OpenStreetMap no devolvió la geometría de las calles (HTTPSConnectionPool(host='maps.mail.ru', port=443): Max retries exceeded with url: /osm/tools/overpass/api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='maps.mail.ru', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")) en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las cabinas salen sin sentido."
- ]
+ "generado": "2026-12-28T21:00Z",
+ "alertas": []
 }
