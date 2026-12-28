@@ -36,10 +36,10 @@
    "corregidas": 81,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 308,
+    "ok": 310,
     "a_mas_de_15_m": 0,
-    "sin_referencia": 1,
-    "total": 309
+    "sin_referencia": 0,
+    "total": 310
    }
   }
  },
@@ -11946,6 +11946,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T04:08Z",
+ "generado": "2026-12-28T21:59Z",
  "alertas": []
 }
