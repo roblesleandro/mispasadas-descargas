@@ -5,27 +5,27 @@
  "resumen": {
   "oficial": 0,
   "osm": 4,
-  "armado": 8,
+  "armado": 7,
   "geoceldas6": {
    "modalidad": {
-    "TRADITIONAL_BARRIER": 11,
+    "TRADITIONAL_BARRIER": 10,
     "FREE_FLOW": 1
    },
    "funcion": {
-    "sin_funcion": 2,
+    "sin_funcion": 1,
     "TRONCAL": 10,
     "ENTRADA": 1
    },
    "compuestas": 0
   },
-  "total": 12,
+  "total": 11,
   "confianza_baja": 0,
-  "excluidas": 0,
+  "excluidas": 1,
   "tipos_filas": {
    "CENTRAL": 10,
    "SALIDA": 0,
    "ENTRADA": 1,
-   "sin_tipo": 2
+   "sin_tipo": 1
   },
   "posicion": {
    "umbral_m": 15.0,
@@ -33,10 +33,10 @@
    "corregidas": 0,
    "sin_referencia": 0,
    "corrida_anterior": {
-    "ok": 11,
+    "ok": 12,
     "a_mas_de_15_m": 0,
     "sin_referencia": 0,
-    "total": 11
+    "total": 12
    }
   }
  },
@@ -135,8 +135,10 @@
   {
    "lat": 14.391822,
    "lon": -87.615168,
-   "nombre": "Peaje cerca de Palmerola",
+   "nombre": "Peaje Carretera CA-5",
    "tipo": "cabina",
+   "via": "Carretera CA-5",
+   "ref": "CA-5",
    "localidad": "Palmerola",
    "fuente": "armado",
    "cabinas": [
@@ -283,30 +285,6 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 15.456613,
-   "lon": -87.929466,
-   "nombre": "Peaje cerca de La Lima",
-   "tipo": "cabina",
-   "localidad": "La Lima",
-   "fuente": "armado",
-   "cabinas": [
-    {
-     "lat": 15.456613,
-     "lon": -87.929466,
-     "n": 1
-    }
-   ],
-   "posicion": {
-    "estado": "ok",
-    "distancia_m": 0.0
-   },
-   "pais": "HN",
-   "punto": "La Lima",
-   "nombre_visible": "Peaje La Lima",
-   "confianza": "media",
-   "modalidad": "TRADITIONAL_BARRIER"
-  },
-  {
    "lat": 15.463211,
    "lon": -87.960457,
    "nombre": "Peaje Bulevar del Este (CA-13)",
@@ -400,9 +378,30 @@
    "modalidad": "TRADITIONAL_BARRIER"
   }
  ],
- "excluidas": [],
- "generado": "2026-12-23T01:55Z",
- "alertas": [
-  "Alrededores: falló un lote de 8 estaciones (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
- ]
+ "excluidas": [
+  {
+   "lat": 15.456613,
+   "lon": -87.929466,
+   "nombre": "Peaje Boulevard Aeropuerto (RN-19)",
+   "tipo": "cabina",
+   "via": "Boulevard Aeropuerto",
+   "ref": "RN-19",
+   "localidad": "La Lima",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": 15.456613,
+     "lon": -87.929466,
+     "n": 1
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
+  }
+ ],
+ "generado": "2026-12-28T20:58Z",
+ "alertas": []
 }
