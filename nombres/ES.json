@@ -8036,8 +8036,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": 43.306596,
-   "lon": -1.883715,
+   "lat": 43.306592,
+   "lon": -1.883717,
    "nombre": "Peaje AP-1 / AP-8 km 5",
    "tipo": "cabina",
    "via": "AP-1 / AP-8",
@@ -8050,12 +8050,12 @@
      "lat": 43.306327,
      "lon": -1.8836,
      "n": 3,
-     "rumbo": 7,
+     "rumbo": 8,
      "ancho": 10.5
     },
     {
-     "lat": 43.306596,
-     "lon": -1.883715,
+     "lat": 43.306592,
+     "lon": -1.883717,
      "n": 3,
      "rumbo": 190,
      "ancho": 10.5
@@ -8063,10 +8063,10 @@
    ],
    "posicion": {
     "estado": "corregida",
-    "antes_m": 16,
+    "antes_m": 15,
     "centro_plaza": [
-     43.306462,
-     -1.883657
+     43.30646,
+     -1.883658
     ]
    },
    "pais": "ES",
@@ -8794,6 +8794,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T02:48Z",
+ "generado": "2026-12-28T21:12Z",
  "alertas": []
 }
