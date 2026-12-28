@@ -219,7 +219,7 @@
    "nombre": "Peaje Pedraplén a Cayo Coco",
    "tipo": "cabina",
    "via": "Pedraplén a Cayo Coco",
-   "localidad": "Comunidad Turiguanó",
+   "localidad": "Turiguanó",
    "fuente": "armado",
    "cabinas": [
     {
@@ -247,8 +247,8 @@
    },
    "pais": "CU",
    "via_visible": "Pedraplén a Cayo Coco",
-   "punto": "Comunidad Turiguanó",
-   "nombre_visible": "Pedraplén a Cayo Coco - Peaje Comunidad Turiguanó",
+   "punto": "Turiguanó",
+   "nombre_visible": "Pedraplén a Cayo Coco - Peaje Turiguanó",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -533,8 +533,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-07T12:34Z",
- "alertas": [
-  "CU: OpenStreetMap no devolvió los ramales de las cabinas (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter); las filas salen sin tipo."
- ]
+ "generado": "2026-12-28T21:02Z",
+ "alertas": []
 }
