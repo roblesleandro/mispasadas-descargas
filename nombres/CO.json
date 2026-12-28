@@ -977,9 +977,9 @@
   {
    "lat": 4.192508,
    "lon": -74.860806,
-   "nombre": "Peaje El Espinal - Girardot (45)",
+   "nombre": "Peaje Vía El Espinal - Flandes - Girardot (45)",
    "tipo": "cabina",
-   "via": "El Espinal - Girardot",
+   "via": "Vía El Espinal - Flandes - Girardot",
    "ref": "45",
    "localidad": "El Espinal",
    "fuente": "armado",
@@ -1012,9 +1012,9 @@
     ]
    },
    "pais": "CO",
-   "via_visible": "Ruta 45",
+   "via_visible": "Vía El Espinal - Flandes - Girardot",
    "punto": "El Espinal",
-   "nombre_visible": "Ruta 45 - Peaje El Espinal",
+   "nombre_visible": "Vía El Espinal - Flandes - Girardot - Peaje El Espinal",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -7331,6 +7331,6 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-15T00:11Z",
+ "generado": "2026-12-28T20:50Z",
  "alertas": []
 }
