@@ -3,17 +3,17 @@
  "pais": "BR",
  "moneda": "BRL",
  "resumen": {
-  "oficial": 64,
+  "oficial": 67,
   "osm": 39,
-  "armado": 513,
+  "armado": 522,
   "geoceldas6": {
    "modalidad": {
-    "TRADITIONAL_BARRIER": 448,
-    "FREE_FLOW": 52,
+    "TRADITIONAL_BARRIER": 451,
+    "FREE_FLOW": 61,
     "MIXED": 116
    },
    "funcion": {
-    "TRONCAL": 921,
+    "TRONCAL": 930,
     "TRONCAL_COMPUESTA": 22,
     "sin_funcion": 37,
     "ENTRADA": 5,
@@ -21,20 +21,20 @@
    },
    "compuestas": 9
   },
-  "total": 616,
+  "total": 628,
   "confianza_baja": 0,
   "excluidas": 1,
   "tipos_filas": {
-   "CENTRAL": 937,
+   "CENTRAL": 946,
    "SALIDA": 5,
    "ENTRADA": 5,
    "sin_tipo": 43
   },
   "posicion": {
    "umbral_m": 15.0,
-   "ok": 443,
+   "ok": 452,
    "corregidas": 110,
-   "sin_referencia": 64,
+   "sin_referencia": 67,
    "corrida_anterior": {
     "ok": 552,
     "a_mas_de_15_m": 0,
@@ -61,6 +61,27 @@
    "nombre_visible": "RN8 - Pedágio Venado Tuerto",
    "confianza": "alta",
    "plaza": "Venado Tuerto (RN 8)",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -33.691236,
+   "lon": -62.097262,
+   "nombre": "Venado Tuerto (RN 8)",
+   "tipo": "cabina",
+   "via": "RN 8",
+   "empresa": "VIAL8",
+   "fuente": "oficial",
+   "posicion": {
+    "estado": "sin_referencia"
+   },
+   "pais": "BR",
+   "via_visible": "RN8",
+   "punto": "Venado Tuerto",
+   "nombre_visible": "RN8 - Pedágio Venado Tuerto",
+   "confianza": "alta",
+   "plaza": "Venado Tuerto (RN 8)",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «RN8 - Pedágio Venado Tuerto».",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -118,6 +139,27 @@
    "nombre_visible": "RN8 - Pedágio Sampacho",
    "confianza": "alta",
    "plaza": "Sampacho (RN 8)",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -33.424162,
+   "lon": -64.775614,
+   "nombre": "Sampacho (RN 8)",
+   "tipo": "cabina",
+   "via": "RN 8",
+   "empresa": "VIAL8",
+   "fuente": "oficial",
+   "posicion": {
+    "estado": "sin_referencia"
+   },
+   "pais": "BR",
+   "via_visible": "RN8",
+   "punto": "Sampacho",
+   "nombre_visible": "RN8 - Pedágio Sampacho",
+   "confianza": "alta",
+   "plaza": "Sampacho (RN 8)",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «RN8 - Pedágio Sampacho».",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -137,6 +179,27 @@
    "nombre_visible": "Autopista de las Serranías Puntanas - Pedágio Desaguadero",
    "confianza": "alta",
    "plaza": "Desaguadero (San Luis)",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?).",
+   "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -33.41233,
+   "lon": -67.11912,
+   "nombre": "Desaguadero (San Luis)",
+   "tipo": "cabina",
+   "via": "San Luis",
+   "empresa": "SLUIS",
+   "fuente": "oficial",
+   "posicion": {
+    "estado": "sin_referencia"
+   },
+   "pais": "BR",
+   "via_visible": "Autopista de las Serranías Puntanas",
+   "punto": "Desaguadero",
+   "nombre_visible": "Autopista de las Serranías Puntanas - Pedágio Desaguadero",
+   "confianza": "alta",
+   "plaza": "Desaguadero (San Luis)",
+   "nota": "Mismo nombre que otro punto (¿uno por sentido?). Posible duplicado de «Autopista de las Serranías Puntanas - Pedágio Desaguadero».",
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
@@ -1437,8 +1500,8 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
-   "lat": -29.732206,
-   "lon": -50.592035,
+   "lat": -29.732274,
+   "lon": -50.591992,
    "nombre": "Peaje Estrada Rolante (ERS-474) km 20",
    "tipo": "cabina",
    "via": "Estrada Rolante",
@@ -1448,10 +1511,10 @@
    "fuente": "armado",
    "cabinas": [
     {
-     "lat": -29.732206,
-     "lon": -50.592035,
+     "lat": -29.732274,
+     "lon": -50.591992,
      "n": 1,
-     "rumbo": 81,
+     "rumbo": 80,
      "doble": true,
      "tipo": "CENTRAL",
      "ancho": 10.5,
@@ -4332,6 +4395,39 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -24.137421,
+   "lon": -47.638089,
+   "nombre": "Pórtico Rodovia Tenente Celestino Américo (SP-079) km 186",
+   "tipo": "portico",
+   "via": "Rodovia Tenente Celestino Américo",
+   "ref": "SP-079",
+   "km": "186",
+   "localidad": "Juquiá",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -24.137421,
+     "lon": -47.638089,
+     "n": 1,
+     "rumbo": 239,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Tenente Celestino Américo",
+   "punto": "Juquiá",
+   "nombre_visible": "Rodovia Tenente Celestino Américo - Pórtico free flow Juquiá",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -24.123049,
    "lon": -49.543692,
    "nombre": "Peaje Rodovia Senador Flávio Carvalho Guimarães (PR-151)",
@@ -4653,6 +4749,38 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -23.872617,
+   "lon": -47.880265,
+   "nombre": "Pórtico Rodovia Nestor Fogaça (SP-250)",
+   "tipo": "portico",
+   "via": "Rodovia Nestor Fogaça",
+   "ref": "SP-250",
+   "localidad": "São Miguel Arcanjo",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.872617,
+     "lon": -47.880265,
+     "n": 1,
+     "rumbo": 264,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Nestor Fogaça",
+   "punto": "São Miguel Arcanjo",
+   "nombre_visible": "Rodovia Nestor Fogaça - Pórtico free flow São Miguel Arcanjo",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -23.865165,
    "lon": -54.329935,
    "nombre": "Peaje BR-163 (3)",
@@ -4690,6 +4818,39 @@
    "nombre_visible": "BR-163 - Pedágio Japorã",
    "confianza": "media",
    "modalidad": "MIXED"
+  },
+  {
+   "lat": -23.862217,
+   "lon": -47.461898,
+   "nombre": "Pórtico Rodovia Padre Guilherme Hovel (SP-079) km 138",
+   "tipo": "portico",
+   "via": "Rodovia Padre Guilherme Hovel",
+   "ref": "SP-079",
+   "km": "138",
+   "localidad": "Rio Turvo",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.862217,
+     "lon": -47.461898,
+     "n": 1,
+     "rumbo": 213,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Padre Guilherme Hovel",
+   "punto": "Rio Turvo",
+   "nombre_visible": "Rodovia Padre Guilherme Hovel - Pórtico free flow Rio Turvo",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -23.860943,
@@ -4888,6 +5049,39 @@
    "nombre_visible": "Avenida Antônio Januário do Nascimento - Pedágio São Sebastião",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -23.806951,
+   "lon": -47.576434,
+   "nombre": "Pórtico Rodovia José de Carvalho (SP-250) km 124",
+   "tipo": "portico",
+   "via": "Rodovia José de Carvalho",
+   "ref": "SP-250",
+   "km": "124",
+   "localidad": "Rio Turvo",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.806951,
+     "lon": -47.576434,
+     "n": 1,
+     "rumbo": 256,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 3.5,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia José de Carvalho",
+   "punto": "Rio Turvo",
+   "nombre_visible": "Rodovia José de Carvalho - Pórtico free flow Rio Turvo",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -23.803082,
@@ -5336,6 +5530,39 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -23.702094,
+   "lon": -47.350932,
+   "nombre": "Pórtico Rodovia Bunjiro Nakao (SP-250) km 89",
+   "tipo": "portico",
+   "via": "Rodovia Bunjiro Nakao",
+   "ref": "SP-250",
+   "km": "89",
+   "localidad": "Paruru",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.702094,
+     "lon": -47.350932,
+     "n": 1,
+     "rumbo": 21,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Bunjiro Nakao",
+   "punto": "Paruru",
+   "nombre_visible": "Rodovia Bunjiro Nakao - Pórtico free flow Paruru",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -23.681685,
    "lon": -46.61114,
    "nombre": "Peaje Rodovia dos Imigrantes (SP-160) km 16",
@@ -5497,6 +5724,39 @@
    "nombre_visible": "PR-317 - Pedágio Floresta",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -23.635456,
+   "lon": -47.464055,
+   "nombre": "Pórtico Rodovia Raimundo Antunes Soares (SP-079) km 107",
+   "tipo": "portico",
+   "via": "Rodovia Raimundo Antunes Soares",
+   "ref": "SP-079",
+   "km": "107",
+   "localidad": "Piedade",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.635456,
+     "lon": -47.464055,
+     "n": 1,
+     "rumbo": 208,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Raimundo Antunes Soares",
+   "punto": "Piedade",
+   "nombre_visible": "Rodovia Raimundo Antunes Soares - Pórtico free flow Piedade",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -23.621564,
@@ -5814,6 +6074,38 @@
    "nombre_visible": "Rodovia dos Tamoios - Pedágio Caraguatatuba",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -23.546201,
+   "lon": -48.253133,
+   "nombre": "Pórtico Rodovia Raposo Tavares (SP-270) (2)",
+   "tipo": "portico",
+   "via": "Rodovia Raposo Tavares",
+   "ref": "SP-270",
+   "localidad": "Tupy",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.546201,
+     "lon": -48.253133,
+     "n": 1,
+     "rumbo": 101,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Raposo Tavares",
+   "punto": "Tupy",
+   "nombre_visible": "Rodovia Raposo Tavares - Pórtico free flow Tupy",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -23.522696,
@@ -6500,9 +6792,9 @@
   {
    "lat": -23.458304,
    "lon": -46.344245,
-   "nombre": "Peaje Alça de Acesso à Rodovia Ayrton Senna km 124",
+   "nombre": "Peaje SPD 123/021 km 124",
    "tipo": "cabina",
-   "via": "Alça de Acesso à Rodovia Ayrton Senna",
+   "ref": "SPD 123/021",
    "km": "124",
    "localidad": "Itaquaquecetuba",
    "fuente": "armado",
@@ -6520,9 +6812,9 @@
     "distancia_m": 0.0
    },
    "pais": "BR",
-   "via_visible": "Alça de Acesso à Rodovia Ayrton Senna",
+   "via_visible": "SPD 123/021",
    "punto": "Itaquaquecetuba",
-   "nombre_visible": "Alça de Acesso à Rodovia Ayrton Senna - Pedágio Itaquaquecetuba",
+   "nombre_visible": "SPD 123/021 - Pedágio Itaquaquecetuba",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -7930,6 +8222,38 @@
    "modalidad": "TRADITIONAL_BARRIER"
   },
   {
+   "lat": -23.281668,
+   "lon": -49.201771,
+   "nombre": "Pórtico Rodovia Raposo Tavares (SP-270) (3)",
+   "tipo": "portico",
+   "via": "Rodovia Raposo Tavares",
+   "ref": "SP-270",
+   "localidad": "Santa Terezinha",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.281668,
+     "lon": -49.201771,
+     "n": 1,
+     "rumbo": 59,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Raposo Tavares",
+   "punto": "Santa Terezinha",
+   "nombre_visible": "Rodovia Raposo Tavares - Pórtico free flow Santa Terezinha",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
+  },
+  {
    "lat": -23.279082,
    "lon": -50.960009,
    "nombre": "Pórtico Rodovia Melo Peixoto (BR-369) km 126",
@@ -8226,6 +8550,38 @@
    "nombre_visible": "Rodovia Governador Carvalho Pinto - Pedágio Caçapava",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
+  },
+  {
+   "lat": -23.139498,
+   "lon": -49.418771,
+   "nombre": "Pórtico Rodovia Raposo Tavares (SP-270) (4)",
+   "tipo": "portico",
+   "via": "Rodovia Raposo Tavares",
+   "ref": "SP-270",
+   "localidad": "Piraju",
+   "fuente": "armado",
+   "cabinas": [
+    {
+     "lat": -23.139498,
+     "lon": -49.418771,
+     "n": 1,
+     "rumbo": 113,
+     "doble": true,
+     "tipo": "CENTRAL",
+     "ancho": 7.0,
+     "funcion": "TRONCAL"
+    }
+   ],
+   "posicion": {
+    "estado": "ok",
+    "distancia_m": 0.0
+   },
+   "pais": "BR",
+   "via_visible": "Rodovia Raposo Tavares",
+   "punto": "Piraju",
+   "nombre_visible": "Rodovia Raposo Tavares - Pórtico free flow Piraju",
+   "confianza": "media",
+   "modalidad": "FREE_FLOW"
   },
   {
    "lat": -23.134673,
@@ -10729,10 +11085,10 @@
   {
    "lat": -22.648374,
    "lon": -47.807224,
-   "nombre": "Peaje SP-304 km 183",
+   "nombre": "Peaje SP-304 km 183,4",
    "tipo": "cabina",
    "ref": "SP-304",
-   "km": "183",
+   "km": "183,4",
    "localidad": "Ártemis",
    "fuente": "armado",
    "cabinas": [
@@ -10990,11 +11346,11 @@
   {
    "lat": -22.572327,
    "lon": -50.517236,
-   "nombre": "Peaje Rodovia Manílio Gobbli (SP-284) km 458",
+   "nombre": "Peaje Rodovia Manílio Gobbli (SP-284) km 458,3",
    "tipo": "cabina",
    "via": "Rodovia Manílio Gobbli",
    "ref": "SP-284",
-   "km": "458",
+   "km": "458,3",
    "localidad": "Assis",
    "fuente": "armado",
    "cabinas": [
@@ -18520,9 +18876,8 @@
   {
    "lat": -18.876423,
    "lon": -48.519637,
-   "nombre": "Peaje Rodovia BR-365 km 646",
+   "nombre": "Peaje BR-365 km 646",
    "tipo": "cabina",
-   "via": "Rodovia BR-365",
    "ref": "BR-365",
    "km": "646",
    "localidad": "Posto Laranjeiras",
@@ -18552,9 +18907,9 @@
     "distancia_m": 8.0
    },
    "pais": "BR",
-   "via_visible": "Rodovia BR-365",
+   "via_visible": "BR-365",
    "punto": "Posto Laranjeiras",
-   "nombre_visible": "Rodovia BR-365 - Pedágio Posto Laranjeiras",
+   "nombre_visible": "BR-365 - Pedágio Posto Laranjeiras",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -20342,7 +20697,7 @@
    "tipo": "cabina",
    "ref": "BR-080",
    "km": "155",
-   "localidad": "Povoado da Placa",
+   "localidad": "Placa",
    "fuente": "armado",
    "cabinas": [
     {
@@ -20370,8 +20725,8 @@
    },
    "pais": "BR",
    "via_visible": "BR-080",
-   "punto": "Povoado da Placa",
-   "nombre_visible": "BR-080 - Pedágio Povoado da Placa",
+   "punto": "Placa",
+   "nombre_visible": "BR-080 - Pedágio Placa",
    "confianza": "media",
    "modalidad": "TRADITIONAL_BARRIER"
   },
@@ -20581,7 +20936,6 @@
    "lon": -57.917788,
    "nombre": "Peaje MT-170 km 107",
    "tipo": "cabina",
-   "via": "MT-170",
    "ref": "MT-170",
    "km": "107",
    "localidad": "São Jorge",
@@ -22970,8 +23324,8 @@
    "motivo": "No parece un peaje de ruta (aeropuerto, estacionamiento, parque…)"
   }
  ],
- "generado": "2026-12-23T00:42Z",
+ "generado": "2026-12-28T20:41Z",
  "alertas": [
-  "BR: no se pudo leer ANTT – Praças de pedágio (rodovias federais concedidas) (no se encontró un recurso «dados-dos-pracas-de-pedagio(\\d+)_(\\d{4})\\.json$» en https://dados.antt.gov.br/dataset/praca-de-pedagio (¿cambió la página?))."
+  "BR: no se pudo leer ANTT – Praças de pedágio (rodovias federais concedidas) (el robots.txt de dados.antt.gov.br no permite leer https://dados.antt.gov.br/dataset/praca-de-pedagio). Se usan las 64 plazas oficiales de la corrida anterior."
  ]
 }
