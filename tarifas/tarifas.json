@@ -9672,6 +9672,15 @@
    "tipo": "cabina"
   },
   {
+   "nombre": "Piedritas (RN 14)",
+   "lat": -30.455746,
+   "lon": -57.98496,
+   "radio": 700,
+   "empresa": "AUMESA",
+   "tramo": "Yeruá / Piedritas",
+   "tipo": "cabina"
+  },
+  {
    "nombre": "Buen Ayre – Estación Oeste",
    "lat": -34.61123,
    "lon": -58.71615,
@@ -13101,5 +13110,5 @@
    "tipo": "cabina"
   }
  ],
- "generado": "2026-12-28T20:33Z"
+ "generado": "2026-12-28T21:01Z"
 }
