@@ -1,7 +1,7 @@
 {
- "version": "py-2026-12-23",
+ "version": "py-2026-12-29",
  "pais": "PY",
- "generado": "2026-12-23T08:32:49+00:00",
+ "generado": "2026-12-29T21:23:38+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin fuente oficial (Patrulla Caminera, Municipalidad de Asunción)."
@@ -16,10 +16,10 @@
    "RED_LIGHT_CAMERA": 0,
    "VEHICLE_CAMERA": 2
   },
-  "con_limite": 12,
-  "limite_revisar": 7,
-  "limite_desconocido": 9,
-  "revisados_esta_corrida": 0,
+  "con_limite": 14,
+  "limite_revisar": 5,
+  "limite_desconocido": 7,
+  "revisados_esta_corrida": 8,
   "sin_via": 0,
   "via_completada_esta_corrida": 0,
   "limites_dudosos_sacados": 4,
@@ -61,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12539046008",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -72,12 +72,13 @@
     "reference": "node/12539046008"
    },
    "road_label": "Ruta Nacional Juan León Mallorquín",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "REVISAR",
-   "speed_limit_detail": "40 km/h no es creíble en esta vía: se publica como límite desconocido",
+   "speed_limit_detail": "La vía del radar tiene límite en OSM · 40 km/h no es creíble en esta vía (sin calzada principal con límite)",
+   "speed_limit_road_class": "trunk",
    "speed_limit_candidates": [
     40
    ],
-   "speed_limit_checked": "2026-10-29",
    "display_name": "Ruta Nacional Juan León Mallorquín - Radar",
    "country": "PY"
   },
@@ -90,7 +91,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12539064363",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -101,11 +102,13 @@
     "reference": "node/12539064363"
    },
    "road_label": "Ruta Nacional Blás Garay",
-   "speed_limit_kmh": 80,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 80,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 80,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Ruta Nacional Blás Garay - Radar",
    "country": "PY"
   },
@@ -118,7 +121,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13038236260",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -129,9 +132,10 @@
     "reference": "node/13038236260"
    },
    "road_label": "Ruta Nacional Juan León Mallorquín",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
    "display_name": "Ruta Nacional Juan León Mallorquín - Radar",
    "country": "PY"
   },
@@ -144,7 +148,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12539043291",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -155,11 +159,13 @@
     "reference": "node/12539043291"
    },
    "road_label": "Ruta Nacional PY07",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Ruta Nacional PY07 - Radar",
    "country": "PY"
   },
@@ -172,7 +178,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12102956319",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -183,9 +189,10 @@
     "reference": "node/12102956319"
    },
    "road_label": "Ruta Nacional Las Residentas",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
    "display_name": "Ruta Nacional Las Residentas - Radar (Contrôle)",
    "country": "PY"
   },
@@ -198,7 +205,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11085765864",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 100,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -226,7 +233,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12539043068",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -237,12 +244,13 @@
     "reference": "node/12539043068"
    },
    "road_label": "Ruta Nacional Mariscal López (Acceso Sur)",
-   "speed_limit_status": "REVISAR",
-   "speed_limit_detail": "20 km/h no es creíble en esta vía: se publica como límite desconocido",
-   "speed_limit_candidates": [
-    20
-   ],
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 80,
+   "speed_limit_status": "VALIDO",
+   "speed_limit_detail": "La vía del radar tiene límite en OSM · 20 km/h no es creíble en esta vía: se usa 80 km/h de la calzada principal",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 80,
+   "speed_limit_source": "OSM_CALZADA_PRINCIPAL",
    "display_name": "Ruta Nacional Mariscal López (Acceso Sur) - Radar",
    "country": "PY"
   },
@@ -255,7 +263,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11076036715",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -286,7 +294,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11092019672",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -314,7 +322,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10746736376",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -342,7 +350,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10744881061",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_status": "REVISAR",
    "controls": [
@@ -375,7 +383,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11002046397",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_status": "REVISAR",
    "controls": [
@@ -408,7 +416,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12468718618",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_status": "REVISAR",
    "controls": [
@@ -441,7 +449,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11002105146",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -471,7 +479,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13663110271",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -499,7 +507,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13663110272",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -527,7 +535,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11085765866",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -558,7 +566,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11085765865",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -589,7 +597,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11002105155",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "speed_limit_status": "REVISAR",
    "controls": [
@@ -622,7 +630,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9925887343",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "heading_min": 70.0,
@@ -633,11 +641,12 @@
     "reference": "node/9925887343"
    },
    "road_label": "Austria",
-   "speed_limit_kmh": 40,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "residential",
+   "speed_limit_kmh": 40,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Austria - Cámara de tránsito",
    "country": "PY"
   },
@@ -650,7 +659,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10054745781",
-   "source_version": "py-2026-12-23",
+   "source_version": "py-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -659,12 +668,13 @@
     "reference": "node/10054745781"
    },
    "road_label": "Avenida España",
-   "speed_limit_status": "REVISAR",
-   "speed_limit_detail": "20 km/h no es creíble en esta vía: se publica como límite desconocido",
-   "speed_limit_candidates": [
-    20
-   ],
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
+   "speed_limit_status": "VALIDO",
+   "speed_limit_detail": "La vía del radar tiene límite en OSM · 20 km/h no es creíble en esta vía: se usa 60 km/h de la calzada principal",
+   "speed_limit_road_class": "primary_link",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_CALZADA_PRINCIPAL",
    "display_name": "Avenida España - Cámara de tránsito",
    "country": "PY"
   }
