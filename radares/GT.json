@@ -1,7 +1,7 @@
 {
- "version": "gt-2026-12-23",
+ "version": "gt-2026-12-29",
  "pais": "GT",
- "generado": "2026-12-23T09:07:13+00:00",
+ "generado": "2026-12-29T22:34:51+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin fuente oficial."
@@ -19,7 +19,7 @@
   "con_limite": 14,
   "limite_revisar": 0,
   "limite_desconocido": 0,
-  "revisados_esta_corrida": 0,
+  "revisados_esta_corrida": 7,
   "sin_via": 0,
   "via_completada_esta_corrida": 0,
   "limites_dudosos_sacados": 0,
@@ -61,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766721",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -90,7 +90,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766713",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -116,7 +116,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7435720157",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 40,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -142,7 +142,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766719",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -171,7 +171,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766715",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -200,7 +200,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/7431766717",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 70,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -229,7 +229,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/975951206",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -240,11 +240,13 @@
     "reference": "node/975951206"
    },
    "road_label": "Boulevard Villa Deportiva",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Boulevard Villa Deportiva - Radar",
    "country": "GT"
   },
@@ -257,7 +259,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/634829393",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -283,7 +285,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/487628086",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -294,11 +296,13 @@
     "reference": "node/487628086"
    },
    "road_label": "Bulevar San Cristóbal",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Bulevar San Cristóbal - Radar",
    "country": "GT"
   },
@@ -311,7 +315,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/975948894",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -322,11 +326,13 @@
     "reference": "node/975948894"
    },
    "road_label": "Calzada La Paz",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Calzada La Paz - Radar",
    "country": "GT"
   },
@@ -339,7 +345,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6524952436",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -348,11 +354,13 @@
     "reference": "node/6524952436"
    },
    "road_label": "RN-5",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "RN-5 - Cámara de tránsito",
    "country": "GT"
   },
@@ -365,7 +373,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6524952437",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -374,11 +382,13 @@
     "reference": "node/6524952437"
    },
    "road_label": "RN-5",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "RN-5 - Cámara de tránsito",
    "country": "GT"
   },
@@ -391,7 +401,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5296708521",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -402,11 +412,13 @@
     "reference": "node/5296708521"
    },
    "road_label": "CA-9 Nor",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "CA-9 Nor - Radar",
    "country": "GT"
   },
@@ -419,7 +431,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5296705423",
-   "source_version": "gt-2026-12-23",
+   "source_version": "gt-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -430,11 +442,13 @@
     "reference": "node/5296705423"
    },
    "road_label": "CA-9 Nor",
-   "speed_limit_kmh": 70,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "CA-9 Nor - Radar",
    "country": "GT"
   }
