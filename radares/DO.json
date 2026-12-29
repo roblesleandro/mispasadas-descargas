@@ -1,7 +1,7 @@
 {
- "version": "do-2026-12-23",
+ "version": "do-2026-12-29",
  "pais": "DO",
- "generado": "2026-12-23T09:14:59+00:00",
+ "generado": "2026-12-29T22:37:57+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "INTRANT anunció fotomultas: sin listado."
@@ -19,7 +19,7 @@
   "con_limite": 0,
   "limite_revisar": 0,
   "limite_desconocido": 2,
-  "revisados_esta_corrida": 0,
+  "revisados_esta_corrida": 2,
   "sin_via": 0,
   "via_completada_esta_corrida": 0,
   "limites_dudosos_sacados": 0,
@@ -61,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14275404602",
-   "source_version": "do-2026-12-23",
+   "source_version": "do-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -70,9 +70,10 @@
     "reference": "node/14275404602"
    },
    "road_label": "Avenida Gustavo Mejía Ricart",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
    "display_name": "Avenida Gustavo Mejía Ricart - Cámara de tránsito",
    "country": "DO"
   },
@@ -85,7 +86,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14275408201",
-   "source_version": "do-2026-12-23",
+   "source_version": "do-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -94,9 +95,10 @@
     "reference": "node/14275408201"
    },
    "road_label": "Calle Doctor Jacinto Ignacio Mañón",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
    "display_name": "Calle Doctor Jacinto Ignacio Mañón - Cámara de tránsito",
    "country": "DO"
   }
