@@ -1,7 +1,7 @@
 {
- "version": "hn-2026-12-23",
+ "version": "hn-2026-12-29",
  "pais": "HN",
- "generado": "2026-12-23T09:11:55+00:00",
+ "generado": "2026-12-29T22:37:40+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin fuente oficial."
@@ -19,7 +19,7 @@
   "con_limite": 2,
   "limite_revisar": 0,
   "limite_desconocido": 9,
-  "revisados_esta_corrida": 0,
+  "revisados_esta_corrida": 11,
   "sin_via": 0,
   "via_completada_esta_corrida": 0,
   "limites_dudosos_sacados": 0,
@@ -61,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/11390367061",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -70,9 +70,10 @@
     "reference": "node/11390367061"
    },
    "road_label": "0 Avenida Sur",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "residential",
    "display_name": "0 Avenida Sur - Cámara de tránsito",
    "country": "HN"
   },
@@ -85,7 +86,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10164408210",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -94,9 +95,10 @@
     "reference": "node/10164408210"
    },
    "road_label": "RV-206",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
    "display_name": "RV-206 - Cámara de tránsito",
    "country": "HN"
   },
@@ -109,7 +111,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10164408209",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -118,9 +120,10 @@
     "reference": "node/10164408209"
    },
    "road_label": "4a Calle NO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
    "display_name": "4a Calle NO - Cámara de tránsito",
    "country": "HN"
   },
@@ -133,7 +136,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10740284528",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -142,9 +145,10 @@
     "reference": "node/10740284528"
    },
    "road_label": "RV-206",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
    "display_name": "RV-206 - Cámara de tránsito",
    "country": "HN"
   },
@@ -157,7 +161,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10177418702",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -166,9 +170,10 @@
     "reference": "node/10177418702"
    },
    "road_label": "5a Calle NO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "residential",
    "display_name": "5a Calle NO - Cámara de tránsito",
    "country": "HN"
   },
@@ -181,7 +186,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10204577419",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -190,9 +195,10 @@
     "reference": "node/10204577419"
    },
    "road_label": "2a Avenida NO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "residential",
    "display_name": "2a Avenida NO - Cámara de tránsito",
    "country": "HN"
   },
@@ -205,7 +211,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12920260630",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -214,9 +220,10 @@
     "reference": "node/12920260630"
    },
    "road_label": "Carretera Santa Rosa - La Entrada",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
    "display_name": "Carretera Santa Rosa - La Entrada - Cámara de tránsito",
    "country": "HN"
   },
@@ -229,7 +236,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12920318465",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -238,9 +245,10 @@
     "reference": "node/12920318465"
    },
    "road_label": "Carretera Santa Rosa - La Entrada",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
    "display_name": "Carretera Santa Rosa - La Entrada - Cámara de tránsito",
    "country": "HN"
   },
@@ -253,7 +261,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12920318464",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -262,9 +270,10 @@
     "reference": "node/12920318464"
    },
    "road_label": "CA-11",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary_link",
    "display_name": "CA-11 - Cámara de tránsito",
    "country": "HN"
   },
@@ -277,7 +286,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12924909546",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -286,11 +295,13 @@
     "reference": "node/12924909546"
    },
    "road_label": "Carretera El Progreso - Tela",
-   "speed_limit_kmh": 80,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 80,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 80,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Carretera El Progreso - Tela - Cámara de tránsito",
    "country": "HN"
   },
@@ -303,7 +314,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12924909547",
-   "source_version": "hn-2026-12-23",
+   "source_version": "hn-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -312,11 +323,13 @@
     "reference": "node/12924909547"
    },
    "road_label": "Carretera La Ceiba - San Juan Pueblo",
-   "speed_limit_kmh": 80,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 80,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 80,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Carretera La Ceiba - San Juan Pueblo - Cámara de tránsito",
    "country": "HN"
   }
