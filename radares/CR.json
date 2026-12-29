@@ -1,7 +1,7 @@
 {
- "version": "cr-2026-12-23",
+ "version": "cr-2026-12-29",
  "pais": "CR",
- "generado": "2026-12-23T09:05:54+00:00",
+ "generado": "2026-12-29T22:32:40+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin listado oficial (COSEVI)."
@@ -19,10 +19,10 @@
   "con_limite": 1,
   "limite_revisar": 1,
   "limite_desconocido": 1,
-  "revisados_esta_corrida": 0,
+  "revisados_esta_corrida": 2,
   "sin_via": 0,
   "via_completada_esta_corrida": 0,
-  "limites_dudosos_sacados": 0,
+  "limites_dudosos_sacados": 1,
   "por_control": {
    "VELOCIDAD": 1,
    "VELOCIDAD_PROMEDIO": 0,
@@ -61,7 +61,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/1234896046",
-   "source_version": "cr-2026-12-23",
+   "source_version": "cr-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -72,11 +72,13 @@
     "reference": "node/1234896046"
    },
    "road_label": "Carretera Pacífica Fernández Oreamuno",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Carretera Pacífica Fernández Oreamuno - Radar",
    "country": "CR"
   },
@@ -89,7 +91,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12327820501",
-   "source_version": "cr-2026-12-23",
+   "source_version": "cr-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -98,12 +100,13 @@
     "reference": "node/12327820501"
    },
    "road_label": "Ruta 126",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "REVISAR",
    "speed_limit_detail": "40 km/h no es creíble en esta vía: se publica como límite desconocido",
+   "speed_limit_road_class": "secondary",
    "speed_limit_candidates": [
     40
    ],
-   "speed_limit_checked": "2026-10-29",
    "display_name": "Ruta 126 - Cámara de tránsito",
    "country": "CR"
   }
