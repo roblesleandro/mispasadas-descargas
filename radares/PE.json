@@ -1,7 +1,7 @@
 {
- "version": "pe-2026-12-23",
+ "version": "pe-2026-12-29",
  "pais": "PE",
- "generado": "2026-12-23T08:46:51+00:00",
+ "generado": "2026-12-29T21:42:36+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "SUTRAN – «Excesos de velocidad detectados por cinemómetros» (datosabiertos.gob.pe): lat/lon de cada detección, no de equipos fijos; desactualizado (2023).",
@@ -20,7 +20,7 @@
   "con_limite": 57,
   "limite_revisar": 0,
   "limite_desconocido": 1,
-  "revisados_esta_corrida": 0,
+  "revisados_esta_corrida": 28,
   "sin_via": 0,
   "via_completada_esta_corrida": 0,
   "limites_dudosos_sacados": 0,
@@ -62,7 +62,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14330237167",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -88,7 +88,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3708582634",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -116,7 +116,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/263631700",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -144,7 +144,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5873991561",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -172,7 +172,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872093965",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -183,11 +183,12 @@
     "reference": "node/5872093965"
    },
    "road_label": "Avenida Del Ejército",
-   "speed_limit_kmh": 50,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Del Ejército - Radar",
    "country": "PE"
   },
@@ -200,7 +201,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/257943385",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -213,11 +214,13 @@
     "reference": "node/257943385"
    },
    "road_label": "Circuito de Playas",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 80,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Circuito de Playas - Radar",
    "country": "PE"
   },
@@ -230,7 +233,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9368008281",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -258,7 +261,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872013158",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -271,11 +274,13 @@
     "reference": "node/5872013158"
    },
    "road_label": "Avenida General Juan Antonio Pezet",
-   "speed_limit_kmh": 30,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
+   "speed_limit_kmh": 30,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida General Juan Antonio Pezet - Radar",
    "country": "PE"
   },
@@ -288,7 +293,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872013160",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -314,7 +319,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5873968064",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -342,7 +347,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5873968059",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -372,7 +377,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872013143",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 30,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -400,7 +405,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872438409",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -426,7 +431,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/1727347001",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -439,11 +444,12 @@
     "reference": "node/1727347001"
    },
    "road_label": "Avenida Raúl Ferrero",
-   "speed_limit_kmh": 30,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 30,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Raúl Ferrero - Radar",
    "country": "PE"
   },
@@ -456,7 +462,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5873943241",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -469,11 +475,13 @@
     "reference": "node/5873943241"
    },
    "road_label": "Avenida Javier Prado Este",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "motorway",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Javier Prado Este - Radar",
    "country": "PE"
   },
@@ -486,7 +494,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/2058517409",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -499,11 +507,13 @@
     "reference": "node/2058517409"
    },
    "road_label": "Avenida de La Marina",
-   "speed_limit_kmh": 50,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida de La Marina - Radar",
    "country": "PE"
   },
@@ -516,7 +526,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/411672422",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -529,11 +539,12 @@
     "reference": "node/411672422"
    },
    "road_label": "Alameda del Corregidor",
-   "speed_limit_kmh": 50,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Alameda del Corregidor - Radar",
    "country": "PE"
   },
@@ -546,7 +557,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13481095297",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -574,7 +585,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6110043470",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -587,11 +598,13 @@
     "reference": "node/6110043470"
    },
    "road_label": "Avenida de La Marina",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida de La Marina - Radar",
    "country": "PE"
   },
@@ -604,7 +617,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6110037268",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -617,11 +630,13 @@
     "reference": "node/6110037268"
    },
    "road_label": "Avenida de La Marina",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida de La Marina - Radar",
    "country": "PE"
   },
@@ -634,7 +649,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872388778",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -647,11 +662,13 @@
     "reference": "node/5872388778"
    },
    "road_label": "Avenida República de Venezuela",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Venezuela - Radar",
    "country": "PE"
   },
@@ -664,7 +681,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872396529",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -692,7 +709,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6110032458",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -705,11 +722,13 @@
     "reference": "node/6110032458"
    },
    "road_label": "Avenida Elmer Faucett",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Elmer Faucett - Radar",
    "country": "PE"
   },
@@ -722,7 +741,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872155399",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -733,11 +752,12 @@
     "reference": "node/5872155399"
    },
    "road_label": "Avenida Sáenz Peña",
-   "speed_limit_kmh": 50,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Sáenz Peña - Radar",
    "country": "PE"
   },
@@ -750,7 +770,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872202180",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -763,11 +783,13 @@
     "reference": "node/5872202180"
    },
    "road_label": "Avenida Guardia Chalaca",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Guardia Chalaca - Radar",
    "country": "PE"
   },
@@ -780,7 +802,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872285704",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -793,11 +815,13 @@
     "reference": "node/5872285704"
    },
    "road_label": "Avenida Óscar Raimundo Benavides",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Óscar Raimundo Benavides - Radar",
    "country": "PE"
   },
@@ -810,7 +834,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872293661",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -823,11 +847,13 @@
     "reference": "node/5872293661"
    },
    "road_label": "Avenida Óscar Raimundo Benavides",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Óscar Raimundo Benavides - Radar",
    "country": "PE"
   },
@@ -840,7 +866,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3023423293",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -853,11 +879,12 @@
     "reference": "node/3023423293"
    },
    "road_label": "Avenida República de Venezuela",
-   "speed_limit_kmh": 45,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 45,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Venezuela - Radar",
    "country": "PE"
   },
@@ -870,7 +897,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872266477",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -883,11 +910,13 @@
     "reference": "node/5872266477"
    },
    "road_label": "Avenida Óscar Raimundo Benavides",
-   "speed_limit_kmh": 30,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 30,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Óscar Raimundo Benavides - Radar",
    "country": "PE"
   },
@@ -900,7 +929,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872328141",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -913,11 +942,13 @@
     "reference": "node/5872328141"
    },
    "road_label": "Avenida República de Argentina",
-   "speed_limit_kmh": 30,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 30,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Argentina - Radar",
    "country": "PE"
   },
@@ -930,7 +961,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872328140",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -941,11 +972,13 @@
     "reference": "node/5872328140"
    },
    "road_label": "Avenida República de Argentina",
-   "speed_limit_kmh": 30,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 30,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Argentina - Radar",
    "country": "PE"
   },
@@ -958,7 +991,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872155401",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -971,11 +1004,13 @@
     "reference": "node/5872155401"
    },
    "road_label": "Avenida República de Argentina",
-   "speed_limit_kmh": 55,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 55,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Argentina - Radar",
    "country": "PE"
   },
@@ -988,7 +1023,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872155400",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1001,11 +1036,13 @@
     "reference": "node/5872155400"
    },
    "road_label": "Avenida República de Argentina",
-   "speed_limit_kmh": 55,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 55,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Argentina - Radar",
    "country": "PE"
   },
@@ -1018,7 +1055,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872342295",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1046,7 +1083,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872155403",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1074,7 +1111,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/6110041742",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1102,7 +1139,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872155404",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1115,11 +1152,13 @@
     "reference": "node/5872155404"
    },
    "road_label": "Avenida República de Argentina",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida República de Argentina - Radar",
    "country": "PE"
   },
@@ -1132,7 +1171,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872369791",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1158,7 +1197,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872337757",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1184,7 +1223,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872337759",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1210,7 +1249,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872337760",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1238,7 +1277,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/2470149905",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1251,11 +1290,13 @@
     "reference": "node/2470149905"
    },
    "road_label": "Avenida Universitaria",
-   "speed_limit_kmh": 50,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "primary",
+   "speed_limit_kmh": 50,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Universitaria - Radar",
    "country": "PE"
   },
@@ -1268,7 +1309,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872409408",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1281,11 +1322,12 @@
     "reference": "node/5872409408"
    },
    "road_label": "Avenida Pacasmayo",
-   "speed_limit_kmh": 45,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 45,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Pacasmayo - Radar",
    "country": "PE"
   },
@@ -1298,7 +1340,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5872350786",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1311,11 +1353,12 @@
     "reference": "node/5872350786"
    },
    "road_label": "Avenida Los Dominicos",
-   "speed_limit_kmh": 55,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "secondary",
+   "speed_limit_kmh": 55,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "Avenida Los Dominicos - Radar",
    "country": "PE"
   },
@@ -1328,7 +1371,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/9811925639",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1339,11 +1382,13 @@
     "reference": "node/9811925639"
    },
    "road_label": "PE-20B",
-   "speed_limit_kmh": 60,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 60,
    "speed_limit_status": "VALIDO",
    "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 60,
+   "speed_limit_source": "OSM_PROPIO",
    "display_name": "PE-20B - Radar",
    "country": "PE"
   },
@@ -1356,7 +1401,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/273420690",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1384,7 +1429,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/5930182044",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [
     "VELOCIDAD"
@@ -1397,11 +1442,13 @@
     "reference": "node/5930182044"
    },
    "road_label": "PE-1N",
-   "speed_limit_kmh": 40,
-   "speed_limit_source": "OSM_PROPIO",
+   "speed_limit_checked": "2026-12-29",
+   "speed_limit_road_kmh": 70,
    "speed_limit_status": "VALIDO",
-   "speed_limit_detail": "La vía del radar tiene límite en OSM",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_detail": "La vía del radar tiene límite en OSM · 40 km/h no es creíble en esta vía: se usa 70 km/h de la calzada principal",
+   "speed_limit_road_class": "trunk",
+   "speed_limit_kmh": 70,
+   "speed_limit_source": "OSM_CALZADA_PRINCIPAL",
    "display_name": "PE-1N - Radar (Peaje Puente Piedra)",
    "country": "PE"
   },
@@ -1414,7 +1461,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12681646281",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 35,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1440,7 +1487,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/12356887148",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 35,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1468,7 +1515,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14081004796",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_PROPIO",
@@ -1498,7 +1545,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14080997926",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 80,
    "speed_limit_source": "OSM_PROPIO",
@@ -1528,7 +1575,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3778979788",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 45,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1554,7 +1601,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3778979787",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 60,
    "speed_limit_source": "OSM_PROPIO",
@@ -1583,7 +1630,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/3778979786",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 45,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1611,7 +1658,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13694493867",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 30,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1637,7 +1684,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/13694493866",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 30,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1663,7 +1710,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/14073021512",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "speed_limit_kmh": 50,
    "speed_limit_source": "OSM_ETIQUETA",
@@ -1689,7 +1736,7 @@
    "status": "UNVERIFIED",
    "source": "OSM",
    "source_reference": "node/10554663848",
-   "source_version": "pe-2026-12-23",
+   "source_version": "pe-2026-12-29",
    "confidence_score": 50,
    "controls": [],
    "position_check": {
@@ -1698,9 +1745,10 @@
     "reference": "node/10554663848"
    },
    "road_label": "Avenida Principal",
+   "speed_limit_checked": "2026-12-29",
    "speed_limit_status": "SIN_LIMITE",
    "speed_limit_detail": "Ningún tramo de la misma vía tiene límite a ≤ 2000 m",
-   "speed_limit_checked": "2026-10-29",
+   "speed_limit_road_class": "tertiary",
    "display_name": "Avenida Principal - Cámara de tránsito",
    "country": "PE"
   }
