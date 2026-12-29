@@ -1,7 +1,7 @@
 {
- "version": "cw-2026-12-23",
+ "version": "cw-2026-12-29",
  "pais": "CW",
- "generado": "2026-12-23T09:44:09+00:00",
+ "generado": "2026-12-29T22:54:28+00:00",
  "aviso": "Radares y cámaras de fuentes oficiales y de OpenStreetMap. El límite, si no viene de la fuente, sale del tramo de OSM (propio o vecino de la misma vía). Que figuren no garantiza que funcionen.",
  "a_investigar": [
   "Sin fuente oficial con ubicaciones."
@@ -50,8 +50,6 @@
    }
   }
  },
- "alertas": [
-  "CW: no se pudieron leer radares/cámaras de OpenStreetMap (HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter)."
- ],
+ "alertas": [],
  "radars": []
 }
