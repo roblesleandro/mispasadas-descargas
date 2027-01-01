@@ -40,84 +40,84 @@
     "25 de Mayo / Perito Moreno": {
      "telepase": {
       "moto": [
-       2077.35,
-       3324.18
+       2108.51,
+       3374.04
       ],
       "auto": [
-       4986.15,
-       7066.19
+       5060.94,
+       7172.18
       ],
       "remolque": [
-       7894.49,
-       11633.96
+       8012.9,
+       11808.47
       ],
       "pesado2": [
-       7894.49,
-       11633.96
+       8012.9,
+       11808.47
       ],
       "pesado3": [
-       10071.6,
-       27007.49
+       10222.67,
+       27412.6
       ],
       "pesado4": [
-       15373.4,
-       38641.33
+       15604.0,
+       39220.95
       ],
       "pesado5": [
-       22021.76,
-       49028.9
+       22352.09,
+       49764.33
       ]
      }
     },
     "Illia / Retiro II / Sarmiento / Salguero": {
      "telepase": {
       "moto": [
-       1246.63,
-       1495.62
+       1265.32,
+       1518.05
       ],
       "auto": [
-       2077.35,
-       2937.67
+       2108.51,
+       2981.74
       ],
       "remolque": [
-       3739.44,
-       5401.53
+       3795.53,
+       5482.55
       ],
       "pesado2": [
-       3739.44,
-       5401.53
+       3795.53,
+       5482.55
       ],
       "pesado3": [
-       4986.15,
-       12880.44
+       5060.94,
+       13073.65
       ],
       "pesado4": [
-       5875.13,
-       14126.76
+       5963.26,
+       14338.66
       ],
       "pesado5": [
-       8725.73,
-       24514.55
+       8856.62,
+       24882.27
       ]
      }
     },
     "Alberti": {
      "telepase": {
       "moto": [
-       1246.63,
-       1662.11
+       1265.32,
+       1687.04
       ],
       "auto": [
-       1579.07,
-       1994.29
+       1602.76,
+       2024.2
       ],
       "remolque": [
-       2908.76,
-       3739.44
+       2952.39,
+       3795.53
       ],
       "pesado2": [
-       2908.76,
-       3739.44
+       2952.39,
+       3795.53
       ],
       "pesado3": [
        null,
@@ -140,28 +140,28 @@
        null
       ],
       "auto": [
-       11032.46,
-       11032.46
+       11197.94,
+       11197.94
       ],
       "remolque": [
-       11032.46,
-       11032.46
+       11197.94,
+       11197.94
       ],
       "pesado2": [
-       11032.46,
-       11032.46
+       11197.94,
+       11197.94
       ],
       "pesado3": [
-       12135.81,
-       12135.81
+       12317.85,
+       12317.85
       ],
       "pesado4": [
-       13239.0,
-       13239.0
+       13437.59,
+       13437.59
       ],
       "pesado5": [
-       14342.36,
-       14342.36
+       14557.49,
+       14557.49
       ]
      }
     }
@@ -9030,42 +9030,6 @@
     }
    },
    "pais": "CO"
-  },
-  "CL-RUTA-INTERPORTUARIA": {
-   "nombre": "Ruta Interportuaria",
-   "fuente": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/INTERPORTUARIA.pdf",
-   "automatico": true,
-   "moneda": "CLP",
-   "pico": {
-    "habiles": [],
-    "finde": []
-   },
-   "nota": "Dirección General de Concesiones (MOP). Columnas del PDF: Columna 1, Columna 1. Horario punta: ver el PDF (la app usa la tarifa normal).",
-   "tramos": {
-    "Columna 1": {
-     "telepase": {
-      "auto": [
-       1750.0,
-       1750.0
-      ],
-      "pesado2": [
-       3200.0,
-       3200.0
-      ]
-     },
-     "manual": {
-      "auto": [
-       1750.0,
-       1750.0
-      ],
-      "pesado2": [
-       3200.0,
-       3200.0
-      ]
-     }
-    }
-   },
-   "pais": "CL"
   }
  },
  "plazas": [
@@ -13081,34 +13045,7 @@
    "empresa": "CO-ANI",
    "tramo": "ZARAGOZA",
    "tipo": "cabina"
-  },
-  {
-   "nombre": "Penco",
-   "lat": -36.757901,
-   "lon": -73.011269,
-   "radio": 700,
-   "empresa": "CL-RUTA-INTERPORTUARIA",
-   "tramo": "Columna 1",
-   "tipo": "cabina"
-  },
-  {
-   "nombre": "Colón",
-   "lat": -36.732743,
-   "lon": -73.088165,
-   "radio": 700,
-   "empresa": "CL-RUTA-INTERPORTUARIA",
-   "tramo": "Columna 1",
-   "tipo": "cabina"
-  },
-  {
-   "nombre": "Alessandri",
-   "lat": -36.769319,
-   "lon": -73.050679,
-   "radio": 700,
-   "empresa": "CL-RUTA-INTERPORTUARIA",
-   "tramo": "Columna 1",
-   "tipo": "cabina"
   }
  ],
- "generado": "2026-12-31T15:23Z"
+ "generado": "2027-01-01T10:20Z"
 }
